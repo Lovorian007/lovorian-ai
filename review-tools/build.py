@@ -131,3 +131,22 @@ shutil.copyfile(evidence / 'MANIFEST.sha256', review / 'MANIFEST.sha256')
 landing.write_text(landing.read_text(encoding='utf8').replace(
     '<main>', '<main><p><a href="build-7/">Open the Build 7 consultant evidence</a></p>', 1
 ), encoding='utf8')
+
+# Release-safe Build 8 consultant evidence. The full website and its internal ZIP stay offline.
+evidence8 = TOOLS.parent / 'review-evidence/build-8'
+review8 = OUT / 'build-8'
+review8.mkdir(parents=True, exist_ok=True)
+permitted8 = {'.html', '.jpg', '.mp4', '.pdf'}
+with ZipFile(review8 / 'Build-8-Public-Evidence.zip', 'w', ZIP_DEFLATED) as bundle:
+    for row in (evidence8 / 'MANIFEST.sha256').read_text(encoding='utf8').splitlines():
+        digest, name = row.split('  ', 1)
+        source = (evidence8 / name).resolve()
+        if source.parent != evidence8.resolve() or source.suffix not in permitted8 or sha256(source.read_bytes()).hexdigest() != digest:
+            raise ValueError(f'Unexpected Build 8 review asset: {name}')
+        shutil.copyfile(source, review8 / name)
+        bundle.write(source, name)
+    bundle.write(evidence8 / 'MANIFEST.sha256', 'MANIFEST.sha256')
+shutil.copyfile(evidence8 / 'MANIFEST.sha256', review8 / 'MANIFEST.sha256')
+landing.write_text(landing.read_text(encoding='utf8').replace(
+    '<main>', '<main><p><a href="build-8/">Open the Build 8 cinematic consultant review</a></p>', 1
+), encoding='utf8')
