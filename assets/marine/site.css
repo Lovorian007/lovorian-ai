@@ -59,3 +59,36 @@ html:not(.enhanced) [data-show]:is(button){display:none}.form #form-error:not(:e
 .explorer[data-stage]:not([data-stage=room]) .plate .eyebrow{margin-bottom:.25rem}
 .explorer[data-stage]:not([data-stage=room]) .selectors{margin:0}
 }
+
+@keyframes gather{0%{transform:translate(var(--fx),var(--fy)) rotate(var(--fr));opacity:.9}55%{transform:none;opacity:1}100%{transform:none;opacity:0}}
+@keyframes bookin{0%,45%{opacity:0;transform:scale(.92)}60%,100%{opacity:1;transform:none}}
+@keyframes sweep{to{transform:rotate(360deg)}}
+@keyframes pulse{0%{transform:scale(.4);opacity:.6}100%{transform:scale(1);opacity:0}}
+/* v5: labelled source cards in the records animation */
+.records .doc{display:flex;flex-direction:column;justify-content:flex-start;gap:8px;padding:14px 12px;box-sizing:border-box;color:var(--navy);
+  background:linear-gradient(#c9ccd2,#c9ccd2) left 12px bottom 40px/60% 3px no-repeat,linear-gradient(#c9ccd2,#c9ccd2) left 12px bottom 30px/72% 3px no-repeat,linear-gradient(#c9ccd2,#c9ccd2) left 12px bottom 20px/50% 3px no-repeat,var(--paper)}
+.records .doc svg{position:static;inset:auto;flex:0 0 auto;width:24px;height:24px;color:var(--navy)}
+.records .doc span{font:700 11px/1.25 "Public Sans",sans-serif;letter-spacing:.08em;text-transform:uppercase}
+.records .doc.pic{background:linear-gradient(160deg,#7fa3c2 0%,#5b7a99 55%,#2f4f6f 100%);color:var(--white)}
+.records .doc.pic svg,.records .doc.vid svg{color:var(--white)}
+.records .doc.vid{background:linear-gradient(160deg,#2B2D30,#0B1F3A);color:var(--white);border:1px solid rgba(201,162,75,.5)}
+.records .doc.vid span,.records .doc.pic span{color:var(--white)}
+
+
+.edition{max-width:850px;border-left:3px solid var(--gold);padding:1rem clamp(1rem,4vw,3rem);background:white}
+.edition dl{margin:1.4rem 0}.edition dt{font-size:.85rem;color:var(--navy)}.edition dd{margin-bottom:.8rem}
+.hero-plate img{object-position:50% 48%}.hero-plate{background:var(--navy)}
+.assembly-stage{container-type:inline-size;width:min(100%,520px);margin:auto;aspect-ratio:1;background:var(--deep);color:white}
+.gather{width:100%;height:100%;position:relative;overflow:hidden}.gather>svg{position:absolute;width:100%;height:100%}
+.doc,.book{position:absolute;left:50%;top:50%;border-radius:6px;box-shadow:0 10px 30px rgb(0 0 0 / .32)}
+.doc{width:23.08%;height:28.85%;margin:-14.425% 0 0 -11.54%;transform:translate(var(--fx),var(--fy)) rotate(var(--fr))}
+.records .doc{padding:2.2cqw;gap:1cqw}.records .doc span{font-size:clamp(8px,2.15cqw,12px)}
+.book{width:40.38%;height:51.92%;margin:-25.96% 0 0 -20.19%;display:grid;place-content:center;text-align:center;background:var(--navy);border:1px solid var(--gold);overflow:hidden}
+.book img{width:100%;height:50%;object-fit:cover;position:absolute;inset:0}.book small{margin-top:70%;font-size:2cqw;color:var(--gold)}.book b{font:6cqw var(--serif)}.book i{font-size:2.2cqw}
+.gather .sw,.gather .pulse{transform-origin:260px 260px}
+@media(prefers-reduced-motion:no-preference){
+.records.play .doc{animation-name:gather;animation-duration:6s;animation-timing-function:ease-in-out;animation-fill-mode:both}
+.records.play .book{animation:bookin 6s ease-in-out both}
+.records.play .sw{animation:sweep 8s linear}.records.play .pulse{animation:pulse 3s ease-out 2}
+}
+@media(max-width:690px){.hero-plate{aspect-ratio:1.55;min-height:0}}

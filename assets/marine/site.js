@@ -31,11 +31,13 @@ if (explorer) {
   }
   questions.forEach((question, index) => question.addEventListener('click', event => {
     event.preventDefault();
+    history.pushState({question:index}, '', question.hash);
     selectQuestion(index, true);
   }));
   const linkedQuestion = answers.findIndex(answer => '#' + answer.id === location.hash);
   selectQuestion(Math.max(0, linkedQuestion), false);
   back.addEventListener('click', () => {
+    history.pushState({question:questions.indexOf(selectedQuestion)}, '', selectedQuestion.hash);
     selectedQuestion.focus();
     selectedQuestion.scrollIntoView({block: 'center'});
   });
@@ -64,11 +66,24 @@ if (explorer) {
     event.preventDefault();
     if (control.closest('.answer')) back.hidden = false;
     else if (!control.closest('.step')) back.hidden = true;
+    const question = back.hidden ? null : questions.indexOf(selectedQuestion);
+    const hash = '#' + control.dataset.show;
+    if (location.hash !== hash) history.pushState({question}, '', hash);
     showStage(control.dataset.show, true);
   });
-  showStage(Object.hasOwn(trails, location.hash.slice(1)) ? location.hash.slice(1) : 'room', false);
+  function restore(focus) {
+    const id = location.hash.slice(1);
+    const answerIndex = answers.findIndex(answer => answer.id === id);
+    const question = history.state?.question;
+    back.hidden = !Number.isInteger(question) || !Object.hasOwn(trails, id);
+    selectQuestion(answerIndex >= 0 ? answerIndex : questions[question] ? question : 0, false);
+    showStage(Object.hasOwn(trails, id) ? id : 'room', focus && Object.hasOwn(trails, id));
+    if (focus && answerIndex >= 0) selectedQuestion.focus();
+  }
+  window.addEventListener('popstate', () => restore(true));
+  restore(false);
 }
-const sequence = document.querySelector('.sequence');
+const sequence = document.querySelector('.records');
 if (sequence) {
   const replay = document.querySelector('[data-replay]');
   function play() {
