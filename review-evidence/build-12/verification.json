@@ -1,0 +1,26 @@
+{
+  "websiteCommit": "0ada3f5a9f257a03a36f26fc93fc567d361d5373",
+  "baseline": "758ce442b861b61470994e563a2948dfe5f84702",
+  "websiteBranch": "codex/build-12",
+  "widths": [
+    320,
+    390,
+    768,
+    820,
+    1024,
+    1440
+  ],
+  "technicalChecks": {
+    "private": {
+      "browserChecksPassed": 264,
+      "resolvedInternalReferences": 3262
+    },
+    "screened": {
+      "browserChecksPassed": 264,
+      "resolvedInternalReferences": 3264
+    }
+  },
+  "publication": "Photographic evidence and schematic only. Private Blender scene, its derived imagery, and the full website archive stay in internal review.",
+  "equipment": "The 2020 specification documents both aft-cabin engine regions. The candidate photo and present-day nameplates remain independently unverified.",
+  "open": "Owner and consultant creative review, rights release for private material, real-device and assistive-technology testing, human task timing, field performance and production authorization."
+}

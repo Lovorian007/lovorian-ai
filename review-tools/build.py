@@ -251,3 +251,30 @@ shutil.copyfile(build11_input / 'MANIFEST.sha256', build11_out / 'MANIFEST.sha25
 landing.write_text(landing.read_text(encoding='utf8').replace(
     '<main>', '<main><p><a href="build-11/">Open the Build 11 consultant review</a></p>', 1
 ), encoding='utf8')
+
+# Build 12 uses photographic review evidence only.
+build12_input = TOOLS.parent / 'review-evidence/build-12'
+build12_out = OUT / 'build-12'
+build12_out.mkdir(parents=True, exist_ok=True)
+allowed12 = {f'{view}-{width}.jpg' for view in ('tour','previous','exterior','arrangement','cutaway') for width in (390,1440)}
+allowed12.update({f'atlas-{width}.{ext}' for width in (390,1440) for ext in ('mp4','jpg')})
+allowed12.update({'tour-390.mp4','tour-1440.mp4','index.html','verification.json'})
+seen12 = set()
+with ZipFile(build12_out / 'Build-12-Public-Evidence.zip', 'w', ZIP_DEFLATED) as archive:
+    for line in (build12_input / 'MANIFEST.sha256').read_text(encoding='ascii').splitlines():
+        expected, name = line.split('  ', 1)
+        if name not in allowed12 or name in seen12:
+            raise ValueError('Unexpected Build 12 member ' + name)
+        source = build12_input / name
+        if sha256(source.read_bytes()).hexdigest() != expected:
+            raise ValueError('Changed Build 12 evidence ' + name)
+        seen12.add(name)
+        shutil.copyfile(source, build12_out / name)
+        archive.write(source, name)
+    if seen12 != allowed12:
+        raise ValueError('Incomplete Build 12 evidence')
+    archive.write(build12_input / 'MANIFEST.sha256', 'MANIFEST.sha256')
+shutil.copyfile(build12_input / 'MANIFEST.sha256', build12_out / 'MANIFEST.sha256')
+landing.write_text(landing.read_text(encoding='utf8').replace(
+    '<main>', '<main><p><a href="build-12/">Open the Build 12 consultant review</a></p>', 1
+), encoding='utf8')
