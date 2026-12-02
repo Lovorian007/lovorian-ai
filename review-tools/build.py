@@ -173,3 +173,28 @@ shutil.copyfile(evidence9 / 'MANIFEST.sha256', review9 / 'MANIFEST.sha256')
 landing.write_text(landing.read_text(encoding='utf8').replace(
     '<main>', '<main><p><a href="build-9/">Open the Build 9 consultant review</a></p>', 1
 ), encoding='utf8')
+
+# Commit-specific evidence for the Build 9 UTF-8 polish.
+encoding_source = TOOLS.parent / 'review-evidence/build-9-utf8'
+encoding_output = OUT / 'build-9-utf8'
+encoding_output.mkdir(parents=True, exist_ok=True)
+allowed_encoding = {f'{key}-{width}.{ext}' for key in 'ABCD' for width in (390, 1440) for ext in ('mp4', 'jpg')}
+allowed_encoding.update({f'{key}-{width}.{ext}' for key, ext in [('cta', 'png'), ('homepage', 'jpg')] for width in (390, 1440)})
+allowed_encoding.update({'index.html', 'verification.json'})
+exported_encoding = set()
+with ZipFile(encoding_output / 'Build-9-UTF8-Public-Evidence.zip', 'w', ZIP_DEFLATED) as bundle:
+    for line in (encoding_source / 'MANIFEST.sha256').read_text(encoding='ascii').splitlines():
+        digest, name = line.split('  ', 1)
+        source = encoding_source / name
+        if name not in allowed_encoding or name in exported_encoding or sha256(source.read_bytes()).hexdigest() != digest:
+            raise ValueError('Unexpected Build 9 encoding evidence: ' + name)
+        exported_encoding.add(name)
+        shutil.copyfile(source, encoding_output / name)
+        bundle.write(source, name)
+    if exported_encoding != allowed_encoding:
+        raise ValueError('Incomplete Build 9 encoding evidence')
+    bundle.write(encoding_source / 'MANIFEST.sha256', 'MANIFEST.sha256')
+shutil.copyfile(encoding_source / 'MANIFEST.sha256', encoding_output / 'MANIFEST.sha256')
+landing.write_text(landing.read_text(encoding='utf8').replace(
+    '<main>', '<main><p><a href="build-9-utf8/">Open the corrected Build 9 review</a></p>', 1
+), encoding='utf8')

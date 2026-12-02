@@ -1,0 +1,21 @@
+{
+  "websiteRevision": "6665d4aec391c074d351239da31a9fa9dce15909",
+  "parentWebsiteRevision": "026ddca58ceba2045c4d144a9e30b3b0a9871f68",
+  "correctedHomepageSequences": 26,
+  "correctionCounts": {
+    "’": 9,
+    "→": 1,
+    "·": 6,
+    "↗": 9,
+    "©": 1
+  },
+  "copyFiles": [
+    "index.html"
+  ],
+  "utf8HTMLHeads": 33,
+  "verifiedTextFilesPerEdition": 61,
+  "screenedAndInternalEditionsChecked": 2,
+  "correctedBrowserHeading": "Start your vessel’s Boat Book.",
+  "browserPageViewportChecks": 66,
+  "consultantMediaScope": "Only release-compatible imagery. The private technical relief and full website are distributed in the private offline handoff."
+}
