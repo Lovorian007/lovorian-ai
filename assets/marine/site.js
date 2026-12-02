@@ -17,6 +17,28 @@ if (explorer) {
     record: 'Engine room / Port engine',
     evidence: 'Port engine / Supporting evidence'
   };
+  const questions = [...document.querySelectorAll('[data-question]')];
+  const answers = [...document.querySelectorAll('.answer')];
+  const back = explorer.querySelector('.return-question');
+  let selectedQuestion;
+  function selectQuestion(index, focus) {
+    selectedQuestion = questions[index];
+    questions.forEach((question, i) => {
+      question.setAttribute('aria-current', String(i === index));
+      answers[i].hidden = i !== index;
+    });
+    if (focus) answers[index].focus();
+  }
+  questions.forEach((question, index) => question.addEventListener('click', event => {
+    event.preventDefault();
+    selectQuestion(index, true);
+  }));
+  const linkedQuestion = answers.findIndex(answer => '#' + answer.id === location.hash);
+  selectQuestion(Math.max(0, linkedQuestion), false);
+  back.addEventListener('click', () => {
+    selectedQuestion.focus();
+    selectedQuestion.scrollIntoView({block: 'center'});
+  });
   function showStage(id, moveFocus) {
     const current = stages.find(stage => stage.id === id);
     if (!current) return;
@@ -26,12 +48,22 @@ if (explorer) {
       control.setAttribute('aria-pressed', String(selected));
     }
     explorer.querySelector('.crumb').textContent = 'Boat Book / ' + trails[id];
-    if (moveFocus) current.focus();
+    explorer.dataset.stage = id;
+    if (moveFocus) {
+      current.focus({preventScroll: true});
+      const heading = current.querySelector('h2');
+      const bounds = heading.getBoundingClientRect();
+      if (bounds.top < 24 || bounds.bottom > innerHeight / 2) {
+        heading.scrollIntoView({block: 'start'});
+      }
+    }
   }
   document.addEventListener('click', event => {
     const control = event.target.closest('[data-show]');
     if (!control) return;
     event.preventDefault();
+    if (control.closest('.answer')) back.hidden = false;
+    else if (!control.closest('.step')) back.hidden = true;
     showStage(control.dataset.show, true);
   });
   showStage(Object.hasOwn(trails, location.hash.slice(1)) ? location.hash.slice(1) : 'room', false);
