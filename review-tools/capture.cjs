@@ -3,7 +3,7 @@ const {chromium}=require('playwright-core');
 const binary=require('@sparticuz/chromium');
 const base=process.argv[2]||'http://127.0.0.1:8767';
 const out=process.env.CAPTURE_DIR;fs.mkdirSync(out,{recursive:true});
-(async()=>{const b=await chromium.launch({headless:true,executablePath:await binary.executablePath(),args:binary.args});try{
+(async()=>{const b=await chromium.launch({headless:true,executablePath:await binary.executablePath(),args:binary.args.filter(arg => arg !== '--single-process')});try{
 const rows=[],fail=[],files=fs.readdirSync('.').filter(f=>f.endsWith('.html'));
 for(const width of [390,820,1440]){
 const p=await b.newPage({viewport:{width,height:width>900?900:844},deviceScaleFactor:1,reducedMotion:'reduce'});
