@@ -1,0 +1,8351 @@
+{
+  "browser": "158.0.8127.37",
+  "conditions": "Chrome headless, local static HTTP, DPR 1, real CSS viewport, reduced motion. Keyboard through Playwright. No external network or submissions. CSS dimensions measure page layout, not a statement of complete WCAG compliance.",
+  "pages": [
+    {
+      "width": 390,
+      "height": 844,
+      "page": "about.html",
+      "overflow": 0,
+      "visibleControls": 10,
+      "targetCandidatesUnder24": 8,
+      "title": "About Lucas Rigg | Founder of Lovorian Consulting"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "page": "audit-payment.html",
+      "overflow": 0,
+      "visibleControls": 9,
+      "targetCandidatesUnder24": 7,
+      "title": "Continue to Payment | Lovorian Consulting"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "page": "audit.html",
+      "overflow": 0,
+      "visibleControls": 14,
+      "targetCandidatesUnder24": 9,
+      "title": "Digital Presence Audit | Lovorian Consulting"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "page": "boat-books.html",
+      "overflow": 0,
+      "visibleControls": 20,
+      "targetCandidatesUnder24": 0,
+      "title": "Boat Books | Lovorian Marine Intelligence"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "page": "book-reference.html",
+      "overflow": 0,
+      "visibleControls": 12,
+      "targetCandidatesUnder24": 0,
+      "title": "JENICA | Chapter reading room | Lovorian Marine Intelligence"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "page": "book.html",
+      "overflow": 0,
+      "visibleControls": 6,
+      "targetCandidatesUnder24": 0,
+      "title": "JENICA | The Owner’s Book | Lovorian Marine Intelligence"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "page": "consulting.html",
+      "overflow": 0,
+      "visibleControls": 12,
+      "targetCandidatesUnder24": 7,
+      "title": "Lovorian Consulting | AI Visibility Audits for Southern California Businesses"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "page": "contact.html",
+      "overflow": 0,
+      "visibleControls": 15,
+      "targetCandidatesUnder24": 7,
+      "title": "Contact Lovorian Consulting | Torrance, CA — Southern California"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "page": "index.html",
+      "overflow": 0,
+      "visibleControls": 28,
+      "targetCandidatesUnder24": 0,
+      "title": "Lovorian Marine Intelligence | A clearer record for your vessel"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "page": "jenica.html",
+      "overflow": 0,
+      "visibleControls": 31,
+      "targetCandidatesUnder24": 0,
+      "title": "Explore JENICA | Lovorian Marine Intelligence"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "page": "marine-contact.html",
+      "overflow": 0,
+      "visibleControls": 23,
+      "targetCandidatesUnder24": 4,
+      "title": "Marine Inquiry | Lovorian Marine Intelligence"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "page": "marine-thanks.html",
+      "overflow": 0,
+      "visibleControls": 9,
+      "targetCandidatesUnder24": 0,
+      "title": "Thank You | Lovorian Marine Intelligence"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "page": "pre-survey.html",
+      "overflow": 0,
+      "visibleControls": 12,
+      "targetCandidatesUnder24": 0,
+      "title": "Pre-Survey Reports | Lovorian Marine Intelligence"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "page": "services.html",
+      "overflow": 0,
+      "visibleControls": 13,
+      "targetCandidatesUnder24": 8,
+      "title": "The Lovorian Path | Five-Stage AI Services for Southern California Businesses"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "page": "start-audit.html",
+      "overflow": 0,
+      "visibleControls": 13,
+      "targetCandidatesUnder24": 7,
+      "title": "Start Your Audit | Lovorian Consulting"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "page": "thank-you.html",
+      "overflow": 0,
+      "visibleControls": 9,
+      "targetCandidatesUnder24": 7,
+      "title": "Thank You | Lovorian Consulting"
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "page": "work.html",
+      "overflow": 0,
+      "visibleControls": 9,
+      "targetCandidatesUnder24": 7,
+      "title": "Case Studies Coming Soon | Lovorian Consulting"
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "page": "about.html",
+      "overflow": 0,
+      "visibleControls": 10,
+      "targetCandidatesUnder24": 8,
+      "title": "About Lucas Rigg | Founder of Lovorian Consulting"
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "page": "audit-payment.html",
+      "overflow": 0,
+      "visibleControls": 9,
+      "targetCandidatesUnder24": 7,
+      "title": "Continue to Payment | Lovorian Consulting"
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "page": "audit.html",
+      "overflow": 0,
+      "visibleControls": 14,
+      "targetCandidatesUnder24": 9,
+      "title": "Digital Presence Audit | Lovorian Consulting"
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "page": "boat-books.html",
+      "overflow": 0,
+      "visibleControls": 24,
+      "targetCandidatesUnder24": 0,
+      "title": "Boat Books | Lovorian Marine Intelligence"
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "page": "book-reference.html",
+      "overflow": 0,
+      "visibleControls": 24,
+      "targetCandidatesUnder24": 0,
+      "title": "JENICA | Chapter reading room | Lovorian Marine Intelligence"
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "page": "book.html",
+      "overflow": 0,
+      "visibleControls": 6,
+      "targetCandidatesUnder24": 0,
+      "title": "JENICA | The Owner’s Book | Lovorian Marine Intelligence"
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "page": "consulting.html",
+      "overflow": 0,
+      "visibleControls": 12,
+      "targetCandidatesUnder24": 7,
+      "title": "Lovorian Consulting | AI Visibility Audits for Southern California Businesses"
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "page": "contact.html",
+      "overflow": 0,
+      "visibleControls": 15,
+      "targetCandidatesUnder24": 7,
+      "title": "Contact Lovorian Consulting | Torrance, CA — Southern California"
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "page": "index.html",
+      "overflow": 0,
+      "visibleControls": 32,
+      "targetCandidatesUnder24": 0,
+      "title": "Lovorian Marine Intelligence | A clearer record for your vessel"
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "page": "jenica.html",
+      "overflow": 0,
+      "visibleControls": 35,
+      "targetCandidatesUnder24": 0,
+      "title": "Explore JENICA | Lovorian Marine Intelligence"
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "page": "marine-contact.html",
+      "overflow": 0,
+      "visibleControls": 27,
+      "targetCandidatesUnder24": 6,
+      "title": "Marine Inquiry | Lovorian Marine Intelligence"
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "page": "marine-thanks.html",
+      "overflow": 0,
+      "visibleControls": 13,
+      "targetCandidatesUnder24": 0,
+      "title": "Thank You | Lovorian Marine Intelligence"
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "page": "pre-survey.html",
+      "overflow": 0,
+      "visibleControls": 16,
+      "targetCandidatesUnder24": 0,
+      "title": "Pre-Survey Reports | Lovorian Marine Intelligence"
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "page": "services.html",
+      "overflow": 0,
+      "visibleControls": 13,
+      "targetCandidatesUnder24": 8,
+      "title": "The Lovorian Path | Five-Stage AI Services for Southern California Businesses"
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "page": "start-audit.html",
+      "overflow": 0,
+      "visibleControls": 13,
+      "targetCandidatesUnder24": 7,
+      "title": "Start Your Audit | Lovorian Consulting"
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "page": "thank-you.html",
+      "overflow": 0,
+      "visibleControls": 9,
+      "targetCandidatesUnder24": 7,
+      "title": "Thank You | Lovorian Consulting"
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "page": "work.html",
+      "overflow": 0,
+      "visibleControls": 9,
+      "targetCandidatesUnder24": 7,
+      "title": "Case Studies Coming Soon | Lovorian Consulting"
+    },
+    {
+      "width": 320,
+      "height": 844,
+      "page": "about.html",
+      "overflow": 0,
+      "visibleControls": 10,
+      "targetCandidatesUnder24": 8,
+      "title": "About Lucas Rigg | Founder of Lovorian Consulting"
+    },
+    {
+      "width": 320,
+      "height": 844,
+      "page": "audit-payment.html",
+      "overflow": 0,
+      "visibleControls": 9,
+      "targetCandidatesUnder24": 7,
+      "title": "Continue to Payment | Lovorian Consulting"
+    },
+    {
+      "width": 320,
+      "height": 844,
+      "page": "audit.html",
+      "overflow": 0,
+      "visibleControls": 14,
+      "targetCandidatesUnder24": 9,
+      "title": "Digital Presence Audit | Lovorian Consulting"
+    },
+    {
+      "width": 320,
+      "height": 844,
+      "page": "boat-books.html",
+      "overflow": 0,
+      "visibleControls": 20,
+      "targetCandidatesUnder24": 0,
+      "title": "Boat Books | Lovorian Marine Intelligence"
+    },
+    {
+      "width": 320,
+      "height": 844,
+      "page": "book-reference.html",
+      "overflow": 0,
+      "visibleControls": 12,
+      "targetCandidatesUnder24": 0,
+      "title": "JENICA | Chapter reading room | Lovorian Marine Intelligence"
+    },
+    {
+      "width": 320,
+      "height": 844,
+      "page": "book.html",
+      "overflow": 0,
+      "visibleControls": 6,
+      "targetCandidatesUnder24": 0,
+      "title": "JENICA | The Owner’s Book | Lovorian Marine Intelligence"
+    },
+    {
+      "width": 320,
+      "height": 844,
+      "page": "consulting.html",
+      "overflow": 0,
+      "visibleControls": 12,
+      "targetCandidatesUnder24": 7,
+      "title": "Lovorian Consulting | AI Visibility Audits for Southern California Businesses"
+    },
+    {
+      "width": 320,
+      "height": 844,
+      "page": "contact.html",
+      "overflow": 0,
+      "visibleControls": 15,
+      "targetCandidatesUnder24": 7,
+      "title": "Contact Lovorian Consulting | Torrance, CA — Southern California"
+    },
+    {
+      "width": 320,
+      "height": 844,
+      "page": "index.html",
+      "overflow": 0,
+      "visibleControls": 28,
+      "targetCandidatesUnder24": 0,
+      "title": "Lovorian Marine Intelligence | A clearer record for your vessel"
+    },
+    {
+      "width": 320,
+      "height": 844,
+      "page": "jenica.html",
+      "overflow": 0,
+      "visibleControls": 31,
+      "targetCandidatesUnder24": 0,
+      "title": "Explore JENICA | Lovorian Marine Intelligence"
+    },
+    {
+      "width": 320,
+      "height": 844,
+      "page": "marine-contact.html",
+      "overflow": 0,
+      "visibleControls": 23,
+      "targetCandidatesUnder24": 4,
+      "title": "Marine Inquiry | Lovorian Marine Intelligence"
+    },
+    {
+      "width": 320,
+      "height": 844,
+      "page": "marine-thanks.html",
+      "overflow": 0,
+      "visibleControls": 9,
+      "targetCandidatesUnder24": 0,
+      "title": "Thank You | Lovorian Marine Intelligence"
+    },
+    {
+      "width": 320,
+      "height": 844,
+      "page": "pre-survey.html",
+      "overflow": 0,
+      "visibleControls": 12,
+      "targetCandidatesUnder24": 0,
+      "title": "Pre-Survey Reports | Lovorian Marine Intelligence"
+    },
+    {
+      "width": 320,
+      "height": 844,
+      "page": "services.html",
+      "overflow": 0,
+      "visibleControls": 13,
+      "targetCandidatesUnder24": 7,
+      "title": "The Lovorian Path | Five-Stage AI Services for Southern California Businesses"
+    },
+    {
+      "width": 320,
+      "height": 844,
+      "page": "start-audit.html",
+      "overflow": 0,
+      "visibleControls": 13,
+      "targetCandidatesUnder24": 7,
+      "title": "Start Your Audit | Lovorian Consulting"
+    },
+    {
+      "width": 320,
+      "height": 844,
+      "page": "thank-you.html",
+      "overflow": 0,
+      "visibleControls": 9,
+      "targetCandidatesUnder24": 7,
+      "title": "Thank You | Lovorian Consulting"
+    },
+    {
+      "width": 320,
+      "height": 844,
+      "page": "work.html",
+      "overflow": 0,
+      "visibleControls": 9,
+      "targetCandidatesUnder24": 7,
+      "title": "Case Studies Coming Soon | Lovorian Consulting"
+    },
+    {
+      "width": 768,
+      "height": 844,
+      "page": "about.html",
+      "overflow": 0,
+      "visibleControls": 10,
+      "targetCandidatesUnder24": 7,
+      "title": "About Lucas Rigg | Founder of Lovorian Consulting"
+    },
+    {
+      "width": 768,
+      "height": 844,
+      "page": "audit-payment.html",
+      "overflow": 0,
+      "visibleControls": 9,
+      "targetCandidatesUnder24": 6,
+      "title": "Continue to Payment | Lovorian Consulting"
+    },
+    {
+      "width": 768,
+      "height": 844,
+      "page": "audit.html",
+      "overflow": 0,
+      "visibleControls": 14,
+      "targetCandidatesUnder24": 8,
+      "title": "Digital Presence Audit | Lovorian Consulting"
+    },
+    {
+      "width": 768,
+      "height": 844,
+      "page": "boat-books.html",
+      "overflow": 0,
+      "visibleControls": 20,
+      "targetCandidatesUnder24": 0,
+      "title": "Boat Books | Lovorian Marine Intelligence"
+    },
+    {
+      "width": 768,
+      "height": 844,
+      "page": "book-reference.html",
+      "overflow": 0,
+      "visibleControls": 12,
+      "targetCandidatesUnder24": 0,
+      "title": "JENICA | Chapter reading room | Lovorian Marine Intelligence"
+    },
+    {
+      "width": 768,
+      "height": 844,
+      "page": "book.html",
+      "overflow": 0,
+      "visibleControls": 6,
+      "targetCandidatesUnder24": 0,
+      "title": "JENICA | The Owner’s Book | Lovorian Marine Intelligence"
+    },
+    {
+      "width": 768,
+      "height": 844,
+      "page": "consulting.html",
+      "overflow": 0,
+      "visibleControls": 12,
+      "targetCandidatesUnder24": 6,
+      "title": "Lovorian Consulting | AI Visibility Audits for Southern California Businesses"
+    },
+    {
+      "width": 768,
+      "height": 844,
+      "page": "contact.html",
+      "overflow": 0,
+      "visibleControls": 15,
+      "targetCandidatesUnder24": 6,
+      "title": "Contact Lovorian Consulting | Torrance, CA — Southern California"
+    },
+    {
+      "width": 768,
+      "height": 844,
+      "page": "index.html",
+      "overflow": 0,
+      "visibleControls": 28,
+      "targetCandidatesUnder24": 0,
+      "title": "Lovorian Marine Intelligence | A clearer record for your vessel"
+    },
+    {
+      "width": 768,
+      "height": 844,
+      "page": "jenica.html",
+      "overflow": 0,
+      "visibleControls": 31,
+      "targetCandidatesUnder24": 0,
+      "title": "Explore JENICA | Lovorian Marine Intelligence"
+    },
+    {
+      "width": 768,
+      "height": 844,
+      "page": "marine-contact.html",
+      "overflow": 0,
+      "visibleControls": 23,
+      "targetCandidatesUnder24": 4,
+      "title": "Marine Inquiry | Lovorian Marine Intelligence"
+    },
+    {
+      "width": 768,
+      "height": 844,
+      "page": "marine-thanks.html",
+      "overflow": 0,
+      "visibleControls": 9,
+      "targetCandidatesUnder24": 0,
+      "title": "Thank You | Lovorian Marine Intelligence"
+    },
+    {
+      "width": 768,
+      "height": 844,
+      "page": "pre-survey.html",
+      "overflow": 0,
+      "visibleControls": 12,
+      "targetCandidatesUnder24": 0,
+      "title": "Pre-Survey Reports | Lovorian Marine Intelligence"
+    },
+    {
+      "width": 768,
+      "height": 844,
+      "page": "services.html",
+      "overflow": 0,
+      "visibleControls": 13,
+      "targetCandidatesUnder24": 7,
+      "title": "The Lovorian Path | Five-Stage AI Services for Southern California Businesses"
+    },
+    {
+      "width": 768,
+      "height": 844,
+      "page": "start-audit.html",
+      "overflow": 0,
+      "visibleControls": 13,
+      "targetCandidatesUnder24": 6,
+      "title": "Start Your Audit | Lovorian Consulting"
+    },
+    {
+      "width": 768,
+      "height": 844,
+      "page": "thank-you.html",
+      "overflow": 0,
+      "visibleControls": 9,
+      "targetCandidatesUnder24": 6,
+      "title": "Thank You | Lovorian Consulting"
+    },
+    {
+      "width": 768,
+      "height": 844,
+      "page": "work.html",
+      "overflow": 0,
+      "visibleControls": 9,
+      "targetCandidatesUnder24": 6,
+      "title": "Case Studies Coming Soon | Lovorian Consulting"
+    },
+    {
+      "width": 820,
+      "height": 844,
+      "page": "about.html",
+      "overflow": 0,
+      "visibleControls": 10,
+      "targetCandidatesUnder24": 7,
+      "title": "About Lucas Rigg | Founder of Lovorian Consulting"
+    },
+    {
+      "width": 820,
+      "height": 844,
+      "page": "audit-payment.html",
+      "overflow": 0,
+      "visibleControls": 9,
+      "targetCandidatesUnder24": 6,
+      "title": "Continue to Payment | Lovorian Consulting"
+    },
+    {
+      "width": 820,
+      "height": 844,
+      "page": "audit.html",
+      "overflow": 0,
+      "visibleControls": 14,
+      "targetCandidatesUnder24": 8,
+      "title": "Digital Presence Audit | Lovorian Consulting"
+    },
+    {
+      "width": 820,
+      "height": 844,
+      "page": "boat-books.html",
+      "overflow": 0,
+      "visibleControls": 20,
+      "targetCandidatesUnder24": 0,
+      "title": "Boat Books | Lovorian Marine Intelligence"
+    },
+    {
+      "width": 820,
+      "height": 844,
+      "page": "book-reference.html",
+      "overflow": 0,
+      "visibleControls": 12,
+      "targetCandidatesUnder24": 0,
+      "title": "JENICA | Chapter reading room | Lovorian Marine Intelligence"
+    },
+    {
+      "width": 820,
+      "height": 844,
+      "page": "book.html",
+      "overflow": 0,
+      "visibleControls": 6,
+      "targetCandidatesUnder24": 0,
+      "title": "JENICA | The Owner’s Book | Lovorian Marine Intelligence"
+    },
+    {
+      "width": 820,
+      "height": 844,
+      "page": "consulting.html",
+      "overflow": 0,
+      "visibleControls": 12,
+      "targetCandidatesUnder24": 6,
+      "title": "Lovorian Consulting | AI Visibility Audits for Southern California Businesses"
+    },
+    {
+      "width": 820,
+      "height": 844,
+      "page": "contact.html",
+      "overflow": 0,
+      "visibleControls": 15,
+      "targetCandidatesUnder24": 6,
+      "title": "Contact Lovorian Consulting | Torrance, CA — Southern California"
+    },
+    {
+      "width": 820,
+      "height": 844,
+      "page": "index.html",
+      "overflow": 0,
+      "visibleControls": 28,
+      "targetCandidatesUnder24": 0,
+      "title": "Lovorian Marine Intelligence | A clearer record for your vessel"
+    },
+    {
+      "width": 820,
+      "height": 844,
+      "page": "jenica.html",
+      "overflow": 0,
+      "visibleControls": 31,
+      "targetCandidatesUnder24": 0,
+      "title": "Explore JENICA | Lovorian Marine Intelligence"
+    },
+    {
+      "width": 820,
+      "height": 844,
+      "page": "marine-contact.html",
+      "overflow": 0,
+      "visibleControls": 23,
+      "targetCandidatesUnder24": 4,
+      "title": "Marine Inquiry | Lovorian Marine Intelligence"
+    },
+    {
+      "width": 820,
+      "height": 844,
+      "page": "marine-thanks.html",
+      "overflow": 0,
+      "visibleControls": 9,
+      "targetCandidatesUnder24": 0,
+      "title": "Thank You | Lovorian Marine Intelligence"
+    },
+    {
+      "width": 820,
+      "height": 844,
+      "page": "pre-survey.html",
+      "overflow": 0,
+      "visibleControls": 12,
+      "targetCandidatesUnder24": 0,
+      "title": "Pre-Survey Reports | Lovorian Marine Intelligence"
+    },
+    {
+      "width": 820,
+      "height": 844,
+      "page": "services.html",
+      "overflow": 0,
+      "visibleControls": 13,
+      "targetCandidatesUnder24": 7,
+      "title": "The Lovorian Path | Five-Stage AI Services for Southern California Businesses"
+    },
+    {
+      "width": 820,
+      "height": 844,
+      "page": "start-audit.html",
+      "overflow": 0,
+      "visibleControls": 13,
+      "targetCandidatesUnder24": 6,
+      "title": "Start Your Audit | Lovorian Consulting"
+    },
+    {
+      "width": 820,
+      "height": 844,
+      "page": "thank-you.html",
+      "overflow": 0,
+      "visibleControls": 9,
+      "targetCandidatesUnder24": 6,
+      "title": "Thank You | Lovorian Consulting"
+    },
+    {
+      "width": 820,
+      "height": 844,
+      "page": "work.html",
+      "overflow": 0,
+      "visibleControls": 9,
+      "targetCandidatesUnder24": 6,
+      "title": "Case Studies Coming Soon | Lovorian Consulting"
+    },
+    {
+      "width": 1024,
+      "height": 844,
+      "page": "about.html",
+      "overflow": 0,
+      "visibleControls": 10,
+      "targetCandidatesUnder24": 8,
+      "title": "About Lucas Rigg | Founder of Lovorian Consulting"
+    },
+    {
+      "width": 1024,
+      "height": 844,
+      "page": "audit-payment.html",
+      "overflow": 0,
+      "visibleControls": 9,
+      "targetCandidatesUnder24": 7,
+      "title": "Continue to Payment | Lovorian Consulting"
+    },
+    {
+      "width": 1024,
+      "height": 844,
+      "page": "audit.html",
+      "overflow": 0,
+      "visibleControls": 14,
+      "targetCandidatesUnder24": 9,
+      "title": "Digital Presence Audit | Lovorian Consulting"
+    },
+    {
+      "width": 1024,
+      "height": 844,
+      "page": "boat-books.html",
+      "overflow": 0,
+      "visibleControls": 24,
+      "targetCandidatesUnder24": 0,
+      "title": "Boat Books | Lovorian Marine Intelligence"
+    },
+    {
+      "width": 1024,
+      "height": 844,
+      "page": "book-reference.html",
+      "overflow": 0,
+      "visibleControls": 24,
+      "targetCandidatesUnder24": 0,
+      "title": "JENICA | Chapter reading room | Lovorian Marine Intelligence"
+    },
+    {
+      "width": 1024,
+      "height": 844,
+      "page": "book.html",
+      "overflow": 0,
+      "visibleControls": 6,
+      "targetCandidatesUnder24": 0,
+      "title": "JENICA | The Owner’s Book | Lovorian Marine Intelligence"
+    },
+    {
+      "width": 1024,
+      "height": 844,
+      "page": "consulting.html",
+      "overflow": 0,
+      "visibleControls": 12,
+      "targetCandidatesUnder24": 7,
+      "title": "Lovorian Consulting | AI Visibility Audits for Southern California Businesses"
+    },
+    {
+      "width": 1024,
+      "height": 844,
+      "page": "contact.html",
+      "overflow": 0,
+      "visibleControls": 15,
+      "targetCandidatesUnder24": 7,
+      "title": "Contact Lovorian Consulting | Torrance, CA — Southern California"
+    },
+    {
+      "width": 1024,
+      "height": 844,
+      "page": "index.html",
+      "overflow": 0,
+      "visibleControls": 32,
+      "targetCandidatesUnder24": 0,
+      "title": "Lovorian Marine Intelligence | A clearer record for your vessel"
+    },
+    {
+      "width": 1024,
+      "height": 844,
+      "page": "jenica.html",
+      "overflow": 0,
+      "visibleControls": 35,
+      "targetCandidatesUnder24": 0,
+      "title": "Explore JENICA | Lovorian Marine Intelligence"
+    },
+    {
+      "width": 1024,
+      "height": 844,
+      "page": "marine-contact.html",
+      "overflow": 0,
+      "visibleControls": 27,
+      "targetCandidatesUnder24": 5,
+      "title": "Marine Inquiry | Lovorian Marine Intelligence"
+    },
+    {
+      "width": 1024,
+      "height": 844,
+      "page": "marine-thanks.html",
+      "overflow": 0,
+      "visibleControls": 13,
+      "targetCandidatesUnder24": 0,
+      "title": "Thank You | Lovorian Marine Intelligence"
+    },
+    {
+      "width": 1024,
+      "height": 844,
+      "page": "pre-survey.html",
+      "overflow": 0,
+      "visibleControls": 16,
+      "targetCandidatesUnder24": 0,
+      "title": "Pre-Survey Reports | Lovorian Marine Intelligence"
+    },
+    {
+      "width": 1024,
+      "height": 844,
+      "page": "services.html",
+      "overflow": 0,
+      "visibleControls": 13,
+      "targetCandidatesUnder24": 8,
+      "title": "The Lovorian Path | Five-Stage AI Services for Southern California Businesses"
+    },
+    {
+      "width": 1024,
+      "height": 844,
+      "page": "start-audit.html",
+      "overflow": 0,
+      "visibleControls": 13,
+      "targetCandidatesUnder24": 7,
+      "title": "Start Your Audit | Lovorian Consulting"
+    },
+    {
+      "width": 1024,
+      "height": 844,
+      "page": "thank-you.html",
+      "overflow": 0,
+      "visibleControls": 9,
+      "targetCandidatesUnder24": 7,
+      "title": "Thank You | Lovorian Consulting"
+    },
+    {
+      "width": 1024,
+      "height": 844,
+      "page": "work.html",
+      "overflow": 0,
+      "visibleControls": 9,
+      "targetCandidatesUnder24": 7,
+      "title": "Case Studies Coming Soon | Lovorian Consulting"
+    }
+  ],
+  "checks": [
+    {
+      "width": 390,
+      "page": "about.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 390,
+      "page": "about.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 390,
+      "page": "about.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 390,
+      "page": "about.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 390,
+      "page": "audit-payment.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 390,
+      "page": "audit-payment.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 390,
+      "page": "audit-payment.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 390,
+      "page": "audit-payment.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 390,
+      "page": "audit-payment.html",
+      "check": "manual-only payment after inherited five-second window",
+      "pass": true,
+      "detail": [
+        "Continue to Payment — $500"
+      ]
+    },
+    {
+      "width": 390,
+      "page": "audit.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 390,
+      "page": "audit.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 390,
+      "page": "audit.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 390,
+      "page": "audit.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 390,
+      "page": "boat-books.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 390,
+      "page": "boat-books.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 390,
+      "page": "boat-books.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 390,
+      "page": "boat-books.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 390,
+      "page": "book-reference.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 390,
+      "page": "book-reference.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 390,
+      "page": "book-reference.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 390,
+      "page": "book-reference.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 390,
+      "page": "book.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 390,
+      "page": "book.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 390,
+      "page": "book.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 390,
+      "page": "book.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 390,
+      "page": "consulting.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 390,
+      "page": "consulting.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 390,
+      "page": "consulting.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 390,
+      "page": "consulting.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 390,
+      "page": "consulting.html",
+      "check": "navigation to index.html",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 390,
+      "page": "consulting.html",
+      "check": "navigation to audit.html",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 390,
+      "page": "consulting.html",
+      "check": "navigation to services.html",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 390,
+      "page": "consulting.html",
+      "check": "navigation to contact.html",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 390,
+      "page": "contact.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 390,
+      "page": "contact.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 390,
+      "page": "contact.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 390,
+      "page": "contact.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 390,
+      "page": "contact.html",
+      "check": "form identification, destination, required fields and labels",
+      "pass": true,
+      "detail": "contact"
+    },
+    {
+      "width": 390,
+      "page": "index.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 390,
+      "page": "index.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 390,
+      "page": "index.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 390,
+      "page": "index.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 390,
+      "page": "index.html",
+      "check": "three original photograph controls",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 390,
+      "page": "index.html",
+      "check": "photograph chapter marker helm-card",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 390,
+      "page": "index.html",
+      "check": "photograph chapter marker deck-card",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 390,
+      "page": "index.html",
+      "check": "photograph chapter marker machinery-card",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 390,
+      "page": "index.html",
+      "check": "menu opens with Space",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 390,
+      "page": "index.html",
+      "check": "menu Tab enters navigation",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 390,
+      "page": "index.html",
+      "check": "menu closes with Enter",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 390,
+      "page": "jenica.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 390,
+      "page": "jenica.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 390,
+      "page": "jenica.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 390,
+      "page": "jenica.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 390,
+      "page": "jenica.html",
+      "check": "keyboard engine state, hash, focus, overflow",
+      "pass": true,
+      "detail": {
+        "focus": "engine",
+        "hash": "#engine",
+        "overflow": 0,
+        "outline": "none"
+      }
+    },
+    {
+      "width": 390,
+      "page": "jenica.html",
+      "check": "keyboard record state, hash, focus, overflow",
+      "pass": true,
+      "detail": {
+        "focus": "record",
+        "hash": "#record",
+        "overflow": 0,
+        "outline": "none"
+      }
+    },
+    {
+      "width": 390,
+      "page": "jenica.html",
+      "check": "model and serial",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 390,
+      "page": "jenica.html",
+      "check": "keyboard evidence state, hash, focus, overflow",
+      "pass": true,
+      "detail": {
+        "focus": "evidence",
+        "hash": "#evidence",
+        "overflow": 0,
+        "outline": "none"
+      }
+    },
+    {
+      "width": 390,
+      "page": "jenica.html",
+      "check": "candidate photograph decodes in evidence state",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 390,
+      "page": "jenica.html",
+      "check": "document and photo qualifications",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 390,
+      "page": "jenica.html",
+      "check": "scripted journey completed (not human timing)",
+      "pass": true,
+      "detail": 379
+    },
+    {
+      "width": 390,
+      "page": "jenica.html",
+      "check": "refresh evidence",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 390,
+      "page": "jenica.html",
+      "check": "Back to record",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 390,
+      "page": "jenica.html",
+      "check": "Forward to evidence",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 390,
+      "page": "jenica.html",
+      "check": "record return",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 390,
+      "page": "jenica.html",
+      "check": "question 1 visible, focused",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 390,
+      "page": "jenica.html",
+      "check": "question 1 return retains focus and answer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 390,
+      "page": "jenica.html",
+      "check": "question 2 visible, focused",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 390,
+      "page": "jenica.html",
+      "check": "question 2 return retains focus and answer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 390,
+      "page": "jenica.html",
+      "check": "question 3 visible, focused",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 390,
+      "page": "jenica.html",
+      "check": "question 3 return retains focus and answer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 390,
+      "page": "marine-contact.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 390,
+      "page": "marine-contact.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 390,
+      "page": "marine-contact.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 390,
+      "page": "marine-contact.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 390,
+      "page": "marine-contact.html",
+      "check": "form identification, destination, required fields and labels",
+      "pass": true,
+      "detail": "marine-contact"
+    },
+    {
+      "width": 390,
+      "page": "marine-thanks.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 390,
+      "page": "marine-thanks.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 390,
+      "page": "marine-thanks.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 390,
+      "page": "marine-thanks.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 390,
+      "page": "pre-survey.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 390,
+      "page": "pre-survey.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 390,
+      "page": "pre-survey.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 390,
+      "page": "pre-survey.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 390,
+      "page": "services.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 390,
+      "page": "services.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 390,
+      "page": "services.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 390,
+      "page": "services.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 390,
+      "page": "start-audit.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 390,
+      "page": "start-audit.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 390,
+      "page": "start-audit.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 390,
+      "page": "start-audit.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 390,
+      "page": "start-audit.html",
+      "check": "form identification, destination, required fields and labels",
+      "pass": true,
+      "detail": "start-audit"
+    },
+    {
+      "width": 390,
+      "page": "thank-you.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 390,
+      "page": "thank-you.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 390,
+      "page": "thank-you.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 390,
+      "page": "thank-you.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 390,
+      "page": "work.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 390,
+      "page": "work.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 390,
+      "page": "work.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 390,
+      "page": "work.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1440,
+      "page": "about.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 1440,
+      "page": "about.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 1440,
+      "page": "about.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 1440,
+      "page": "about.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1440,
+      "page": "audit-payment.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 1440,
+      "page": "audit-payment.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 1440,
+      "page": "audit-payment.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 1440,
+      "page": "audit-payment.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1440,
+      "page": "audit.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 1440,
+      "page": "audit.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 1440,
+      "page": "audit.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 1440,
+      "page": "audit.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1440,
+      "page": "boat-books.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 1440,
+      "page": "boat-books.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 1440,
+      "page": "boat-books.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 1440,
+      "page": "boat-books.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1440,
+      "page": "book-reference.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 1440,
+      "page": "book-reference.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 1440,
+      "page": "book-reference.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 1440,
+      "page": "book-reference.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1440,
+      "page": "book.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 1440,
+      "page": "book.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 1440,
+      "page": "book.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 1440,
+      "page": "book.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1440,
+      "page": "consulting.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 1440,
+      "page": "consulting.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 1440,
+      "page": "consulting.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 1440,
+      "page": "consulting.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1440,
+      "page": "consulting.html",
+      "check": "navigation to index.html",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1440,
+      "page": "consulting.html",
+      "check": "navigation to audit.html",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1440,
+      "page": "consulting.html",
+      "check": "navigation to services.html",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1440,
+      "page": "consulting.html",
+      "check": "navigation to contact.html",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1440,
+      "page": "contact.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 1440,
+      "page": "contact.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 1440,
+      "page": "contact.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 1440,
+      "page": "contact.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1440,
+      "page": "index.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 1440,
+      "page": "index.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 1440,
+      "page": "index.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 1440,
+      "page": "index.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1440,
+      "page": "index.html",
+      "check": "three original photograph controls",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1440,
+      "page": "index.html",
+      "check": "photograph chapter marker helm-card",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1440,
+      "page": "index.html",
+      "check": "photograph chapter marker deck-card",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1440,
+      "page": "index.html",
+      "check": "photograph chapter marker machinery-card",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1440,
+      "page": "jenica.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 1440,
+      "page": "jenica.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 1440,
+      "page": "jenica.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 1440,
+      "page": "jenica.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1440,
+      "page": "jenica.html",
+      "check": "keyboard engine state, hash, focus, overflow",
+      "pass": true,
+      "detail": {
+        "focus": "engine",
+        "hash": "#engine",
+        "overflow": 0,
+        "outline": "none"
+      }
+    },
+    {
+      "width": 1440,
+      "page": "jenica.html",
+      "check": "keyboard record state, hash, focus, overflow",
+      "pass": true,
+      "detail": {
+        "focus": "record",
+        "hash": "#record",
+        "overflow": 0,
+        "outline": "none"
+      }
+    },
+    {
+      "width": 1440,
+      "page": "jenica.html",
+      "check": "model and serial",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1440,
+      "page": "jenica.html",
+      "check": "keyboard evidence state, hash, focus, overflow",
+      "pass": true,
+      "detail": {
+        "focus": "evidence",
+        "hash": "#evidence",
+        "overflow": 0,
+        "outline": "none"
+      }
+    },
+    {
+      "width": 1440,
+      "page": "jenica.html",
+      "check": "candidate photograph decodes in evidence state",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1440,
+      "page": "jenica.html",
+      "check": "document and photo qualifications",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1440,
+      "page": "jenica.html",
+      "check": "scripted journey completed (not human timing)",
+      "pass": true,
+      "detail": 415
+    },
+    {
+      "width": 1440,
+      "page": "jenica.html",
+      "check": "refresh evidence",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1440,
+      "page": "jenica.html",
+      "check": "Back to record",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1440,
+      "page": "jenica.html",
+      "check": "Forward to evidence",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1440,
+      "page": "jenica.html",
+      "check": "record return",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1440,
+      "page": "jenica.html",
+      "check": "question 1 visible, focused",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1440,
+      "page": "jenica.html",
+      "check": "question 1 return retains focus and answer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1440,
+      "page": "jenica.html",
+      "check": "question 2 visible, focused",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1440,
+      "page": "jenica.html",
+      "check": "question 2 return retains focus and answer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1440,
+      "page": "jenica.html",
+      "check": "question 3 visible, focused",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1440,
+      "page": "jenica.html",
+      "check": "question 3 return retains focus and answer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1440,
+      "page": "marine-contact.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 1440,
+      "page": "marine-contact.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 1440,
+      "page": "marine-contact.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 1440,
+      "page": "marine-contact.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1440,
+      "page": "marine-thanks.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 1440,
+      "page": "marine-thanks.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 1440,
+      "page": "marine-thanks.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 1440,
+      "page": "marine-thanks.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1440,
+      "page": "pre-survey.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 1440,
+      "page": "pre-survey.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 1440,
+      "page": "pre-survey.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 1440,
+      "page": "pre-survey.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1440,
+      "page": "services.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 1440,
+      "page": "services.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 1440,
+      "page": "services.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 1440,
+      "page": "services.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1440,
+      "page": "start-audit.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 1440,
+      "page": "start-audit.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 1440,
+      "page": "start-audit.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 1440,
+      "page": "start-audit.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1440,
+      "page": "thank-you.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 1440,
+      "page": "thank-you.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 1440,
+      "page": "thank-you.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 1440,
+      "page": "thank-you.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1440,
+      "page": "work.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 1440,
+      "page": "work.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 1440,
+      "page": "work.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 1440,
+      "page": "work.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 320,
+      "page": "about.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 320,
+      "page": "about.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 320,
+      "page": "about.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 320,
+      "page": "about.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 320,
+      "page": "audit-payment.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 320,
+      "page": "audit-payment.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 320,
+      "page": "audit-payment.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 320,
+      "page": "audit-payment.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 320,
+      "page": "audit.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 320,
+      "page": "audit.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 320,
+      "page": "audit.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 320,
+      "page": "audit.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 320,
+      "page": "boat-books.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 320,
+      "page": "boat-books.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 320,
+      "page": "boat-books.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 320,
+      "page": "boat-books.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 320,
+      "page": "book-reference.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 320,
+      "page": "book-reference.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 320,
+      "page": "book-reference.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 320,
+      "page": "book-reference.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 320,
+      "page": "book.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 320,
+      "page": "book.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 320,
+      "page": "book.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 320,
+      "page": "book.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 320,
+      "page": "consulting.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 320,
+      "page": "consulting.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 320,
+      "page": "consulting.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 320,
+      "page": "consulting.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 320,
+      "page": "consulting.html",
+      "check": "navigation to index.html",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 320,
+      "page": "consulting.html",
+      "check": "navigation to audit.html",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 320,
+      "page": "consulting.html",
+      "check": "navigation to services.html",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 320,
+      "page": "consulting.html",
+      "check": "navigation to contact.html",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 320,
+      "page": "contact.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 320,
+      "page": "contact.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 320,
+      "page": "contact.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 320,
+      "page": "contact.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 320,
+      "page": "index.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 320,
+      "page": "index.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 320,
+      "page": "index.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 320,
+      "page": "index.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 320,
+      "page": "index.html",
+      "check": "three original photograph controls",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 320,
+      "page": "index.html",
+      "check": "photograph chapter marker helm-card",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 320,
+      "page": "index.html",
+      "check": "photograph chapter marker deck-card",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 320,
+      "page": "index.html",
+      "check": "photograph chapter marker machinery-card",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 320,
+      "page": "index.html",
+      "check": "menu opens with Space",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 320,
+      "page": "index.html",
+      "check": "menu Tab enters navigation",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 320,
+      "page": "index.html",
+      "check": "menu closes with Enter",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 320,
+      "page": "jenica.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 320,
+      "page": "jenica.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 320,
+      "page": "jenica.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 320,
+      "page": "jenica.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 320,
+      "page": "jenica.html",
+      "check": "keyboard engine state, hash, focus, overflow",
+      "pass": true,
+      "detail": {
+        "focus": "engine",
+        "hash": "#engine",
+        "overflow": 0,
+        "outline": "none"
+      }
+    },
+    {
+      "width": 320,
+      "page": "jenica.html",
+      "check": "keyboard record state, hash, focus, overflow",
+      "pass": true,
+      "detail": {
+        "focus": "record",
+        "hash": "#record",
+        "overflow": 0,
+        "outline": "none"
+      }
+    },
+    {
+      "width": 320,
+      "page": "jenica.html",
+      "check": "model and serial",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 320,
+      "page": "jenica.html",
+      "check": "keyboard evidence state, hash, focus, overflow",
+      "pass": true,
+      "detail": {
+        "focus": "evidence",
+        "hash": "#evidence",
+        "overflow": 0,
+        "outline": "none"
+      }
+    },
+    {
+      "width": 320,
+      "page": "jenica.html",
+      "check": "candidate photograph decodes in evidence state",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 320,
+      "page": "jenica.html",
+      "check": "document and photo qualifications",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 320,
+      "page": "jenica.html",
+      "check": "scripted journey completed (not human timing)",
+      "pass": true,
+      "detail": 316
+    },
+    {
+      "width": 320,
+      "page": "jenica.html",
+      "check": "refresh evidence",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 320,
+      "page": "jenica.html",
+      "check": "Back to record",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 320,
+      "page": "jenica.html",
+      "check": "Forward to evidence",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 320,
+      "page": "jenica.html",
+      "check": "record return",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 320,
+      "page": "jenica.html",
+      "check": "question 1 visible, focused",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 320,
+      "page": "jenica.html",
+      "check": "question 1 return retains focus and answer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 320,
+      "page": "jenica.html",
+      "check": "question 2 visible, focused",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 320,
+      "page": "jenica.html",
+      "check": "question 2 return retains focus and answer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 320,
+      "page": "jenica.html",
+      "check": "question 3 visible, focused",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 320,
+      "page": "jenica.html",
+      "check": "question 3 return retains focus and answer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 320,
+      "page": "marine-contact.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 320,
+      "page": "marine-contact.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 320,
+      "page": "marine-contact.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 320,
+      "page": "marine-contact.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 320,
+      "page": "marine-thanks.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 320,
+      "page": "marine-thanks.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 320,
+      "page": "marine-thanks.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 320,
+      "page": "marine-thanks.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 320,
+      "page": "pre-survey.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 320,
+      "page": "pre-survey.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 320,
+      "page": "pre-survey.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 320,
+      "page": "pre-survey.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 320,
+      "page": "services.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 320,
+      "page": "services.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 320,
+      "page": "services.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 320,
+      "page": "services.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 320,
+      "page": "start-audit.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 320,
+      "page": "start-audit.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 320,
+      "page": "start-audit.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 320,
+      "page": "start-audit.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 320,
+      "page": "thank-you.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 320,
+      "page": "thank-you.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 320,
+      "page": "thank-you.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 320,
+      "page": "thank-you.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 320,
+      "page": "work.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 320,
+      "page": "work.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 320,
+      "page": "work.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 320,
+      "page": "work.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 768,
+      "page": "about.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 768,
+      "page": "about.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 768,
+      "page": "about.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 768,
+      "page": "about.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 768,
+      "page": "audit-payment.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 768,
+      "page": "audit-payment.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 768,
+      "page": "audit-payment.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 768,
+      "page": "audit-payment.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 768,
+      "page": "audit.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 768,
+      "page": "audit.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 768,
+      "page": "audit.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 768,
+      "page": "audit.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 768,
+      "page": "boat-books.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 768,
+      "page": "boat-books.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 768,
+      "page": "boat-books.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 768,
+      "page": "boat-books.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 768,
+      "page": "book-reference.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 768,
+      "page": "book-reference.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 768,
+      "page": "book-reference.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 768,
+      "page": "book-reference.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 768,
+      "page": "book.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 768,
+      "page": "book.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 768,
+      "page": "book.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 768,
+      "page": "book.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 768,
+      "page": "consulting.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 768,
+      "page": "consulting.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 768,
+      "page": "consulting.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 768,
+      "page": "consulting.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 768,
+      "page": "consulting.html",
+      "check": "navigation to index.html",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 768,
+      "page": "consulting.html",
+      "check": "navigation to audit.html",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 768,
+      "page": "consulting.html",
+      "check": "navigation to services.html",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 768,
+      "page": "consulting.html",
+      "check": "navigation to contact.html",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 768,
+      "page": "contact.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 768,
+      "page": "contact.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 768,
+      "page": "contact.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 768,
+      "page": "contact.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 768,
+      "page": "index.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 768,
+      "page": "index.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 768,
+      "page": "index.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 768,
+      "page": "index.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 768,
+      "page": "index.html",
+      "check": "three original photograph controls",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 768,
+      "page": "index.html",
+      "check": "photograph chapter marker helm-card",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 768,
+      "page": "index.html",
+      "check": "photograph chapter marker deck-card",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 768,
+      "page": "index.html",
+      "check": "photograph chapter marker machinery-card",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 768,
+      "page": "index.html",
+      "check": "menu opens with Space",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 768,
+      "page": "index.html",
+      "check": "menu Tab enters navigation",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 768,
+      "page": "index.html",
+      "check": "menu closes with Enter",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 768,
+      "page": "jenica.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 768,
+      "page": "jenica.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 768,
+      "page": "jenica.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 768,
+      "page": "jenica.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 768,
+      "page": "jenica.html",
+      "check": "keyboard engine state, hash, focus, overflow",
+      "pass": true,
+      "detail": {
+        "focus": "engine",
+        "hash": "#engine",
+        "overflow": 0,
+        "outline": "none"
+      }
+    },
+    {
+      "width": 768,
+      "page": "jenica.html",
+      "check": "keyboard record state, hash, focus, overflow",
+      "pass": true,
+      "detail": {
+        "focus": "record",
+        "hash": "#record",
+        "overflow": 0,
+        "outline": "none"
+      }
+    },
+    {
+      "width": 768,
+      "page": "jenica.html",
+      "check": "model and serial",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 768,
+      "page": "jenica.html",
+      "check": "keyboard evidence state, hash, focus, overflow",
+      "pass": true,
+      "detail": {
+        "focus": "evidence",
+        "hash": "#evidence",
+        "overflow": 0,
+        "outline": "none"
+      }
+    },
+    {
+      "width": 768,
+      "page": "jenica.html",
+      "check": "candidate photograph decodes in evidence state",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 768,
+      "page": "jenica.html",
+      "check": "document and photo qualifications",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 768,
+      "page": "jenica.html",
+      "check": "scripted journey completed (not human timing)",
+      "pass": true,
+      "detail": 262
+    },
+    {
+      "width": 768,
+      "page": "jenica.html",
+      "check": "refresh evidence",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 768,
+      "page": "jenica.html",
+      "check": "Back to record",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 768,
+      "page": "jenica.html",
+      "check": "Forward to evidence",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 768,
+      "page": "jenica.html",
+      "check": "record return",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 768,
+      "page": "jenica.html",
+      "check": "question 1 visible, focused",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 768,
+      "page": "jenica.html",
+      "check": "question 1 return retains focus and answer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 768,
+      "page": "jenica.html",
+      "check": "question 2 visible, focused",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 768,
+      "page": "jenica.html",
+      "check": "question 2 return retains focus and answer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 768,
+      "page": "jenica.html",
+      "check": "question 3 visible, focused",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 768,
+      "page": "jenica.html",
+      "check": "question 3 return retains focus and answer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 768,
+      "page": "marine-contact.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 768,
+      "page": "marine-contact.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 768,
+      "page": "marine-contact.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 768,
+      "page": "marine-contact.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 768,
+      "page": "marine-thanks.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 768,
+      "page": "marine-thanks.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 768,
+      "page": "marine-thanks.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 768,
+      "page": "marine-thanks.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 768,
+      "page": "pre-survey.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 768,
+      "page": "pre-survey.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 768,
+      "page": "pre-survey.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 768,
+      "page": "pre-survey.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 768,
+      "page": "services.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 768,
+      "page": "services.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 768,
+      "page": "services.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 768,
+      "page": "services.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 768,
+      "page": "start-audit.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 768,
+      "page": "start-audit.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 768,
+      "page": "start-audit.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 768,
+      "page": "start-audit.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 768,
+      "page": "thank-you.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 768,
+      "page": "thank-you.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 768,
+      "page": "thank-you.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 768,
+      "page": "thank-you.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 768,
+      "page": "work.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 768,
+      "page": "work.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 768,
+      "page": "work.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 768,
+      "page": "work.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 820,
+      "page": "about.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 820,
+      "page": "about.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 820,
+      "page": "about.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 820,
+      "page": "about.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 820,
+      "page": "audit-payment.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 820,
+      "page": "audit-payment.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 820,
+      "page": "audit-payment.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 820,
+      "page": "audit-payment.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 820,
+      "page": "audit.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 820,
+      "page": "audit.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 820,
+      "page": "audit.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 820,
+      "page": "audit.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 820,
+      "page": "boat-books.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 820,
+      "page": "boat-books.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 820,
+      "page": "boat-books.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 820,
+      "page": "boat-books.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 820,
+      "page": "book-reference.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 820,
+      "page": "book-reference.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 820,
+      "page": "book-reference.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 820,
+      "page": "book-reference.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 820,
+      "page": "book.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 820,
+      "page": "book.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 820,
+      "page": "book.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 820,
+      "page": "book.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 820,
+      "page": "consulting.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 820,
+      "page": "consulting.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 820,
+      "page": "consulting.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 820,
+      "page": "consulting.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 820,
+      "page": "consulting.html",
+      "check": "navigation to index.html",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 820,
+      "page": "consulting.html",
+      "check": "navigation to audit.html",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 820,
+      "page": "consulting.html",
+      "check": "navigation to services.html",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 820,
+      "page": "consulting.html",
+      "check": "navigation to contact.html",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 820,
+      "page": "contact.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 820,
+      "page": "contact.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 820,
+      "page": "contact.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 820,
+      "page": "contact.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 820,
+      "page": "index.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 820,
+      "page": "index.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 820,
+      "page": "index.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 820,
+      "page": "index.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 820,
+      "page": "index.html",
+      "check": "three original photograph controls",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 820,
+      "page": "index.html",
+      "check": "photograph chapter marker helm-card",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 820,
+      "page": "index.html",
+      "check": "photograph chapter marker deck-card",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 820,
+      "page": "index.html",
+      "check": "photograph chapter marker machinery-card",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 820,
+      "page": "index.html",
+      "check": "menu opens with Space",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 820,
+      "page": "index.html",
+      "check": "menu Tab enters navigation",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 820,
+      "page": "index.html",
+      "check": "menu closes with Enter",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 820,
+      "page": "jenica.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 820,
+      "page": "jenica.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 820,
+      "page": "jenica.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 820,
+      "page": "jenica.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 820,
+      "page": "jenica.html",
+      "check": "keyboard engine state, hash, focus, overflow",
+      "pass": true,
+      "detail": {
+        "focus": "engine",
+        "hash": "#engine",
+        "overflow": 0,
+        "outline": "none"
+      }
+    },
+    {
+      "width": 820,
+      "page": "jenica.html",
+      "check": "keyboard record state, hash, focus, overflow",
+      "pass": true,
+      "detail": {
+        "focus": "record",
+        "hash": "#record",
+        "overflow": 0,
+        "outline": "none"
+      }
+    },
+    {
+      "width": 820,
+      "page": "jenica.html",
+      "check": "model and serial",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 820,
+      "page": "jenica.html",
+      "check": "keyboard evidence state, hash, focus, overflow",
+      "pass": true,
+      "detail": {
+        "focus": "evidence",
+        "hash": "#evidence",
+        "overflow": 0,
+        "outline": "none"
+      }
+    },
+    {
+      "width": 820,
+      "page": "jenica.html",
+      "check": "candidate photograph decodes in evidence state",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 820,
+      "page": "jenica.html",
+      "check": "document and photo qualifications",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 820,
+      "page": "jenica.html",
+      "check": "scripted journey completed (not human timing)",
+      "pass": true,
+      "detail": 159
+    },
+    {
+      "width": 820,
+      "page": "jenica.html",
+      "check": "refresh evidence",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 820,
+      "page": "jenica.html",
+      "check": "Back to record",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 820,
+      "page": "jenica.html",
+      "check": "Forward to evidence",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 820,
+      "page": "jenica.html",
+      "check": "record return",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 820,
+      "page": "jenica.html",
+      "check": "question 1 visible, focused",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 820,
+      "page": "jenica.html",
+      "check": "question 1 return retains focus and answer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 820,
+      "page": "jenica.html",
+      "check": "question 2 visible, focused",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 820,
+      "page": "jenica.html",
+      "check": "question 2 return retains focus and answer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 820,
+      "page": "jenica.html",
+      "check": "question 3 visible, focused",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 820,
+      "page": "jenica.html",
+      "check": "question 3 return retains focus and answer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 820,
+      "page": "marine-contact.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 820,
+      "page": "marine-contact.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 820,
+      "page": "marine-contact.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 820,
+      "page": "marine-contact.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 820,
+      "page": "marine-thanks.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 820,
+      "page": "marine-thanks.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 820,
+      "page": "marine-thanks.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 820,
+      "page": "marine-thanks.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 820,
+      "page": "pre-survey.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 820,
+      "page": "pre-survey.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 820,
+      "page": "pre-survey.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 820,
+      "page": "pre-survey.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 820,
+      "page": "services.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 820,
+      "page": "services.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 820,
+      "page": "services.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 820,
+      "page": "services.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 820,
+      "page": "start-audit.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 820,
+      "page": "start-audit.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 820,
+      "page": "start-audit.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 820,
+      "page": "start-audit.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 820,
+      "page": "thank-you.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 820,
+      "page": "thank-you.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 820,
+      "page": "thank-you.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 820,
+      "page": "thank-you.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 820,
+      "page": "work.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 820,
+      "page": "work.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 820,
+      "page": "work.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 820,
+      "page": "work.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1024,
+      "page": "about.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 1024,
+      "page": "about.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 1024,
+      "page": "about.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 1024,
+      "page": "about.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1024,
+      "page": "audit-payment.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 1024,
+      "page": "audit-payment.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 1024,
+      "page": "audit-payment.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 1024,
+      "page": "audit-payment.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1024,
+      "page": "audit.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 1024,
+      "page": "audit.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 1024,
+      "page": "audit.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 1024,
+      "page": "audit.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1024,
+      "page": "boat-books.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 1024,
+      "page": "boat-books.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 1024,
+      "page": "boat-books.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 1024,
+      "page": "boat-books.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1024,
+      "page": "book-reference.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 1024,
+      "page": "book-reference.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 1024,
+      "page": "book-reference.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 1024,
+      "page": "book-reference.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1024,
+      "page": "book.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 1024,
+      "page": "book.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 1024,
+      "page": "book.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 1024,
+      "page": "book.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1024,
+      "page": "consulting.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 1024,
+      "page": "consulting.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 1024,
+      "page": "consulting.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 1024,
+      "page": "consulting.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1024,
+      "page": "consulting.html",
+      "check": "navigation to index.html",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1024,
+      "page": "consulting.html",
+      "check": "navigation to audit.html",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1024,
+      "page": "consulting.html",
+      "check": "navigation to services.html",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1024,
+      "page": "consulting.html",
+      "check": "navigation to contact.html",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1024,
+      "page": "contact.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 1024,
+      "page": "contact.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 1024,
+      "page": "contact.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 1024,
+      "page": "contact.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1024,
+      "page": "index.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 1024,
+      "page": "index.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 1024,
+      "page": "index.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 1024,
+      "page": "index.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1024,
+      "page": "index.html",
+      "check": "three original photograph controls",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1024,
+      "page": "index.html",
+      "check": "photograph chapter marker helm-card",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1024,
+      "page": "index.html",
+      "check": "photograph chapter marker deck-card",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1024,
+      "page": "index.html",
+      "check": "photograph chapter marker machinery-card",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1024,
+      "page": "jenica.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 1024,
+      "page": "jenica.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 1024,
+      "page": "jenica.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 1024,
+      "page": "jenica.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1024,
+      "page": "jenica.html",
+      "check": "keyboard engine state, hash, focus, overflow",
+      "pass": true,
+      "detail": {
+        "focus": "engine",
+        "hash": "#engine",
+        "overflow": 0,
+        "outline": "none"
+      }
+    },
+    {
+      "width": 1024,
+      "page": "jenica.html",
+      "check": "keyboard record state, hash, focus, overflow",
+      "pass": true,
+      "detail": {
+        "focus": "record",
+        "hash": "#record",
+        "overflow": 0,
+        "outline": "none"
+      }
+    },
+    {
+      "width": 1024,
+      "page": "jenica.html",
+      "check": "model and serial",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1024,
+      "page": "jenica.html",
+      "check": "keyboard evidence state, hash, focus, overflow",
+      "pass": true,
+      "detail": {
+        "focus": "evidence",
+        "hash": "#evidence",
+        "overflow": 0,
+        "outline": "none"
+      }
+    },
+    {
+      "width": 1024,
+      "page": "jenica.html",
+      "check": "candidate photograph decodes in evidence state",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1024,
+      "page": "jenica.html",
+      "check": "document and photo qualifications",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1024,
+      "page": "jenica.html",
+      "check": "scripted journey completed (not human timing)",
+      "pass": true,
+      "detail": 291
+    },
+    {
+      "width": 1024,
+      "page": "jenica.html",
+      "check": "refresh evidence",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1024,
+      "page": "jenica.html",
+      "check": "Back to record",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1024,
+      "page": "jenica.html",
+      "check": "Forward to evidence",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1024,
+      "page": "jenica.html",
+      "check": "record return",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1024,
+      "page": "jenica.html",
+      "check": "question 1 visible, focused",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1024,
+      "page": "jenica.html",
+      "check": "question 1 return retains focus and answer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1024,
+      "page": "jenica.html",
+      "check": "question 2 visible, focused",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1024,
+      "page": "jenica.html",
+      "check": "question 2 return retains focus and answer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1024,
+      "page": "jenica.html",
+      "check": "question 3 visible, focused",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1024,
+      "page": "jenica.html",
+      "check": "question 3 return retains focus and answer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1024,
+      "page": "marine-contact.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 1024,
+      "page": "marine-contact.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 1024,
+      "page": "marine-contact.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 1024,
+      "page": "marine-contact.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1024,
+      "page": "marine-thanks.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 1024,
+      "page": "marine-thanks.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 1024,
+      "page": "marine-thanks.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 1024,
+      "page": "marine-thanks.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1024,
+      "page": "pre-survey.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 1024,
+      "page": "pre-survey.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 1024,
+      "page": "pre-survey.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 1024,
+      "page": "pre-survey.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1024,
+      "page": "services.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 1024,
+      "page": "services.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 1024,
+      "page": "services.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 1024,
+      "page": "services.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1024,
+      "page": "start-audit.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 1024,
+      "page": "start-audit.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 1024,
+      "page": "start-audit.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 1024,
+      "page": "start-audit.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1024,
+      "page": "thank-you.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 1024,
+      "page": "thank-you.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 1024,
+      "page": "thank-you.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 1024,
+      "page": "thank-you.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1024,
+      "page": "work.html",
+      "check": "local HTML status",
+      "pass": true,
+      "detail": 200
+    },
+    {
+      "width": 1024,
+      "page": "work.html",
+      "check": "horizontal overflow in CSS px",
+      "pass": true,
+      "detail": 0
+    },
+    {
+      "width": 1024,
+      "page": "work.html",
+      "check": "images decode and carry alt attribute",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "width": 1024,
+      "page": "work.html",
+      "check": "one main heading and language set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 390,
+      "page": "index.html",
+      "check": "JS off heading visible",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 390,
+      "page": "index.html",
+      "check": "JS off nav has visible links",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 390,
+      "page": "boat-books.html",
+      "check": "JS off heading visible",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 390,
+      "page": "boat-books.html",
+      "check": "JS off nav has visible links",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 390,
+      "page": "pre-survey.html",
+      "check": "JS off heading visible",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 390,
+      "page": "pre-survey.html",
+      "check": "JS off nav has visible links",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 390,
+      "page": "marine-contact.html",
+      "check": "JS off heading visible",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 390,
+      "page": "marine-contact.html",
+      "check": "JS off nav has visible links",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 390,
+      "page": "jenica.html",
+      "check": "JS off heading visible",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 390,
+      "page": "jenica.html",
+      "check": "JS off nav has visible links",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 390,
+      "page": "jenica.html",
+      "check": "JS off readable record",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 390,
+      "page": "jenica.html",
+      "check": "JS off readable evidence",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 390,
+      "page": "jenica.html",
+      "check": "JS off readable answer-1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 390,
+      "page": "jenica.html",
+      "check": "JS off readable answer-2",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 390,
+      "page": "jenica.html",
+      "check": "JS off readable answer-3",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 390,
+      "page": "book.html",
+      "check": "JS off heading visible",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 390,
+      "page": "book.html",
+      "check": "JS off nav has visible links",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 390,
+      "page": "book-reference.html",
+      "check": "JS off heading visible",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 390,
+      "page": "book-reference.html",
+      "check": "JS off nav has visible links",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 390,
+      "page": "consulting.html",
+      "check": "JS off heading visible",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 390,
+      "page": "consulting.html",
+      "check": "JS off nav has visible links",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1440,
+      "page": "index.html",
+      "check": "JS off heading visible",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1440,
+      "page": "index.html",
+      "check": "JS off nav has visible links",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1440,
+      "page": "boat-books.html",
+      "check": "JS off heading visible",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1440,
+      "page": "boat-books.html",
+      "check": "JS off nav has visible links",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1440,
+      "page": "pre-survey.html",
+      "check": "JS off heading visible",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1440,
+      "page": "pre-survey.html",
+      "check": "JS off nav has visible links",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1440,
+      "page": "marine-contact.html",
+      "check": "JS off heading visible",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1440,
+      "page": "marine-contact.html",
+      "check": "JS off nav has visible links",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1440,
+      "page": "jenica.html",
+      "check": "JS off heading visible",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1440,
+      "page": "jenica.html",
+      "check": "JS off nav has visible links",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1440,
+      "page": "jenica.html",
+      "check": "JS off readable record",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1440,
+      "page": "jenica.html",
+      "check": "JS off readable evidence",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1440,
+      "page": "jenica.html",
+      "check": "JS off readable answer-1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1440,
+      "page": "jenica.html",
+      "check": "JS off readable answer-2",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1440,
+      "page": "jenica.html",
+      "check": "JS off readable answer-3",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1440,
+      "page": "book.html",
+      "check": "JS off heading visible",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1440,
+      "page": "book.html",
+      "check": "JS off nav has visible links",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1440,
+      "page": "book-reference.html",
+      "check": "JS off heading visible",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1440,
+      "page": "book-reference.html",
+      "check": "JS off nav has visible links",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1440,
+      "page": "consulting.html",
+      "check": "JS off heading visible",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "width": 1440,
+      "page": "consulting.html",
+      "check": "JS off nav has visible links",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "forms": [
+    {
+      "page": "contact.html",
+      "name": "contact",
+      "method": "post",
+      "action": "/thank-you.html",
+      "netlify": true,
+      "honeypot": "bot-field",
+      "hiddenName": "contact",
+      "validAtRest": false,
+      "fields": [
+        {
+          "name": "name",
+          "required": true,
+          "label": "Name"
+        },
+        {
+          "name": "business",
+          "required": true,
+          "label": "Business name"
+        },
+        {
+          "name": "email",
+          "required": true,
+          "label": "Email"
+        },
+        {
+          "name": "website",
+          "required": false,
+          "label": "Your website (optional — so I can take a look before we talk)"
+        },
+        {
+          "name": "looking_for",
+          "required": false,
+          "label": "What are you looking for?"
+        },
+        {
+          "name": "referral",
+          "required": false,
+          "label": "How did you hear about me? (optional)"
+        }
+      ]
+    },
+    {
+      "page": "marine-contact.html",
+      "name": "marine-contact",
+      "method": "post",
+      "action": "/marine-thanks.html",
+      "netlify": true,
+      "honeypot": "bot-field",
+      "hiddenName": "marine-contact",
+      "validAtRest": false,
+      "fields": [
+        {
+          "name": "name",
+          "required": true,
+          "label": "Your name"
+        },
+        {
+          "name": "email",
+          "required": true,
+          "label": "Email address"
+        },
+        {
+          "name": "vessel",
+          "required": false,
+          "label": "Vessel or fleet name"
+        },
+        {
+          "name": "interest",
+          "required": true,
+          "label": "What are you interested in?"
+        },
+        {
+          "name": "message",
+          "required": false,
+          "label": "Tell us a little more"
+        }
+      ]
+    },
+    {
+      "page": "start-audit.html",
+      "name": "start-audit",
+      "method": "post",
+      "action": "/audit-payment.html",
+      "netlify": true,
+      "honeypot": "bot-field",
+      "hiddenName": "start-audit",
+      "validAtRest": false,
+      "fields": [
+        {
+          "name": "business-name",
+          "required": true,
+          "label": "Business name"
+        },
+        {
+          "name": "website",
+          "required": true,
+          "label": "Your website"
+        },
+        {
+          "name": "name",
+          "required": true,
+          "label": "Your name"
+        },
+        {
+          "name": "email",
+          "required": true,
+          "label": "Email"
+        }
+      ]
+    }
+  ],
+  "payment": {
+    "manual": [
+      {
+        "href": "https://pay.bluevine.com/p/3e4c46846a624f74931917d094cf8440",
+        "text": "Continue to Payment — $500"
+      }
+    ],
+    "tested": "Payment page markup only. Third-party requests blocked."
+  },
+  "links": [
+    {
+      "from": "about.html",
+      "href": "index.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "about.html",
+      "href": "consulting.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "about.html",
+      "href": "about.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "about.html",
+      "href": "audit.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "about.html",
+      "href": "services.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "about.html",
+      "href": "work.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "about.html",
+      "href": "contact.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "audit-payment.html",
+      "href": "index.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "audit-payment.html",
+      "href": "consulting.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "audit-payment.html",
+      "href": "about.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "audit-payment.html",
+      "href": "audit.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "audit-payment.html",
+      "href": "services.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "audit-payment.html",
+      "href": "work.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "audit-payment.html",
+      "href": "contact.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "audit.html",
+      "href": "index.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "audit.html",
+      "href": "consulting.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "audit.html",
+      "href": "about.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "audit.html",
+      "href": "audit.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "audit.html",
+      "href": "services.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "audit.html",
+      "href": "work.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "audit.html",
+      "href": "contact.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "audit.html",
+      "href": "start-audit.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "audit.html",
+      "href": "assets/lovorian-digital-presence-audit.pdf",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "boat-books.html",
+      "href": "#main",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "boat-books.html",
+      "href": "index.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "boat-books.html",
+      "href": "boat-books.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "boat-books.html",
+      "href": "jenica.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "boat-books.html",
+      "href": "pre-survey.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "boat-books.html",
+      "href": "marine-contact.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "boat-books.html",
+      "href": "consulting.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "boat-books.html",
+      "href": "book.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "boat-books.html",
+      "href": "jenica.html#record",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "boat-books.html",
+      "href": "book-reference.html#aboard",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "boat-books.html",
+      "href": "book-reference.html#propulsion",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "boat-books.html",
+      "href": "book-reference.html#library",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "boat-books.html",
+      "href": "jenica.html#room",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "book-reference.html",
+      "href": "#main",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "book-reference.html",
+      "href": "book.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "book-reference.html",
+      "href": "jenica.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "book-reference.html",
+      "href": "index.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "book-reference.html",
+      "href": "#overview",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "book-reference.html",
+      "href": "#identity",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "book-reference.html",
+      "href": "#aboard",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "book-reference.html",
+      "href": "#propulsion",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "book-reference.html",
+      "href": "#power",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "book-reference.html",
+      "href": "#systems",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "book-reference.html",
+      "href": "#helm",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "book-reference.html",
+      "href": "#safety",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "book-reference.html",
+      "href": "#operating",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "book-reference.html",
+      "href": "#care",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "book-reference.html",
+      "href": "#gallery",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "book-reference.html",
+      "href": "#library",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "book-reference.html",
+      "href": "#about",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "book-reference.html",
+      "href": "marine-contact.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "book-reference.html",
+      "href": "jenica.html#engine",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "book-reference.html",
+      "href": "jenica.html#evidence",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "book.html",
+      "href": "#main",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "book.html",
+      "href": "index.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "book.html",
+      "href": "book-reference.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "book.html",
+      "href": "jenica.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "book.html",
+      "href": "marine-contact.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "consulting.html",
+      "href": "index.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "consulting.html",
+      "href": "consulting.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "consulting.html",
+      "href": "about.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "consulting.html",
+      "href": "audit.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "consulting.html",
+      "href": "services.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "consulting.html",
+      "href": "work.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "consulting.html",
+      "href": "contact.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "consulting.html",
+      "href": "#how-it-works",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "contact.html",
+      "href": "index.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "contact.html",
+      "href": "consulting.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "contact.html",
+      "href": "about.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "contact.html",
+      "href": "audit.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "contact.html",
+      "href": "services.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "contact.html",
+      "href": "work.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "contact.html",
+      "href": "contact.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "index.html",
+      "href": "#main",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "index.html",
+      "href": "index.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "index.html",
+      "href": "boat-books.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "index.html",
+      "href": "jenica.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "index.html",
+      "href": "pre-survey.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "index.html",
+      "href": "marine-contact.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "index.html",
+      "href": "consulting.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "index.html",
+      "href": "book.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "index.html",
+      "href": "jenica.html#record",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "index.html",
+      "href": "jenica.html#engine",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "index.html",
+      "href": "jenica.html#evidence",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "index.html",
+      "href": "book-reference.html#helm",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "index.html",
+      "href": "book-reference.html#aboard",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "index.html",
+      "href": "book-reference.html#propulsion",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "index.html",
+      "href": "book-reference.html#library",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "index.html",
+      "href": "jenica.html#room",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "index.html",
+      "href": "boat-books.html#fleets",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "jenica.html",
+      "href": "#main",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "jenica.html",
+      "href": "index.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "jenica.html",
+      "href": "boat-books.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "jenica.html",
+      "href": "jenica.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "jenica.html",
+      "href": "pre-survey.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "jenica.html",
+      "href": "marine-contact.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "jenica.html",
+      "href": "consulting.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "jenica.html",
+      "href": "book.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "jenica.html",
+      "href": "book-reference.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "jenica.html",
+      "href": "#ask",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "jenica.html",
+      "href": "book-reference.html#helm",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "jenica.html",
+      "href": "book-reference.html#aboard",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "jenica.html",
+      "href": "#engine",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "jenica.html",
+      "href": "#room",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "jenica.html",
+      "href": "#record",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "jenica.html",
+      "href": "book-reference.html#propulsion",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "jenica.html",
+      "href": "book-reference.html#gallery",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "jenica.html",
+      "href": "book-reference.html#library",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "jenica.html",
+      "href": "#evidence",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "jenica.html",
+      "href": "#answer-1",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "jenica.html",
+      "href": "#answer-2",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "jenica.html",
+      "href": "#answer-3",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "marine-contact.html",
+      "href": "#main",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "marine-contact.html",
+      "href": "index.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "marine-contact.html",
+      "href": "boat-books.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "marine-contact.html",
+      "href": "jenica.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "marine-contact.html",
+      "href": "pre-survey.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "marine-contact.html",
+      "href": "marine-contact.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "marine-contact.html",
+      "href": "consulting.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "marine-contact.html",
+      "href": "book.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "marine-contact.html",
+      "href": "jenica.html#room",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "marine-contact.html",
+      "href": "contact.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "marine-thanks.html",
+      "href": "#main",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "marine-thanks.html",
+      "href": "index.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "marine-thanks.html",
+      "href": "boat-books.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "marine-thanks.html",
+      "href": "jenica.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "marine-thanks.html",
+      "href": "pre-survey.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "marine-thanks.html",
+      "href": "marine-contact.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "marine-thanks.html",
+      "href": "consulting.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "pre-survey.html",
+      "href": "#main",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "pre-survey.html",
+      "href": "index.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "pre-survey.html",
+      "href": "boat-books.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "pre-survey.html",
+      "href": "jenica.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "pre-survey.html",
+      "href": "pre-survey.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "pre-survey.html",
+      "href": "marine-contact.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "pre-survey.html",
+      "href": "consulting.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "services.html",
+      "href": "index.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "services.html",
+      "href": "consulting.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "services.html",
+      "href": "about.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "services.html",
+      "href": "audit.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "services.html",
+      "href": "services.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "services.html",
+      "href": "work.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "services.html",
+      "href": "contact.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "start-audit.html",
+      "href": "index.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "start-audit.html",
+      "href": "consulting.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "start-audit.html",
+      "href": "about.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "start-audit.html",
+      "href": "audit.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "start-audit.html",
+      "href": "services.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "start-audit.html",
+      "href": "work.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "start-audit.html",
+      "href": "contact.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "thank-you.html",
+      "href": "index.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "thank-you.html",
+      "href": "consulting.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "thank-you.html",
+      "href": "about.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "thank-you.html",
+      "href": "audit.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "thank-you.html",
+      "href": "services.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "thank-you.html",
+      "href": "work.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "thank-you.html",
+      "href": "contact.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "work.html",
+      "href": "index.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "work.html",
+      "href": "consulting.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "work.html",
+      "href": "about.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "work.html",
+      "href": "audit.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "work.html",
+      "href": "services.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "work.html",
+      "href": "work.html",
+      "exists": true,
+      "anchor": true
+    },
+    {
+      "from": "work.html",
+      "href": "contact.html",
+      "exists": true,
+      "anchor": true
+    }
+  ],
+  "contrast": [
+    {
+      "width": 390,
+      "page": "about.html",
+      "selector": "body",
+      "ratio": 16.52,
+      "minimum": 4.5,
+      "fontSize": 16
+    },
+    {
+      "width": 390,
+      "page": "about.html",
+      "selector": "h1",
+      "ratio": 16.52,
+      "minimum": 3,
+      "fontSize": 38
+    },
+    {
+      "width": 390,
+      "page": "about.html",
+      "selector": "h2",
+      "ratio": 5.76,
+      "minimum": 3,
+      "fontSize": 26
+    },
+    {
+      "width": 390,
+      "page": "about.html",
+      "selector": "p",
+      "ratio": 6.89,
+      "minimum": 4.5,
+      "fontSize": 18
+    },
+    {
+      "width": 390,
+      "page": "audit-payment.html",
+      "selector": "body",
+      "ratio": 16.52,
+      "minimum": 4.5,
+      "fontSize": 16
+    },
+    {
+      "width": 390,
+      "page": "audit-payment.html",
+      "selector": "h1",
+      "ratio": 6.89,
+      "minimum": 3,
+      "fontSize": 32
+    },
+    {
+      "width": 390,
+      "page": "audit-payment.html",
+      "selector": "p",
+      "ratio": 12.16,
+      "minimum": 4.5,
+      "fontSize": 16
+    },
+    {
+      "width": 390,
+      "page": "audit.html",
+      "selector": "body",
+      "ratio": 16.52,
+      "minimum": 4.5,
+      "fontSize": 16
+    },
+    {
+      "width": 390,
+      "page": "audit.html",
+      "selector": "h1",
+      "ratio": 6.89,
+      "minimum": 3,
+      "fontSize": 38.4
+    },
+    {
+      "width": 390,
+      "page": "audit.html",
+      "selector": "h2",
+      "ratio": 6.89,
+      "minimum": 3,
+      "fontSize": 25.6
+    },
+    {
+      "width": 390,
+      "page": "audit.html",
+      "selector": "p",
+      "ratio": 12.16,
+      "minimum": 4.5,
+      "fontSize": 16.8
+    },
+    {
+      "width": 390,
+      "page": "boat-books.html",
+      "selector": "body",
+      "ratio": 16.52,
+      "minimum": 4.5,
+      "fontSize": 16
+    },
+    {
+      "width": 390,
+      "page": "boat-books.html",
+      "selector": "h2",
+      "ratio": 16.52,
+      "minimum": 3,
+      "fontSize": 35.2
+    },
+    {
+      "width": 390,
+      "page": "boat-books.html",
+      "selector": "h3",
+      "ratio": 16.52,
+      "minimum": 4.5,
+      "fontSize": 20.8
+    },
+    {
+      "width": 390,
+      "page": "boat-books.html",
+      "selector": "figcaption",
+      "ratio": 18.49,
+      "minimum": 4.5,
+      "fontSize": 11.68
+    },
+    {
+      "width": 390,
+      "page": "boat-books.html",
+      "selector": "dt",
+      "ratio": 6.89,
+      "minimum": 4.5,
+      "fontSize": 11.68
+    },
+    {
+      "width": 390,
+      "page": "boat-books.html",
+      "selector": "dd",
+      "ratio": 16.52,
+      "minimum": 4.5,
+      "fontSize": 16
+    },
+    {
+      "width": 390,
+      "page": "boat-books.html",
+      "selector": "nav a",
+      "ratio": 16.52,
+      "minimum": 4.5,
+      "fontSize": 16
+    },
+    {
+      "width": 390,
+      "page": "boat-books.html",
+      "selector": ".eyebrow.dark",
+      "ratio": 6.89,
+      "minimum": 4.5,
+      "fontSize": 11.68
+    },
+    {
+      "width": 390,
+      "page": "boat-books.html",
+      "selector": ".edition h2",
+      "ratio": 16.52,
+      "minimum": 3,
+      "fontSize": 56
+    },
+    {
+      "width": 390,
+      "page": "book-reference.html",
+      "selector": "body",
+      "ratio": 16.52,
+      "minimum": 4.5,
+      "fontSize": 16
+    },
+    {
+      "width": 390,
+      "page": "book-reference.html",
+      "selector": "h1",
+      "ratio": 16.52,
+      "minimum": 3,
+      "fontSize": 28.8
+    },
+    {
+      "width": 390,
+      "page": "book-reference.html",
+      "selector": "h2",
+      "ratio": 16.52,
+      "minimum": 3,
+      "fontSize": 40
+    },
+    {
+      "width": 390,
+      "page": "book-reference.html",
+      "selector": "figcaption",
+      "ratio": 10.1,
+      "minimum": 4.5,
+      "fontSize": 11.68
+    },
+    {
+      "width": 390,
+      "page": "book-reference.html",
+      "selector": "label",
+      "ratio": 16.52,
+      "minimum": 4.5,
+      "fontSize": 13.6
+    },
+    {
+      "width": 390,
+      "page": "book-reference.html",
+      "selector": "p",
+      "ratio": 16.52,
+      "minimum": 4.5,
+      "fontSize": 16
+    },
+    {
+      "width": 390,
+      "page": "book-reference.html",
+      "selector": "nav a",
+      "ratio": 16.52,
+      "minimum": 4.5,
+      "fontSize": 16
+    },
+    {
+      "width": 390,
+      "page": "book.html",
+      "selector": "body",
+      "ratio": 16.52,
+      "minimum": 4.5,
+      "fontSize": 16
+    },
+    {
+      "width": 390,
+      "page": "consulting.html",
+      "selector": "body",
+      "ratio": 16.52,
+      "minimum": 4.5,
+      "fontSize": 16
+    },
+    {
+      "width": 390,
+      "page": "consulting.html",
+      "selector": "h1",
+      "ratio": 16.52,
+      "minimum": 3,
+      "fontSize": 46
+    },
+    {
+      "width": 390,
+      "page": "consulting.html",
+      "selector": "h2",
+      "ratio": 13.81,
+      "minimum": 3,
+      "fontSize": 28
+    },
+    {
+      "width": 390,
+      "page": "contact.html",
+      "selector": "body",
+      "ratio": 16.52,
+      "minimum": 4.5,
+      "fontSize": 16
+    },
+    {
+      "width": 390,
+      "page": "contact.html",
+      "selector": "h1",
+      "ratio": 16.52,
+      "minimum": 3,
+      "fontSize": 36
+    },
+    {
+      "width": 390,
+      "page": "contact.html",
+      "selector": "h2",
+      "ratio": 13.81,
+      "minimum": 3,
+      "fontSize": 22
+    },
+    {
+      "width": 390,
+      "page": "contact.html",
+      "selector": "label",
+      "ratio": 5.76,
+      "minimum": 4.5,
+      "fontSize": 13
+    },
+    {
+      "width": 390,
+      "page": "index.html",
+      "selector": "body",
+      "ratio": 16.52,
+      "minimum": 4.5,
+      "fontSize": 16
+    },
+    {
+      "width": 390,
+      "page": "index.html",
+      "selector": "h1",
+      "ratio": 16.52,
+      "minimum": 3,
+      "fontSize": 45.6
+    },
+    {
+      "width": 390,
+      "page": "index.html",
+      "selector": "h2",
+      "ratio": 16.52,
+      "minimum": 3,
+      "fontSize": 56
+    },
+    {
+      "width": 390,
+      "page": "index.html",
+      "selector": "h3",
+      "ratio": 16.52,
+      "minimum": 4.5,
+      "fontSize": 21.6
+    },
+    {
+      "width": 390,
+      "page": "index.html",
+      "selector": "figcaption",
+      "ratio": 18.49,
+      "minimum": 4.5,
+      "fontSize": 11.68
+    },
+    {
+      "width": 390,
+      "page": "index.html",
+      "selector": "p",
+      "ratio": 6.89,
+      "minimum": 4.5,
+      "fontSize": 11.68
+    },
+    {
+      "width": 390,
+      "page": "index.html",
+      "selector": "nav a",
+      "ratio": 16.52,
+      "minimum": 4.5,
+      "fontSize": 16
+    },
+    {
+      "width": 390,
+      "page": "index.html",
+      "selector": ".eyebrow.dark",
+      "ratio": 6.89,
+      "minimum": 4.5,
+      "fontSize": 11.68
+    },
+    {
+      "width": 390,
+      "page": "index.html",
+      "selector": ".edition h2",
+      "ratio": 16.52,
+      "minimum": 3,
+      "fontSize": 56
+    },
+    {
+      "width": 390,
+      "page": "jenica.html",
+      "selector": "body",
+      "ratio": 16.52,
+      "minimum": 4.5,
+      "fontSize": 16
+    },
+    {
+      "width": 390,
+      "page": "jenica.html",
+      "selector": "h1",
+      "ratio": 18.49,
+      "minimum": 3,
+      "fontSize": 48
+    },
+    {
+      "width": 390,
+      "page": "jenica.html",
+      "selector": "h2",
+      "ratio": 16.52,
+      "minimum": 3,
+      "fontSize": 28
+    },
+    {
+      "width": 390,
+      "page": "jenica.html",
+      "selector": "h3",
+      "ratio": 16.52,
+      "minimum": 4.5,
+      "fontSize": 20.8
+    },
+    {
+      "width": 390,
+      "page": "jenica.html",
+      "selector": "dt",
+      "ratio": 6.89,
+      "minimum": 4.5,
+      "fontSize": 11.68
+    },
+    {
+      "width": 390,
+      "page": "jenica.html",
+      "selector": "dd",
+      "ratio": 16.52,
+      "minimum": 4.5,
+      "fontSize": 16
+    },
+    {
+      "width": 390,
+      "page": "jenica.html",
+      "selector": "p",
+      "ratio": 7.71,
+      "minimum": 4.5,
+      "fontSize": 11.68
+    },
+    {
+      "width": 390,
+      "page": "jenica.html",
+      "selector": "nav a",
+      "ratio": 7.71,
+      "minimum": 4.5,
+      "fontSize": 16
+    },
+    {
+      "width": 390,
+      "page": "jenica.html",
+      "selector": ".step p",
+      "ratio": 6.89,
+      "minimum": 4.5,
+      "fontSize": 11.68
+    },
+    {
+      "width": 390,
+      "page": "jenica.html",
+      "selector": ".eyebrow.dark",
+      "ratio": 6.89,
+      "minimum": 4.5,
+      "fontSize": 11.68
+    },
+    {
+      "width": 390,
+      "page": "jenica.html",
+      "selector": ".panel h2",
+      "ratio": 16.52,
+      "minimum": 3,
+      "fontSize": 28
+    },
+    {
+      "width": 390,
+      "page": "jenica.html",
+      "selector": ".question[aria-current=\"true\"]",
+      "ratio": 7.71,
+      "minimum": 4.5,
+      "fontSize": 16
+    },
+    {
+      "width": 390,
+      "page": "jenica.html",
+      "selector": ".answer h3",
+      "ratio": 16.52,
+      "minimum": 4.5,
+      "fontSize": 20.8
+    },
+    {
+      "width": 390,
+      "page": "marine-contact.html",
+      "selector": "body",
+      "ratio": 16.52,
+      "minimum": 4.5,
+      "fontSize": 16
+    },
+    {
+      "width": 390,
+      "page": "marine-contact.html",
+      "selector": "h2",
+      "ratio": 16.52,
+      "minimum": 3,
+      "fontSize": 35.2
+    },
+    {
+      "width": 390,
+      "page": "marine-contact.html",
+      "selector": "h3",
+      "ratio": 16.52,
+      "minimum": 4.5,
+      "fontSize": 20.8
+    },
+    {
+      "width": 390,
+      "page": "marine-contact.html",
+      "selector": "label",
+      "ratio": 16.52,
+      "minimum": 4.5,
+      "fontSize": 16
+    },
+    {
+      "width": 390,
+      "page": "marine-contact.html",
+      "selector": ".eyebrow.dark",
+      "ratio": 6.89,
+      "minimum": 4.5,
+      "fontSize": 11.68
+    },
+    {
+      "width": 390,
+      "page": "marine-contact.html",
+      "selector": ".form label",
+      "ratio": 16.52,
+      "minimum": 4.5,
+      "fontSize": 16
+    },
+    {
+      "width": 390,
+      "page": "marine-thanks.html",
+      "selector": "body",
+      "ratio": 16.52,
+      "minimum": 4.5,
+      "fontSize": 16
+    },
+    {
+      "width": 390,
+      "page": "pre-survey.html",
+      "selector": "body",
+      "ratio": 16.52,
+      "minimum": 4.5,
+      "fontSize": 16
+    },
+    {
+      "width": 390,
+      "page": "pre-survey.html",
+      "selector": "h2",
+      "ratio": 16.52,
+      "minimum": 3,
+      "fontSize": 35.2
+    },
+    {
+      "width": 390,
+      "page": "pre-survey.html",
+      "selector": "h3",
+      "ratio": 16.52,
+      "minimum": 4.5,
+      "fontSize": 20.8
+    },
+    {
+      "width": 390,
+      "page": "pre-survey.html",
+      "selector": "figcaption",
+      "ratio": 16.52,
+      "minimum": 4.5,
+      "fontSize": 11.68
+    },
+    {
+      "width": 390,
+      "page": "pre-survey.html",
+      "selector": ".eyebrow.dark",
+      "ratio": 6.89,
+      "minimum": 4.5,
+      "fontSize": 11.68
+    },
+    {
+      "width": 390,
+      "page": "pre-survey.html",
+      "selector": ".note strong",
+      "ratio": 7.71,
+      "minimum": 4.5,
+      "fontSize": 16
+    },
+    {
+      "width": 390,
+      "page": "services.html",
+      "selector": "body",
+      "ratio": 16.52,
+      "minimum": 4.5,
+      "fontSize": 16
+    },
+    {
+      "width": 390,
+      "page": "services.html",
+      "selector": "h1",
+      "ratio": 16.52,
+      "minimum": 3,
+      "fontSize": 38
+    },
+    {
+      "width": 390,
+      "page": "services.html",
+      "selector": "h2",
+      "ratio": 13.81,
+      "minimum": 3,
+      "fontSize": 24
+    },
+    {
+      "width": 390,
+      "page": "start-audit.html",
+      "selector": "body",
+      "ratio": 16.52,
+      "minimum": 4.5,
+      "fontSize": 16
+    },
+    {
+      "width": 390,
+      "page": "start-audit.html",
+      "selector": "h1",
+      "ratio": 6.89,
+      "minimum": 3,
+      "fontSize": 32
+    },
+    {
+      "width": 390,
+      "page": "start-audit.html",
+      "selector": "label",
+      "ratio": 6.89,
+      "minimum": 4.5,
+      "fontSize": 15.2
+    },
+    {
+      "width": 390,
+      "page": "start-audit.html",
+      "selector": "p",
+      "ratio": 12.16,
+      "minimum": 4.5,
+      "fontSize": 16
+    },
+    {
+      "width": 390,
+      "page": "thank-you.html",
+      "selector": "body",
+      "ratio": 16.52,
+      "minimum": 4.5,
+      "fontSize": 16
+    },
+    {
+      "width": 390,
+      "page": "thank-you.html",
+      "selector": "h1",
+      "ratio": 6.89,
+      "minimum": 3,
+      "fontSize": 35.2
+    },
+    {
+      "width": 390,
+      "page": "thank-you.html",
+      "selector": "p",
+      "ratio": 12.16,
+      "minimum": 4.5,
+      "fontSize": 16.8
+    },
+    {
+      "width": 390,
+      "page": "work.html",
+      "selector": "body",
+      "ratio": 16.52,
+      "minimum": 4.5,
+      "fontSize": 16
+    },
+    {
+      "width": 390,
+      "page": "work.html",
+      "selector": "h1",
+      "ratio": 6.89,
+      "minimum": 3,
+      "fontSize": 35.2
+    },
+    {
+      "width": 390,
+      "page": "work.html",
+      "selector": "p",
+      "ratio": 12.16,
+      "minimum": 4.5,
+      "fontSize": 16.8
+    },
+    {
+      "width": 1440,
+      "page": "about.html",
+      "selector": "body",
+      "ratio": 16.52,
+      "minimum": 4.5,
+      "fontSize": 16
+    },
+    {
+      "width": 1440,
+      "page": "about.html",
+      "selector": "h1",
+      "ratio": 16.52,
+      "minimum": 3,
+      "fontSize": 38
+    },
+    {
+      "width": 1440,
+      "page": "about.html",
+      "selector": "h2",
+      "ratio": 5.76,
+      "minimum": 3,
+      "fontSize": 26
+    },
+    {
+      "width": 1440,
+      "page": "about.html",
+      "selector": "p",
+      "ratio": 6.89,
+      "minimum": 4.5,
+      "fontSize": 18
+    },
+    {
+      "width": 1440,
+      "page": "audit-payment.html",
+      "selector": "body",
+      "ratio": 16.52,
+      "minimum": 4.5,
+      "fontSize": 16
+    },
+    {
+      "width": 1440,
+      "page": "audit-payment.html",
+      "selector": "h1",
+      "ratio": 6.89,
+      "minimum": 3,
+      "fontSize": 32
+    },
+    {
+      "width": 1440,
+      "page": "audit-payment.html",
+      "selector": "p",
+      "ratio": 12.16,
+      "minimum": 4.5,
+      "fontSize": 16
+    },
+    {
+      "width": 1440,
+      "page": "audit.html",
+      "selector": "body",
+      "ratio": 16.52,
+      "minimum": 4.5,
+      "fontSize": 16
+    },
+    {
+      "width": 1440,
+      "page": "audit.html",
+      "selector": "h1",
+      "ratio": 6.89,
+      "minimum": 3,
+      "fontSize": 38.4
+    },
+    {
+      "width": 1440,
+      "page": "audit.html",
+      "selector": "h2",
+      "ratio": 6.89,
+      "minimum": 3,
+      "fontSize": 25.6
+    },
+    {
+      "width": 1440,
+      "page": "audit.html",
+      "selector": "p",
+      "ratio": 12.16,
+      "minimum": 4.5,
+      "fontSize": 16.8
+    },
+    {
+      "width": 1440,
+      "page": "boat-books.html",
+      "selector": "body",
+      "ratio": 16.52,
+      "minimum": 4.5,
+      "fontSize": 16
+    },
+    {
+      "width": 1440,
+      "page": "boat-books.html",
+      "selector": "h2",
+      "ratio": 16.52,
+      "minimum": 3,
+      "fontSize": 60.48
+    },
+    {
+      "width": 1440,
+      "page": "boat-books.html",
+      "selector": "h3",
+      "ratio": 16.52,
+      "minimum": 3,
+      "fontSize": 28.8
+    },
+    {
+      "width": 1440,
+      "page": "boat-books.html",
+      "selector": "figcaption",
+      "ratio": 18.49,
+      "minimum": 4.5,
+      "fontSize": 11.68
+    },
+    {
+      "width": 1440,
+      "page": "boat-books.html",
+      "selector": "dt",
+      "ratio": 6.89,
+      "minimum": 4.5,
+      "fontSize": 11.68
+    },
+    {
+      "width": 1440,
+      "page": "boat-books.html",
+      "selector": "dd",
+      "ratio": 16.52,
+      "minimum": 4.5,
+      "fontSize": 16
+    },
+    {
+      "width": 1440,
+      "page": "boat-books.html",
+      "selector": "nav a",
+      "ratio": 6.89,
+      "minimum": 4.5,
+      "fontSize": 14.08
+    },
+    {
+      "width": 1440,
+      "page": "boat-books.html",
+      "selector": ".eyebrow.dark",
+      "ratio": 6.89,
+      "minimum": 4.5,
+      "fontSize": 11.68
+    },
+    {
+      "width": 1440,
+      "page": "boat-books.html",
+      "selector": ".edition h2",
+      "ratio": 16.52,
+      "minimum": 3,
+      "fontSize": 100.8
+    },
+    {
+      "width": 1440,
+      "page": "book-reference.html",
+      "selector": "body",
+      "ratio": 16.52,
+      "minimum": 4.5,
+      "fontSize": 16
+    },
+    {
+      "width": 1440,
+      "page": "book-reference.html",
+      "selector": "h1",
+      "ratio": 16.52,
+      "minimum": 3,
+      "fontSize": 43.2
+    },
+    {
+      "width": 1440,
+      "page": "book-reference.html",
+      "selector": "h2",
+      "ratio": 16.52,
+      "minimum": 3,
+      "fontSize": 72
+    },
+    {
+      "width": 1440,
+      "page": "book-reference.html",
+      "selector": "figcaption",
+      "ratio": 10.1,
+      "minimum": 4.5,
+      "fontSize": 11.68
+    },
+    {
+      "width": 1440,
+      "page": "book-reference.html",
+      "selector": "label",
+      "ratio": 16.52,
+      "minimum": 4.5,
+      "fontSize": 13.6
+    },
+    {
+      "width": 1440,
+      "page": "book-reference.html",
+      "selector": "p",
+      "ratio": 16.52,
+      "minimum": 4.5,
+      "fontSize": 16
+    },
+    {
+      "width": 1440,
+      "page": "book.html",
+      "selector": "body",
+      "ratio": 16.52,
+      "minimum": 4.5,
+      "fontSize": 16
+    },
+    {
+      "width": 1440,
+      "page": "consulting.html",
+      "selector": "body",
+      "ratio": 16.52,
+      "minimum": 4.5,
+      "fontSize": 16
+    },
+    {
+      "width": 1440,
+      "page": "consulting.html",
+      "selector": "h1",
+      "ratio": 16.52,
+      "minimum": 3,
+      "fontSize": 46
+    },
+    {
+      "width": 1440,
+      "page": "consulting.html",
+      "selector": "h2",
+      "ratio": 13.81,
+      "minimum": 3,
+      "fontSize": 28
+    },
+    {
+      "width": 1440,
+      "page": "contact.html",
+      "selector": "body",
+      "ratio": 16.52,
+      "minimum": 4.5,
+      "fontSize": 16
+    },
+    {
+      "width": 1440,
+      "page": "contact.html",
+      "selector": "h1",
+      "ratio": 16.52,
+      "minimum": 3,
+      "fontSize": 36
+    },
+    {
+      "width": 1440,
+      "page": "contact.html",
+      "selector": "h2",
+      "ratio": 13.81,
+      "minimum": 3,
+      "fontSize": 22
+    },
+    {
+      "width": 1440,
+      "page": "contact.html",
+      "selector": "label",
+      "ratio": 5.76,
+      "minimum": 4.5,
+      "fontSize": 13
+    },
+    {
+      "width": 1440,
+      "page": "index.html",
+      "selector": "body",
+      "ratio": 16.52,
+      "minimum": 4.5,
+      "fontSize": 16
+    },
+    {
+      "width": 1440,
+      "page": "index.html",
+      "selector": "h1",
+      "ratio": 16.52,
+      "minimum": 3,
+      "fontSize": 77.76
+    },
+    {
+      "width": 1440,
+      "page": "index.html",
+      "selector": "h2",
+      "ratio": 16.52,
+      "minimum": 3,
+      "fontSize": 100.8
+    },
+    {
+      "width": 1440,
+      "page": "index.html",
+      "selector": "h3",
+      "ratio": 16.52,
+      "minimum": 4.5,
+      "fontSize": 21.6
+    },
+    {
+      "width": 1440,
+      "page": "index.html",
+      "selector": "figcaption",
+      "ratio": 18.49,
+      "minimum": 4.5,
+      "fontSize": 11.68
+    },
+    {
+      "width": 1440,
+      "page": "index.html",
+      "selector": "p",
+      "ratio": 6.89,
+      "minimum": 4.5,
+      "fontSize": 11.68
+    },
+    {
+      "width": 1440,
+      "page": "index.html",
+      "selector": ".eyebrow.dark",
+      "ratio": 6.89,
+      "minimum": 4.5,
+      "fontSize": 11.68
+    },
+    {
+      "width": 1440,
+      "page": "index.html",
+      "selector": ".edition h2",
+      "ratio": 16.52,
+      "minimum": 3,
+      "fontSize": 100.8
+    },
+    {
+      "width": 1440,
+      "page": "jenica.html",
+      "selector": "body",
+      "ratio": 16.52,
+      "minimum": 4.5,
+      "fontSize": 16
+    },
+    {
+      "width": 1440,
+      "page": "jenica.html",
+      "selector": "h1",
+      "ratio": 18.49,
+      "minimum": 3,
+      "fontSize": 80
+    },
+    {
+      "width": 1440,
+      "page": "jenica.html",
+      "selector": "h2",
+      "ratio": 16.52,
+      "minimum": 3,
+      "fontSize": 43.2
+    },
+    {
+      "width": 1440,
+      "page": "jenica.html",
+      "selector": "h3",
+      "ratio": 16.52,
+      "minimum": 3,
+      "fontSize": 28.8
+    },
+    {
+      "width": 1440,
+      "page": "jenica.html",
+      "selector": "dt",
+      "ratio": 6.89,
+      "minimum": 4.5,
+      "fontSize": 11.68
+    },
+    {
+      "width": 1440,
+      "page": "jenica.html",
+      "selector": "dd",
+      "ratio": 16.52,
+      "minimum": 4.5,
+      "fontSize": 16
+    },
+    {
+      "width": 1440,
+      "page": "jenica.html",
+      "selector": "p",
+      "ratio": 7.71,
+      "minimum": 4.5,
+      "fontSize": 11.68
+    },
+    {
+      "width": 1440,
+      "page": "jenica.html",
+      "selector": "nav a",
+      "ratio": 16.52,
+      "minimum": 4.5,
+      "fontSize": 14.08
+    },
+    {
+      "width": 1440,
+      "page": "jenica.html",
+      "selector": ".step p",
+      "ratio": 6.89,
+      "minimum": 4.5,
+      "fontSize": 11.68
+    },
+    {
+      "width": 1440,
+      "page": "jenica.html",
+      "selector": ".eyebrow.dark",
+      "ratio": 6.89,
+      "minimum": 4.5,
+      "fontSize": 11.68
+    },
+    {
+      "width": 1440,
+      "page": "jenica.html",
+      "selector": ".panel h2",
+      "ratio": 16.52,
+      "minimum": 3,
+      "fontSize": 43.2
+    },
+    {
+      "width": 1440,
+      "page": "jenica.html",
+      "selector": ".question[aria-current=\"true\"]",
+      "ratio": 7.71,
+      "minimum": 4.5,
+      "fontSize": 16
+    },
+    {
+      "width": 1440,
+      "page": "jenica.html",
+      "selector": ".answer h3",
+      "ratio": 16.52,
+      "minimum": 3,
+      "fontSize": 28.8
+    },
+    {
+      "width": 1440,
+      "page": "marine-contact.html",
+      "selector": "body",
+      "ratio": 16.52,
+      "minimum": 4.5,
+      "fontSize": 16
+    },
+    {
+      "width": 1440,
+      "page": "marine-contact.html",
+      "selector": "h2",
+      "ratio": 16.52,
+      "minimum": 3,
+      "fontSize": 60.48
+    },
+    {
+      "width": 1440,
+      "page": "marine-contact.html",
+      "selector": "h3",
+      "ratio": 16.52,
+      "minimum": 3,
+      "fontSize": 28.8
+    },
+    {
+      "width": 1440,
+      "page": "marine-contact.html",
+      "selector": "label",
+      "ratio": 16.52,
+      "minimum": 4.5,
+      "fontSize": 16
+    },
+    {
+      "width": 1440,
+      "page": "marine-contact.html",
+      "selector": "nav a",
+      "ratio": 16.52,
+      "minimum": 4.5,
+      "fontSize": 14.08
+    },
+    {
+      "width": 1440,
+      "page": "marine-contact.html",
+      "selector": ".eyebrow.dark",
+      "ratio": 6.89,
+      "minimum": 4.5,
+      "fontSize": 11.68
+    },
+    {
+      "width": 1440,
+      "page": "marine-contact.html",
+      "selector": ".form label",
+      "ratio": 16.52,
+      "minimum": 4.5,
+      "fontSize": 16
+    },
+    {
+      "width": 1440,
+      "page": "marine-thanks.html",
+      "selector": "body",
+      "ratio": 16.52,
+      "minimum": 4.5,
+      "fontSize": 16
+    },
+    {
+      "width": 1440,
+      "page": "marine-thanks.html",
+      "selector": "nav a",
+      "ratio": 16.52,
+      "minimum": 4.5,
+      "fontSize": 14.08
+    },
+    {
+      "width": 1440,
+      "page": "pre-survey.html",
+      "selector": "body",
+      "ratio": 16.52,
+      "minimum": 4.5,
+      "fontSize": 16
+    },
+    {
+      "width": 1440,
+      "page": "pre-survey.html",
+      "selector": "h2",
+      "ratio": 16.52,
+      "minimum": 3,
+      "fontSize": 60.48
+    },
+    {
+      "width": 1440,
+      "page": "pre-survey.html",
+      "selector": "h3",
+      "ratio": 16.52,
+      "minimum": 3,
+      "fontSize": 28.8
+    },
+    {
+      "width": 1440,
+      "page": "pre-survey.html",
+      "selector": "figcaption",
+      "ratio": 16.52,
+      "minimum": 4.5,
+      "fontSize": 11.68
+    },
+    {
+      "width": 1440,
+      "page": "pre-survey.html",
+      "selector": "nav a",
+      "ratio": 16.52,
+      "minimum": 4.5,
+      "fontSize": 14.08
+    },
+    {
+      "width": 1440,
+      "page": "pre-survey.html",
+      "selector": ".eyebrow.dark",
+      "ratio": 6.89,
+      "minimum": 4.5,
+      "fontSize": 11.68
+    },
+    {
+      "width": 1440,
+      "page": "pre-survey.html",
+      "selector": ".note strong",
+      "ratio": 7.71,
+      "minimum": 4.5,
+      "fontSize": 16
+    },
+    {
+      "width": 1440,
+      "page": "services.html",
+      "selector": "body",
+      "ratio": 16.52,
+      "minimum": 4.5,
+      "fontSize": 16
+    },
+    {
+      "width": 1440,
+      "page": "services.html",
+      "selector": "h1",
+      "ratio": 16.52,
+      "minimum": 3,
+      "fontSize": 38
+    },
+    {
+      "width": 1440,
+      "page": "services.html",
+      "selector": "h2",
+      "ratio": 13.81,
+      "minimum": 3,
+      "fontSize": 24
+    },
+    {
+      "width": 1440,
+      "page": "start-audit.html",
+      "selector": "body",
+      "ratio": 16.52,
+      "minimum": 4.5,
+      "fontSize": 16
+    },
+    {
+      "width": 1440,
+      "page": "start-audit.html",
+      "selector": "h1",
+      "ratio": 6.89,
+      "minimum": 3,
+      "fontSize": 32
+    },
+    {
+      "width": 1440,
+      "page": "start-audit.html",
+      "selector": "label",
+      "ratio": 6.89,
+      "minimum": 4.5,
+      "fontSize": 15.2
+    },
+    {
+      "width": 1440,
+      "page": "start-audit.html",
+      "selector": "p",
+      "ratio": 12.16,
+      "minimum": 4.5,
+      "fontSize": 16
+    },
+    {
+      "width": 1440,
+      "page": "thank-you.html",
+      "selector": "body",
+      "ratio": 16.52,
+      "minimum": 4.5,
+      "fontSize": 16
+    },
+    {
+      "width": 1440,
+      "page": "thank-you.html",
+      "selector": "h1",
+      "ratio": 6.89,
+      "minimum": 3,
+      "fontSize": 35.2
+    },
+    {
+      "width": 1440,
+      "page": "thank-you.html",
+      "selector": "p",
+      "ratio": 12.16,
+      "minimum": 4.5,
+      "fontSize": 16.8
+    },
+    {
+      "width": 1440,
+      "page": "work.html",
+      "selector": "body",
+      "ratio": 16.52,
+      "minimum": 4.5,
+      "fontSize": 16
+    },
+    {
+      "width": 1440,
+      "page": "work.html",
+      "selector": "h1",
+      "ratio": 6.89,
+      "minimum": 3,
+      "fontSize": 35.2
+    },
+    {
+      "width": 1440,
+      "page": "work.html",
+      "selector": "p",
+      "ratio": 12.16,
+      "minimum": 4.5,
+      "fontSize": 16.8
+    }
+  ],
+  "targets": [
+    {
+      "page": "about.html",
+      "small": [
+        {
+          "tag": "A",
+          "name": "Marine Intelligence",
+          "w": 126,
+          "h": 16
+        },
+        {
+          "tag": "A",
+          "name": "Consulting",
+          "w": 71,
+          "h": 16
+        },
+        {
+          "tag": "A",
+          "name": "About",
+          "w": 40,
+          "h": 16
+        },
+        {
+          "tag": "A",
+          "name": "Audit",
+          "w": 36,
+          "h": 16
+        },
+        {
+          "tag": "A",
+          "name": "Services",
+          "w": 57,
+          "h": 16
+        },
+        {
+          "tag": "A",
+          "name": "Work",
+          "w": 34,
+          "h": 16
+        },
+        {
+          "tag": "A",
+          "name": "Contact",
+          "w": 52,
+          "h": 16
+        },
+        {
+          "tag": "A",
+          "name": "See the Full Path →",
+          "w": 139,
+          "h": 20
+        }
+      ]
+    },
+    {
+      "page": "audit-payment.html",
+      "small": [
+        {
+          "tag": "A",
+          "name": "Marine Intelligence",
+          "w": 126,
+          "h": 16
+        },
+        {
+          "tag": "A",
+          "name": "Consulting",
+          "w": 71,
+          "h": 16
+        },
+        {
+          "tag": "A",
+          "name": "About",
+          "w": 40,
+          "h": 16
+        },
+        {
+          "tag": "A",
+          "name": "Audit",
+          "w": 36,
+          "h": 16
+        },
+        {
+          "tag": "A",
+          "name": "Services",
+          "w": 57,
+          "h": 16
+        },
+        {
+          "tag": "A",
+          "name": "Work",
+          "w": 34,
+          "h": 16
+        },
+        {
+          "tag": "A",
+          "name": "Contact",
+          "w": 52,
+          "h": 16
+        }
+      ]
+    },
+    {
+      "page": "audit.html",
+      "small": [
+        {
+          "tag": "A",
+          "name": "Marine Intelligence",
+          "w": 126,
+          "h": 16
+        },
+        {
+          "tag": "A",
+          "name": "Consulting",
+          "w": 71,
+          "h": 16
+        },
+        {
+          "tag": "A",
+          "name": "About",
+          "w": 40,
+          "h": 16
+        },
+        {
+          "tag": "A",
+          "name": "Audit",
+          "w": 36,
+          "h": 16
+        },
+        {
+          "tag": "A",
+          "name": "Services",
+          "w": 57,
+          "h": 16
+        },
+        {
+          "tag": "A",
+          "name": "Work",
+          "w": 34,
+          "h": 16
+        },
+        {
+          "tag": "A",
+          "name": "Contact",
+          "w": 52,
+          "h": 16
+        },
+        {
+          "tag": "A",
+          "name": "Get in touch",
+          "w": 81,
+          "h": 17
+        },
+        {
+          "tag": "A",
+          "name": "Get in touch",
+          "w": 81,
+          "h": 17
+        }
+      ]
+    },
+    {
+      "page": "boat-books.html",
+      "small": []
+    },
+    {
+      "page": "book-reference.html",
+      "small": []
+    },
+    {
+      "page": "book.html",
+      "small": []
+    },
+    {
+      "page": "consulting.html",
+      "small": [
+        {
+          "tag": "A",
+          "name": "Marine Intelligence",
+          "w": 126,
+          "h": 16
+        },
+        {
+          "tag": "A",
+          "name": "Consulting",
+          "w": 71,
+          "h": 16
+        },
+        {
+          "tag": "A",
+          "name": "About",
+          "w": 40,
+          "h": 16
+        },
+        {
+          "tag": "A",
+          "name": "Audit",
+          "w": 36,
+          "h": 16
+        },
+        {
+          "tag": "A",
+          "name": "Services",
+          "w": 57,
+          "h": 16
+        },
+        {
+          "tag": "A",
+          "name": "Work",
+          "w": 34,
+          "h": 16
+        },
+        {
+          "tag": "A",
+          "name": "Contact",
+          "w": 52,
+          "h": 16
+        }
+      ]
+    },
+    {
+      "page": "contact.html",
+      "small": [
+        {
+          "tag": "A",
+          "name": "Marine Intelligence",
+          "w": 126,
+          "h": 16
+        },
+        {
+          "tag": "A",
+          "name": "Consulting",
+          "w": 71,
+          "h": 16
+        },
+        {
+          "tag": "A",
+          "name": "About",
+          "w": 40,
+          "h": 16
+        },
+        {
+          "tag": "A",
+          "name": "Audit",
+          "w": 36,
+          "h": 16
+        },
+        {
+          "tag": "A",
+          "name": "Services",
+          "w": 57,
+          "h": 16
+        },
+        {
+          "tag": "A",
+          "name": "Work",
+          "w": 34,
+          "h": 16
+        },
+        {
+          "tag": "A",
+          "name": "Contact",
+          "w": 52,
+          "h": 16
+        }
+      ]
+    },
+    {
+      "page": "index.html",
+      "small": []
+    },
+    {
+      "page": "jenica.html",
+      "small": []
+    },
+    {
+      "page": "marine-contact.html",
+      "small": [
+        {
+          "tag": "A",
+          "name": "hello@lovorian.ai",
+          "w": 125,
+          "h": 19
+        },
+        {
+          "tag": "A",
+          "name": "310-344-5668",
+          "w": 109,
+          "h": 19
+        },
+        {
+          "tag": "A",
+          "name": "the JENICA Book cover",
+          "w": 169,
+          "h": 19
+        },
+        {
+          "tag": "A",
+          "name": "consulting contact form",
+          "w": 177,
+          "h": 19
+        }
+      ]
+    },
+    {
+      "page": "marine-thanks.html",
+      "small": []
+    },
+    {
+      "page": "pre-survey.html",
+      "small": []
+    },
+    {
+      "page": "services.html",
+      "small": [
+        {
+          "tag": "A",
+          "name": "Marine Intelligence",
+          "w": 126,
+          "h": 16
+        },
+        {
+          "tag": "A",
+          "name": "Consulting",
+          "w": 71,
+          "h": 16
+        },
+        {
+          "tag": "A",
+          "name": "About",
+          "w": 40,
+          "h": 16
+        },
+        {
+          "tag": "A",
+          "name": "Audit",
+          "w": 36,
+          "h": 16
+        },
+        {
+          "tag": "A",
+          "name": "Services",
+          "w": 57,
+          "h": 16
+        },
+        {
+          "tag": "A",
+          "name": "Work",
+          "w": 34,
+          "h": 16
+        },
+        {
+          "tag": "A",
+          "name": "Contact",
+          "w": 52,
+          "h": 16
+        },
+        {
+          "tag": "A",
+          "name": "See the full Audit detail →",
+          "w": 167,
+          "h": 17
+        }
+      ]
+    },
+    {
+      "page": "start-audit.html",
+      "small": [
+        {
+          "tag": "A",
+          "name": "Marine Intelligence",
+          "w": 126,
+          "h": 16
+        },
+        {
+          "tag": "A",
+          "name": "Consulting",
+          "w": 71,
+          "h": 16
+        },
+        {
+          "tag": "A",
+          "name": "About",
+          "w": 40,
+          "h": 16
+        },
+        {
+          "tag": "A",
+          "name": "Audit",
+          "w": 36,
+          "h": 16
+        },
+        {
+          "tag": "A",
+          "name": "Services",
+          "w": 57,
+          "h": 16
+        },
+        {
+          "tag": "A",
+          "name": "Work",
+          "w": 34,
+          "h": 16
+        },
+        {
+          "tag": "A",
+          "name": "Contact",
+          "w": 52,
+          "h": 16
+        }
+      ]
+    },
+    {
+      "page": "thank-you.html",
+      "small": [
+        {
+          "tag": "A",
+          "name": "Marine Intelligence",
+          "w": 126,
+          "h": 16
+        },
+        {
+          "tag": "A",
+          "name": "Consulting",
+          "w": 71,
+          "h": 16
+        },
+        {
+          "tag": "A",
+          "name": "About",
+          "w": 40,
+          "h": 16
+        },
+        {
+          "tag": "A",
+          "name": "Audit",
+          "w": 36,
+          "h": 16
+        },
+        {
+          "tag": "A",
+          "name": "Services",
+          "w": 57,
+          "h": 16
+        },
+        {
+          "tag": "A",
+          "name": "Work",
+          "w": 34,
+          "h": 16
+        },
+        {
+          "tag": "A",
+          "name": "Contact",
+          "w": 52,
+          "h": 16
+        }
+      ]
+    },
+    {
+      "page": "work.html",
+      "small": [
+        {
+          "tag": "A",
+          "name": "Marine Intelligence",
+          "w": 126,
+          "h": 16
+        },
+        {
+          "tag": "A",
+          "name": "Consulting",
+          "w": 71,
+          "h": 16
+        },
+        {
+          "tag": "A",
+          "name": "About",
+          "w": 40,
+          "h": 16
+        },
+        {
+          "tag": "A",
+          "name": "Audit",
+          "w": 36,
+          "h": 16
+        },
+        {
+          "tag": "A",
+          "name": "Services",
+          "w": 57,
+          "h": 16
+        },
+        {
+          "tag": "A",
+          "name": "Work",
+          "w": 34,
+          "h": 16
+        },
+        {
+          "tag": "A",
+          "name": "Contact",
+          "w": 52,
+          "h": 16
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "versions": {
+    "sourceHashes": {
+      "about.html": "c1f903a5bea82a86ccc66497265799d7be1e948a67d26338e4fde973988cba2b",
+      "audit-payment.html": "d766d9181197dcb3202aa22048c9050f7e5544685c4341cc74af8e76f3d2fb9c",
+      "audit.html": "083e4e125d0dcbfcec25db457583d9372c4c4ee1bd446efe6591e0bc46091890",
+      "boat-books.html": "75db4cf25b8a387c7e0acb4c23ab2581205fdbb6baa8f05b0e7f045877ac3753",
+      "book-reference.html": "50be8a407f8caf89f88c3928fb95b3d6200adf728e85060808ad90c45d221392",
+      "book.html": "f68b9a1303770cb35af1599bdcdc528e3e9183611dbdbe0c7b3872637dc99f7e",
+      "consulting.html": "2f4d6e5cb72a5def189c72c432aa16e2ad72940e03ed04cfea4ebec887dfb0b3",
+      "contact.html": "15ec89b50407f3073d81b70c0e229bec373e3b55976cf4ed86c98700d900c147",
+      "index.html": "0e6a8d06ac2b5d03aff51739029db712a6a5eb6f9599488c7f40e3bd14d9be98",
+      "jenica.html": "55127127ade9441ca914905c75a67f82f73b32632e8ecc82af8848e68851825d",
+      "marine-contact.html": "1b40e363c0dcaa59925f9363aab9570a5d66c35712d67499cf4e84b07ae58a4b",
+      "marine-thanks.html": "4ae7b2b0e919b10a77b2ca6ae4b178ede1e5ca4231315730ea06123b0ac46db4",
+      "pre-survey.html": "b524dd497fc9c3b6dc441f632db5cb703014e6e49f4ea0406c2070ebc78366a2",
+      "robots.txt": "7e7d97856e8b3c3a41f5387314b56c561f9063fc9dcfd97bb410f29a5c18bac5",
+      "services.html": "dd60249c45a80d99ca7b289b40a73100ad748a01d0a7abdebdbe4319c4caab04",
+      "sitemap.xml": "94a1173e6448c0aab7a4ec7052e399897483992220710d20a2495e385feb71c2",
+      "start-audit.html": "241dfdb59a334c896e026451e50fd594dfbe884bfbeb97e0125526f39c26fb54",
+      "thank-you.html": "280a5667ee668310149000a7828a8209238fcdb3df7c3a3c199ab541779da934",
+      "work.html": "56e6b8f33a6e4f8cd30c2e6cfe52d6f207f46b50edc2a593d807f6d7c6e37a4f",
+      "assets/consulting-responsive.css": "96ff179c6684c4f52b177e9787d233a692efbf7dc4c230168e8b39d34585ae12",
+      "assets/lovorian-digital-presence-audit.pdf": "f844d3583842e04d94a61c20108fd5af2c4af83ee6bb7ce00c4300c553ed6a73",
+      "assets/lovorian-phoenix-logo.png": "6038c9a996881c3038ad19691328cdf0bb103775c937f753fc50879b7354c1d0",
+      "assets/lucas-headshot-final.png": "c20216a1b5e63288a65d694ed6ed4d0c8ff4d124e28c14e13f472480502f94e1",
+      "assets/marine/arrangement.png": "8126360a458f11ee8bc8a0678aa962d86cf4deeb9317da2d349e8a83cd540a58",
+      "assets/marine/arrangement.webp": "e878d669b5b8f0fb77fb622d52c715645e51c6f8d0aa325491b6b2314ddad2f7",
+      "assets/marine/engine-room.jpg": "c2139696ff7f1408494eca62a8a660e454556c7baa9ccb2d0c8d6b73560f5c5c",
+      "assets/marine/fonts.css": "4d3d956f791de917d7a34b12a0105892179ba05e9ea8985400bc5c58d1807a6e",
+      "assets/marine/jenica-cover-desktop.webp": "53802c188c69565db0179c07c687938f3e59edfc182782361c493b0fe06e3242",
+      "assets/marine/jenica-cover-mobile.webp": "f05497f86ea9986ce4a54693f8f6420060df32fee3be06632a012b617e80529f",
+      "assets/marine/jenica-cover-small.webp": "3f789d1517e09109933d505db680b6144ec73012384b61c72101df3b0dba4468",
+      "assets/marine/jenica-cover-wide.webp": "32968fbe0e891ac33398740d1947c00e234a01a3bc83e4be75003b761ae742ed",
+      "assets/marine/jenica-cover.jpg": "41e152ab3b30b30848215b8eff0a824bbc038b4963be0a5a50ef730922ec17d2",
+      "assets/marine/official-logo-220.webp": "577720cac5f56af2dd89fdcf8e79e4e882c44ae734183ddb33698ff0e9cfce89",
+      "assets/marine/official-logo-440.webp": "dc329eb14b467fd39b8613d3f5ddbe44d152c627a4bc4efcf9ccd905d3ed1791",
+      "assets/marine/official-logo.webp": "d2dbf811b97489d9168546336c5431e053920ac7fca506ad692fdc523bf34807",
+      "assets/marine/reader.js": "51ae2e2e5827e6e0bed116570f21ac21f237ff5cefd78e12e201649443ab0026",
+      "assets/marine/site.css": "5313e86d417e28624ab594f58c4f387896929670d6aaecc85dd5d65a0727c21e",
+      "assets/marine/site.js": "0be84f7e4cab5394e31f6642e23685301689017908b39762947e6776d939af76",
+      "assets/marine/vessel-deck.jpg": "80b70db6da4e7bac7ff7022d2f1cccb7e7a7b8969959ec56a923fb49fe582767",
+      "assets/marine/fonts/fraunces-latin-opsz-italic.woff2": "066710ce7ed235a339d3d6cdcc8b55c0bea5632232662d83aacea25852108271",
+      "assets/marine/fonts/fraunces-latin-opsz-normal.woff2": "7234ed860a9cc83045413c4faee63c960a8f2d1917adcf728119307d56e0d783",
+      "assets/marine/fonts/LICENSE-fraunces.txt": "fcfa1cc090bc091e22db5f45230e064450892b5ba56e97b2469b55849c36f75b",
+      "assets/marine/fonts/LICENSE-publicsans.txt": "e0468b7b70bcf81a25f3f2347080e05514562380f54d998711fc356f0c8fda33",
+      "assets/marine/fonts/public-sans-latin-wght-normal.woff2": "5ed4d31c988e73b258894244f209069ebe77dc7e564861954b21198b6de90d68"
+    },
+    "head": "49ca5f6f98a2417a02946f1893efc5648f8477b8",
+    "inspected": "Clean git archive served from loopback; exact bytes of all site files fingerprinted."
+  }
+}

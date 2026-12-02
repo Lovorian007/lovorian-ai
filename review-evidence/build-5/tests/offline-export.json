@@ -1,0 +1,18 @@
+[
+  {
+    "width": 390,
+    "source": "clean extracted website-source.zip over file URL",
+    "network": "offline",
+    "equipmentRoundTrip": true,
+    "selectedQuestionReturn": true,
+    "scriptErrors": []
+  },
+  {
+    "width": 1440,
+    "source": "clean extracted website-source.zip over file URL",
+    "network": "offline",
+    "equipmentRoundTrip": true,
+    "selectedQuestionReturn": true,
+    "scriptErrors": []
+  }
+]

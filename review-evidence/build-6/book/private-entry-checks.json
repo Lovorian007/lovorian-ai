@@ -1,0 +1,146 @@
+[
+  {
+    "width": 1440,
+    "entry": "index.html",
+    "destination": "book-viewer/JENICA.html",
+    "keyboard": true,
+    "network": "offline",
+    "passed": true
+  },
+  {
+    "width": 1440,
+    "entry": "boat-books.html",
+    "destination": "book-viewer/JENICA.html",
+    "keyboard": true,
+    "network": "offline",
+    "passed": true
+  },
+  {
+    "width": 1440,
+    "entry": "jenica.html",
+    "destination": "book-viewer/JENICA.html",
+    "keyboard": true,
+    "network": "offline",
+    "passed": true
+  },
+  {
+    "width": 1440,
+    "entry": "book.html",
+    "destination": "book-viewer/book/overview.html",
+    "keyboard": true,
+    "network": "offline",
+    "passed": true
+  },
+  {
+    "width": 1440,
+    "entry": "book-reference.html",
+    "destination": "book-viewer/book/overview.html",
+    "keyboard": true,
+    "network": "offline",
+    "passed": true
+  },
+  {
+    "width": 1440,
+    "entry": "jenica.html",
+    "destination": "book-viewer/book/overview.html",
+    "keyboard": true,
+    "network": "offline",
+    "passed": true
+  },
+  {
+    "width": 1440,
+    "entry": "index.html",
+    "destination": "book-viewer/book/propulsion.html",
+    "keyboard": true,
+    "network": "offline",
+    "passed": true
+  },
+  {
+    "width": 1440,
+    "entry": "book-viewer/book/propulsion.html",
+    "destination": "jenica.html#evidence",
+    "keyboard": true,
+    "network": "offline",
+    "passed": true
+  },
+  {
+    "width": 1440,
+    "entry": "book/aboard.html",
+    "interaction": "Private original equipment locator",
+    "distinctSelections": 18,
+    "keyboard": true,
+    "passed": true
+  },
+  {
+    "width": 390,
+    "entry": "index.html",
+    "destination": "book-viewer/JENICA.html",
+    "keyboard": true,
+    "network": "offline",
+    "passed": true
+  },
+  {
+    "width": 390,
+    "entry": "boat-books.html",
+    "destination": "book-viewer/JENICA.html",
+    "keyboard": true,
+    "network": "offline",
+    "passed": true
+  },
+  {
+    "width": 390,
+    "entry": "jenica.html",
+    "destination": "book-viewer/JENICA.html",
+    "keyboard": true,
+    "network": "offline",
+    "passed": true
+  },
+  {
+    "width": 390,
+    "entry": "book.html",
+    "destination": "book-viewer/book/overview.html",
+    "keyboard": true,
+    "network": "offline",
+    "passed": true
+  },
+  {
+    "width": 390,
+    "entry": "book-reference.html",
+    "destination": "book-viewer/book/overview.html",
+    "keyboard": true,
+    "network": "offline",
+    "passed": true
+  },
+  {
+    "width": 390,
+    "entry": "jenica.html",
+    "destination": "book-viewer/book/overview.html",
+    "keyboard": true,
+    "network": "offline",
+    "passed": true
+  },
+  {
+    "width": 390,
+    "entry": "index.html",
+    "destination": "book-viewer/book/propulsion.html",
+    "keyboard": true,
+    "network": "offline",
+    "passed": true
+  },
+  {
+    "width": 390,
+    "entry": "book-viewer/book/propulsion.html",
+    "destination": "jenica.html#evidence",
+    "keyboard": true,
+    "network": "offline",
+    "passed": true
+  },
+  {
+    "width": 390,
+    "entry": "book/aboard.html",
+    "interaction": "Private original equipment locator",
+    "distinctSelections": 18,
+    "keyboard": true,
+    "passed": true
+  }
+]

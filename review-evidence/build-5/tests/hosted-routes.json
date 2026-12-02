@@ -1,0 +1,285 @@
+{
+  "preview": "https://6b0fa8243b8f1f2c4ac2061a--lovorian-ai.netlify.app/",
+  "checks": [
+    {
+      "path": "/about",
+      "status": 200,
+      "final": "/about",
+      "bytes": 15136,
+      "sha256": "243d81ec7bb5e0801ac4e94352fcfe784297d9e63868acd2843f982fda75a078",
+      "title": "About Lucas Rigg | Founder of Lovorian Consulting"
+    },
+    {
+      "path": "/about.html",
+      "status": 200,
+      "final": "/about.html",
+      "bytes": 15136,
+      "sha256": "243d81ec7bb5e0801ac4e94352fcfe784297d9e63868acd2843f982fda75a078",
+      "title": "About Lucas Rigg | Founder of Lovorian Consulting"
+    },
+    {
+      "path": "/audit-payment",
+      "status": 200,
+      "final": "/audit-payment",
+      "bytes": 12377,
+      "sha256": "f3694a598155086ea948ac7245b86d077847a588f357abafad8a47fa99e45fba",
+      "title": "Continue to Payment | Lovorian Consulting"
+    },
+    {
+      "path": "/audit-payment.html",
+      "status": 200,
+      "final": "/audit-payment.html",
+      "bytes": 12377,
+      "sha256": "f3694a598155086ea948ac7245b86d077847a588f357abafad8a47fa99e45fba",
+      "title": "Continue to Payment | Lovorian Consulting"
+    },
+    {
+      "path": "/audit",
+      "status": 200,
+      "final": "/audit",
+      "bytes": 27995,
+      "sha256": "e2fbd7be1a8844091d885daf730e536ba289242be0e1cb968acac89d800f74ce",
+      "title": "Digital Presence Audit | Lovorian Consulting"
+    },
+    {
+      "path": "/audit.html",
+      "status": 200,
+      "final": "/audit.html",
+      "bytes": 27995,
+      "sha256": "e2fbd7be1a8844091d885daf730e536ba289242be0e1cb968acac89d800f74ce",
+      "title": "Digital Presence Audit | Lovorian Consulting"
+    },
+    {
+      "path": "/boat-books",
+      "status": 200,
+      "final": "/boat-books",
+      "bytes": 6439,
+      "sha256": "3c9fa51bfac305ae81c5a8794e2aa09d527881cd0dd9cdf386956c15c40b2237",
+      "title": "Boat Books | Lovorian Marine Intelligence"
+    },
+    {
+      "path": "/boat-books.html",
+      "status": 200,
+      "final": "/boat-books.html",
+      "bytes": 6439,
+      "sha256": "3c9fa51bfac305ae81c5a8794e2aa09d527881cd0dd9cdf386956c15c40b2237",
+      "title": "Boat Books | Lovorian Marine Intelligence"
+    },
+    {
+      "path": "/consulting",
+      "status": 200,
+      "final": "/consulting",
+      "bytes": 17038,
+      "sha256": "d34d6394ef394f2c2f2fa330fe0f1c383dd662de829d4c42710eb8f985d01abb",
+      "title": "Lovorian Consulting | AI Visibility Audits for Southern California Businesses"
+    },
+    {
+      "path": "/consulting.html",
+      "status": 200,
+      "final": "/consulting.html",
+      "bytes": 17038,
+      "sha256": "d34d6394ef394f2c2f2fa330fe0f1c383dd662de829d4c42710eb8f985d01abb",
+      "title": "Lovorian Consulting | AI Visibility Audits for Southern California Businesses"
+    },
+    {
+      "path": "/contact",
+      "status": 200,
+      "final": "/contact",
+      "bytes": 11398,
+      "sha256": "b914afd719b22854db9b2ee41f1eba5eae62b1221973dfc3c144d75c037b86e1",
+      "title": "Contact Lovorian Consulting | Torrance, CA \u2014 Southern California"
+    },
+    {
+      "path": "/contact.html",
+      "status": 200,
+      "final": "/contact.html",
+      "bytes": 11398,
+      "sha256": "b914afd719b22854db9b2ee41f1eba5eae62b1221973dfc3c144d75c037b86e1",
+      "title": "Contact Lovorian Consulting | Torrance, CA \u2014 Southern California"
+    },
+    {
+      "path": "/",
+      "status": 200,
+      "final": "/",
+      "bytes": 10384,
+      "sha256": "d45d2d3889924cee13e6b92acf03076acac8302b085d1000039377cb26c71483",
+      "title": "Lovorian Marine Intelligence | A clearer record for your vessel"
+    },
+    {
+      "path": "/index.html",
+      "status": 200,
+      "final": "/index.html",
+      "bytes": 10384,
+      "sha256": "d45d2d3889924cee13e6b92acf03076acac8302b085d1000039377cb26c71483",
+      "title": "Lovorian Marine Intelligence | A clearer record for your vessel"
+    },
+    {
+      "path": "/jenica",
+      "status": 200,
+      "final": "/jenica",
+      "bytes": 11418,
+      "sha256": "420d681445c2894ec88ebb6345936c4101a6bf0000398f9960b77c6aec2807cc",
+      "title": "Explore JENICA | Lovorian Marine Intelligence"
+    },
+    {
+      "path": "/jenica.html",
+      "status": 200,
+      "final": "/jenica.html",
+      "bytes": 11418,
+      "sha256": "420d681445c2894ec88ebb6345936c4101a6bf0000398f9960b77c6aec2807cc",
+      "title": "Explore JENICA | Lovorian Marine Intelligence"
+    },
+    {
+      "path": "/marine-contact",
+      "status": 200,
+      "final": "/marine-contact",
+      "bytes": 4450,
+      "sha256": "5aba6d27ceb9061d99322e070200ba4082d245d5bfaa549ae70786810d9b9abc",
+      "title": "Marine Inquiry | Lovorian Marine Intelligence"
+    },
+    {
+      "path": "/marine-contact.html",
+      "status": 200,
+      "final": "/marine-contact.html",
+      "bytes": 4450,
+      "sha256": "5aba6d27ceb9061d99322e070200ba4082d245d5bfaa549ae70786810d9b9abc",
+      "title": "Marine Inquiry | Lovorian Marine Intelligence"
+    },
+    {
+      "path": "/marine-thanks",
+      "status": 200,
+      "final": "/marine-thanks",
+      "bytes": 2503,
+      "sha256": "fd52f855c654b2b841f0c955343681400f3f700e1862e7a917338c0b2d6df839",
+      "title": "Thank You | Lovorian Marine Intelligence"
+    },
+    {
+      "path": "/marine-thanks.html",
+      "status": 200,
+      "final": "/marine-thanks.html",
+      "bytes": 2503,
+      "sha256": "fd52f855c654b2b841f0c955343681400f3f700e1862e7a917338c0b2d6df839",
+      "title": "Thank You | Lovorian Marine Intelligence"
+    },
+    {
+      "path": "/pre-survey",
+      "status": 200,
+      "final": "/pre-survey",
+      "bytes": 4299,
+      "sha256": "476596134c343efb448c7c5cffdb10b43588a0bb50143e8326499e12a191656b",
+      "title": "Pre-Survey Reports | Lovorian Marine Intelligence"
+    },
+    {
+      "path": "/pre-survey.html",
+      "status": 200,
+      "final": "/pre-survey.html",
+      "bytes": 4299,
+      "sha256": "476596134c343efb448c7c5cffdb10b43588a0bb50143e8326499e12a191656b",
+      "title": "Pre-Survey Reports | Lovorian Marine Intelligence"
+    },
+    {
+      "path": "/services",
+      "status": 200,
+      "final": "/services",
+      "bytes": 18186,
+      "sha256": "f8f9b080a896c7197c7dfb19e58c3c4464c121fed73f4b04d82e8526f3b8e5c0",
+      "title": "The Lovorian Path | Five-Stage AI Services for Southern California Businesses"
+    },
+    {
+      "path": "/services.html",
+      "status": 200,
+      "final": "/services.html",
+      "bytes": 18186,
+      "sha256": "f8f9b080a896c7197c7dfb19e58c3c4464c121fed73f4b04d82e8526f3b8e5c0",
+      "title": "The Lovorian Path | Five-Stage AI Services for Southern California Businesses"
+    },
+    {
+      "path": "/start-audit",
+      "status": 200,
+      "final": "/start-audit",
+      "bytes": 13342,
+      "sha256": "bf5fa66ca754b69b05c8e889efb81af8a594a353e7cfe97aa4b7b48f4e7a5f09",
+      "title": "Start Your Audit | Lovorian Consulting"
+    },
+    {
+      "path": "/start-audit.html",
+      "status": 200,
+      "final": "/start-audit.html",
+      "bytes": 13342,
+      "sha256": "bf5fa66ca754b69b05c8e889efb81af8a594a353e7cfe97aa4b7b48f4e7a5f09",
+      "title": "Start Your Audit | Lovorian Consulting"
+    },
+    {
+      "path": "/thank-you",
+      "status": 200,
+      "final": "/thank-you",
+      "bytes": 7254,
+      "sha256": "e1f9bace881a8ec5d78be16f8d2f213baf5b9ae9f2bfcd5b84d94b8c0e3dd274",
+      "title": "Thank You | Lovorian Consulting"
+    },
+    {
+      "path": "/thank-you.html",
+      "status": 200,
+      "final": "/thank-you.html",
+      "bytes": 7254,
+      "sha256": "e1f9bace881a8ec5d78be16f8d2f213baf5b9ae9f2bfcd5b84d94b8c0e3dd274",
+      "title": "Thank You | Lovorian Consulting"
+    },
+    {
+      "path": "/work",
+      "status": 200,
+      "final": "/work",
+      "bytes": 12181,
+      "sha256": "3c8f1b98318aa3fbd60e0ea0ae6f99450286fb037e759b357bcf429574d55787",
+      "title": "Case Studies Coming Soon | Lovorian Consulting"
+    },
+    {
+      "path": "/work.html",
+      "status": 200,
+      "final": "/work.html",
+      "bytes": 12181,
+      "sha256": "3c8f1b98318aa3fbd60e0ea0ae6f99450286fb037e759b357bcf429574d55787",
+      "title": "Case Studies Coming Soon | Lovorian Consulting"
+    },
+    {
+      "path": "/assets/marine/site.js",
+      "status": 200,
+      "final": "/assets/marine/site.js",
+      "bytes": 5710,
+      "sha256": "5e123a3c71ce10b68a388c5e00e87cb9301d63008931a213f8a7ebf1756a1266",
+      "title": null
+    },
+    {
+      "path": "/assets/marine/site.css",
+      "status": 200,
+      "final": "/assets/marine/site.css",
+      "bytes": 19413,
+      "sha256": "c29ad3f17c559339f71b773b0d6fd68bb1ecf50813ee645e2c715372f2813042",
+      "title": null
+    },
+    {
+      "path": "/assets/marine/arrangement.webp",
+      "status": 200,
+      "final": "/assets/marine/arrangement.webp",
+      "bytes": 115924,
+      "sha256": "e878d669b5b8f0fb77fb622d52c715645e51c6f8d0aa325491b6b2314ddad2f7",
+      "title": null
+    },
+    {
+      "path": "/assets/marine/official-logo-220.webp",
+      "status": 200,
+      "final": "/assets/marine/official-logo-220.webp",
+      "bytes": 5576,
+      "sha256": "577720cac5f56af2dd89fdcf8e79e4e882c44ae734183ddb33698ff0e9cfce89",
+      "title": null
+    },
+    {
+      "path": "/assets/marine/jenica-cover-mobile.webp",
+      "status": 200,
+      "final": "/assets/marine/jenica-cover-mobile.webp",
+      "bytes": 35872,
+      "sha256": "f05497f86ea9986ce4a54693f8f6420060df32fee3be06632a012b617e80529f",
+      "title": null
+    }
+  ]
+}

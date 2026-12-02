@@ -1,0 +1,152 @@
+[
+  {
+    "route": "/about",
+    "status": 200,
+    "canonical": "https://lovorian.ai/about"
+  },
+  {
+    "route": "/about.html",
+    "status": 200,
+    "canonical": "https://lovorian.ai/about"
+  },
+  {
+    "route": "/audit-payment",
+    "status": 200,
+    "canonical": "https://lovorian.ai/audit-payment"
+  },
+  {
+    "route": "/audit-payment.html",
+    "status": 200,
+    "canonical": "https://lovorian.ai/audit-payment"
+  },
+  {
+    "route": "/audit",
+    "status": 200,
+    "canonical": "https://lovorian.ai/audit"
+  },
+  {
+    "route": "/audit.html",
+    "status": 200,
+    "canonical": "https://lovorian.ai/audit"
+  },
+  {
+    "route": "/boat-books",
+    "status": 200,
+    "canonical": "https://lovorian.ai/boat-books"
+  },
+  {
+    "route": "/boat-books.html",
+    "status": 200,
+    "canonical": "https://lovorian.ai/boat-books"
+  },
+  {
+    "route": "/consulting",
+    "status": 200,
+    "canonical": "https://lovorian.ai/consulting"
+  },
+  {
+    "route": "/consulting.html",
+    "status": 200,
+    "canonical": "https://lovorian.ai/consulting"
+  },
+  {
+    "route": "/contact",
+    "status": 200,
+    "canonical": "https://lovorian.ai/contact"
+  },
+  {
+    "route": "/contact.html",
+    "status": 200,
+    "canonical": "https://lovorian.ai/contact"
+  },
+  {
+    "route": "/",
+    "status": 200,
+    "canonical": "https://lovorian.ai/"
+  },
+  {
+    "route": "/index.html",
+    "status": 200,
+    "canonical": "https://lovorian.ai/"
+  },
+  {
+    "route": "/jenica",
+    "status": 200,
+    "canonical": "https://lovorian.ai/jenica"
+  },
+  {
+    "route": "/jenica.html",
+    "status": 200,
+    "canonical": "https://lovorian.ai/jenica"
+  },
+  {
+    "route": "/marine-contact",
+    "status": 200,
+    "canonical": "https://lovorian.ai/marine-contact"
+  },
+  {
+    "route": "/marine-contact.html",
+    "status": 200,
+    "canonical": "https://lovorian.ai/marine-contact"
+  },
+  {
+    "route": "/marine-thanks",
+    "status": 200,
+    "canonical": "https://lovorian.ai/marine-thanks"
+  },
+  {
+    "route": "/marine-thanks.html",
+    "status": 200,
+    "canonical": "https://lovorian.ai/marine-thanks"
+  },
+  {
+    "route": "/pre-survey",
+    "status": 200,
+    "canonical": "https://lovorian.ai/pre-survey"
+  },
+  {
+    "route": "/pre-survey.html",
+    "status": 200,
+    "canonical": "https://lovorian.ai/pre-survey"
+  },
+  {
+    "route": "/services",
+    "status": 200,
+    "canonical": "https://lovorian.ai/services"
+  },
+  {
+    "route": "/services.html",
+    "status": 200,
+    "canonical": "https://lovorian.ai/services"
+  },
+  {
+    "route": "/start-audit",
+    "status": 200,
+    "canonical": "https://lovorian.ai/start-audit"
+  },
+  {
+    "route": "/start-audit.html",
+    "status": 200,
+    "canonical": "https://lovorian.ai/start-audit"
+  },
+  {
+    "route": "/thank-you",
+    "status": 200,
+    "canonical": "https://lovorian.ai/thank-you"
+  },
+  {
+    "route": "/thank-you.html",
+    "status": 200,
+    "canonical": "https://lovorian.ai/thank-you"
+  },
+  {
+    "route": "/work",
+    "status": 200,
+    "canonical": "https://lovorian.ai/work"
+  },
+  {
+    "route": "/work.html",
+    "status": 200,
+    "canonical": "https://lovorian.ai/work"
+  }
+]

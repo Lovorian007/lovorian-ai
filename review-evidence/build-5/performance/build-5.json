@@ -1,0 +1,512 @@
+{
+  "build": 5,
+  "browser": "158.0.8127.37",
+  "runs": [
+    {
+      "run": 1,
+      "width": 1440,
+      "page": "index",
+      "lcp": {
+        "ms": 228,
+        "element": "IMG",
+        "resource": "jenica-cover-small.webp"
+      },
+      "cls": 0,
+      "FCP": 228,
+      "transferredBytes": 357962
+    },
+    {
+      "run": 1,
+      "width": 1440,
+      "page": "jenica",
+      "lcp": {
+        "ms": 536,
+        "element": "IMG",
+        "resource": "arrangement.webp"
+      },
+      "cls": 0,
+      "FCP": 472,
+      "transferredBytes": 640205,
+      "scriptedJourneyMs": 1032,
+      "eventTiming": [
+        {
+          "type": "pointerdown",
+          "ms": 32,
+          "id": 7874
+        },
+        {
+          "type": "pointerup",
+          "ms": 32,
+          "id": 7874
+        },
+        {
+          "type": "click",
+          "ms": 32,
+          "id": 7874
+        },
+        {
+          "type": "pointerdown",
+          "ms": 24,
+          "id": 7881
+        },
+        {
+          "type": "pointerup",
+          "ms": 24,
+          "id": 7881
+        },
+        {
+          "type": "click",
+          "ms": 24,
+          "id": 7881
+        },
+        {
+          "type": "pointerdown",
+          "ms": 48,
+          "id": 7888
+        },
+        {
+          "type": "pointerup",
+          "ms": 48,
+          "id": 7888
+        },
+        {
+          "type": "click",
+          "ms": 48,
+          "id": 7888
+        }
+      ]
+    },
+    {
+      "run": 1,
+      "width": 390,
+      "page": "index",
+      "lcp": {
+        "ms": 1572,
+        "element": "IMG",
+        "resource": "jenica-cover-mobile.webp"
+      },
+      "cls": 0,
+      "FCP": 1572,
+      "transferredBytes": 393834
+    },
+    {
+      "run": 1,
+      "width": 390,
+      "page": "jenica",
+      "lcp": {
+        "ms": 1768,
+        "element": "IMG",
+        "resource": "arrangement.webp"
+      },
+      "cls": 0,
+      "FCP": 1544,
+      "transferredBytes": 255495,
+      "scriptedJourneyMs": 1084,
+      "eventTiming": [
+        {
+          "type": "pointerdown",
+          "ms": 56,
+          "id": 4991
+        },
+        {
+          "type": "pointerup",
+          "ms": 56,
+          "id": 4991
+        },
+        {
+          "type": "click",
+          "ms": 56,
+          "id": 4991
+        },
+        {
+          "type": "pointerdown",
+          "ms": 56,
+          "id": 4998
+        },
+        {
+          "type": "pointerup",
+          "ms": 56,
+          "id": 4998
+        },
+        {
+          "type": "click",
+          "ms": 56,
+          "id": 4998
+        },
+        {
+          "type": "pointerdown",
+          "ms": 40,
+          "id": 5005
+        },
+        {
+          "type": "pointerup",
+          "ms": 40,
+          "id": 5005
+        },
+        {
+          "type": "click",
+          "ms": 40,
+          "id": 5005
+        }
+      ]
+    },
+    {
+      "run": 2,
+      "width": 1440,
+      "page": "index",
+      "lcp": {
+        "ms": 424,
+        "element": "IMG",
+        "resource": "jenica-cover-small.webp"
+      },
+      "cls": 0,
+      "FCP": 424,
+      "transferredBytes": 357662
+    },
+    {
+      "run": 2,
+      "width": 1440,
+      "page": "jenica",
+      "lcp": {
+        "ms": 388,
+        "element": "IMG",
+        "resource": "arrangement.webp"
+      },
+      "cls": 0,
+      "FCP": 264,
+      "transferredBytes": 640205,
+      "scriptedJourneyMs": 860,
+      "eventTiming": [
+        {
+          "type": "pointerdown",
+          "ms": 32,
+          "id": 3651
+        },
+        {
+          "type": "pointerup",
+          "ms": 32,
+          "id": 3651
+        },
+        {
+          "type": "click",
+          "ms": 32,
+          "id": 3651
+        },
+        {
+          "type": "pointerdown",
+          "ms": 32,
+          "id": 3658
+        },
+        {
+          "type": "pointerup",
+          "ms": 32,
+          "id": 3658
+        },
+        {
+          "type": "click",
+          "ms": 32,
+          "id": 3658
+        },
+        {
+          "type": "pointerdown",
+          "ms": 40,
+          "id": 3665
+        },
+        {
+          "type": "pointerup",
+          "ms": 40,
+          "id": 3665
+        },
+        {
+          "type": "click",
+          "ms": 40,
+          "id": 3665
+        }
+      ]
+    },
+    {
+      "run": 2,
+      "width": 390,
+      "page": "index",
+      "lcp": {
+        "ms": 1280,
+        "element": "IMG",
+        "resource": "jenica-cover-mobile.webp"
+      },
+      "cls": 0.04525027025788825,
+      "FCP": 1216,
+      "transferredBytes": 393834
+    },
+    {
+      "run": 2,
+      "width": 390,
+      "page": "jenica",
+      "lcp": {
+        "ms": 1540,
+        "element": "IMG",
+        "resource": "arrangement.webp"
+      },
+      "cls": 0,
+      "FCP": 1072,
+      "transferredBytes": 255495,
+      "scriptedJourneyMs": 822,
+      "eventTiming": [
+        {
+          "type": "pointerdown",
+          "ms": 64,
+          "id": 7417
+        },
+        {
+          "type": "pointerup",
+          "ms": 64,
+          "id": 7417
+        },
+        {
+          "type": "click",
+          "ms": 64,
+          "id": 7417
+        },
+        {
+          "type": "pointerdown",
+          "ms": 16,
+          "id": 7424
+        },
+        {
+          "type": "pointerup",
+          "ms": 16,
+          "id": 7424
+        },
+        {
+          "type": "click",
+          "ms": 16,
+          "id": 7424
+        },
+        {
+          "type": "pointerdown",
+          "ms": 56,
+          "id": 7431
+        },
+        {
+          "type": "pointerup",
+          "ms": 56,
+          "id": 7431
+        },
+        {
+          "type": "click",
+          "ms": 56,
+          "id": 7431
+        }
+      ]
+    },
+    {
+      "run": 3,
+      "width": 1440,
+      "page": "index",
+      "lcp": {
+        "ms": 232,
+        "element": "IMG",
+        "resource": "jenica-cover-small.webp"
+      },
+      "cls": 0,
+      "FCP": 232,
+      "transferredBytes": 357662
+    },
+    {
+      "run": 3,
+      "width": 1440,
+      "page": "jenica",
+      "lcp": {
+        "ms": 164,
+        "element": "IMG",
+        "resource": "arrangement.webp"
+      },
+      "cls": 0,
+      "FCP": 148,
+      "transferredBytes": 640205,
+      "scriptedJourneyMs": 813,
+      "eventTiming": [
+        {
+          "type": "pointerdown",
+          "ms": 40,
+          "id": 9258
+        },
+        {
+          "type": "pointerup",
+          "ms": 40,
+          "id": 9258
+        },
+        {
+          "type": "click",
+          "ms": 40,
+          "id": 9258
+        },
+        {
+          "type": "pointerdown",
+          "ms": 24,
+          "id": 9265
+        },
+        {
+          "type": "pointerup",
+          "ms": 24,
+          "id": 9265
+        },
+        {
+          "type": "click",
+          "ms": 24,
+          "id": 9265
+        },
+        {
+          "type": "pointerdown",
+          "ms": 24,
+          "id": 9272
+        },
+        {
+          "type": "pointerup",
+          "ms": 24,
+          "id": 9272
+        },
+        {
+          "type": "click",
+          "ms": 24,
+          "id": 9272
+        }
+      ]
+    },
+    {
+      "run": 3,
+      "width": 390,
+      "page": "index",
+      "lcp": {
+        "ms": 1396,
+        "element": "IMG",
+        "resource": "jenica-cover-mobile.webp"
+      },
+      "cls": 0,
+      "FCP": 1396,
+      "transferredBytes": 393834
+    },
+    {
+      "run": 3,
+      "width": 390,
+      "page": "jenica",
+      "lcp": {
+        "ms": 1608,
+        "element": "IMG",
+        "resource": "arrangement.webp"
+      },
+      "cls": 0,
+      "FCP": 1192,
+      "transferredBytes": 255495,
+      "scriptedJourneyMs": 1283,
+      "eventTiming": [
+        {
+          "type": "pointerdown",
+          "ms": 32,
+          "id": 5264
+        },
+        {
+          "type": "pointerup",
+          "ms": 32,
+          "id": 5264
+        },
+        {
+          "type": "click",
+          "ms": 32,
+          "id": 5264
+        },
+        {
+          "type": "pointerdown",
+          "ms": 40,
+          "id": 5271
+        },
+        {
+          "type": "pointerup",
+          "ms": 40,
+          "id": 5271
+        },
+        {
+          "type": "click",
+          "ms": 40,
+          "id": 5271
+        },
+        {
+          "type": "pointerdown",
+          "ms": 32,
+          "id": 5278
+        },
+        {
+          "type": "pointerup",
+          "ms": 32,
+          "id": 5278
+        },
+        {
+          "type": "click",
+          "ms": 32,
+          "id": 5278
+        }
+      ]
+    }
+  ],
+  "frames": [
+    {
+      "viewport": 1440,
+      "state": "visible automatic assembly",
+      "frames": 185,
+      "ms": 3201.5,
+      "medianMs": 16.7,
+      "p95Ms": 16.8,
+      "over34": 0,
+      "worstMs": 33.2
+    },
+    {
+      "viewport": 1440,
+      "state": "manually paused",
+      "frames": 191,
+      "ms": 3210.5,
+      "medianMs": 16.7,
+      "p95Ms": 16.8,
+      "over34": 0,
+      "worstMs": 25.1
+    },
+    {
+      "viewport": 1440,
+      "state": "assembly offscreen",
+      "frames": 188,
+      "ms": 3201.8,
+      "medianMs": 16.7,
+      "p95Ms": 16.8,
+      "over34": 0,
+      "worstMs": 33.5
+    },
+    {
+      "viewport": 390,
+      "state": "visible automatic assembly",
+      "frames": 170,
+      "ms": 3201.2,
+      "medianMs": 16.7,
+      "p95Ms": 33.3,
+      "over34": 4,
+      "worstMs": 166.6
+    },
+    {
+      "viewport": 390,
+      "state": "manually paused",
+      "frames": 190,
+      "ms": 3204,
+      "medianMs": 16.7,
+      "p95Ms": 17,
+      "over34": 1,
+      "worstMs": 34.7
+    },
+    {
+      "viewport": 390,
+      "state": "assembly offscreen",
+      "frames": 188,
+      "ms": 3204.4,
+      "medianMs": 16.7,
+      "p95Ms": 17.3,
+      "over34": 0,
+      "worstMs": 33.3
+    }
+  ]
+}
