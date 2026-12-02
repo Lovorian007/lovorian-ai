@@ -111,3 +111,23 @@ landing.write_text(landing.read_text(encoding='utf8').replace(
     '<main>', '<main><p><a href="build-6/">Open the Build 6 consultant review</a> · '
     '<a href="build-6/Build-6-Consultant-Handoff.zip">Download the Build 6 handoff</a></p>', 1
 ), encoding='utf8')
+
+
+# Publish Build 7 visual evidence. The interactive website and internal ZIP are delivered privately.
+evidence = TOOLS.parent / 'review-evidence/build-7'
+review = OUT / 'build-7'
+review.mkdir(parents=True, exist_ok=True)
+permitted_types = {'.html', '.md', '.txt', '.jpg', '.png', '.mp4'}
+for line in (evidence / 'MANIFEST.sha256').read_text(encoding='utf8').splitlines():
+    expected, name = line.split('  ', 1)
+    source = (evidence / name).resolve()
+    if (evidence.resolve() not in source.parents or source.suffix not in permitted_types
+            or sha256(source.read_bytes()).hexdigest() != expected):
+        raise ValueError(f'Unexpected Build 7 evidence file: {name}')
+    destination = review / name
+    destination.parent.mkdir(parents=True, exist_ok=True)
+    shutil.copyfile(source, destination)
+shutil.copyfile(evidence / 'MANIFEST.sha256', review / 'MANIFEST.sha256')
+landing.write_text(landing.read_text(encoding='utf8').replace(
+    '<main>', '<main><p><a href="build-7/">Open the Build 7 consultant evidence</a></p>', 1
+), encoding='utf8')
