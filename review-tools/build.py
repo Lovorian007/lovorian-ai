@@ -150,3 +150,26 @@ shutil.copyfile(evidence8 / 'MANIFEST.sha256', review8 / 'MANIFEST.sha256')
 landing.write_text(landing.read_text(encoding='utf8').replace(
     '<main>', '<main><p><a href="build-8/">Open the Build 8 cinematic consultant review</a></p>', 1
 ), encoding='utf8')
+
+# Build 9 evidence is exported from the screened edition. The complete website is delivered privately.
+evidence9 = TOOLS.parent / 'review-evidence/build-9'
+review9 = OUT / 'build-9'
+review9.mkdir(parents=True, exist_ok=True)
+allowed9 = {f'{k}-{width}.{extension}' for k in 'ABCD' for width in (390, 1440) for extension in ('mp4', 'jpg')} | {'index.html', 'technical.html'}
+names9 = set()
+with ZipFile(review9 / 'Build-9-Public-Evidence.zip', 'w', ZIP_DEFLATED) as bundle:
+    for line in (evidence9 / 'MANIFEST.sha256').read_text(encoding='ascii').splitlines():
+        digest, name = line.split('  ', 1)
+        source = evidence9 / name
+        if name not in allowed9 or name in names9 or sha256(source.read_bytes()).hexdigest() != digest:
+            raise ValueError('Unexpected Build 9 evidence file: ' + name)
+        names9.add(name)
+        shutil.copyfile(source, review9 / name)
+        bundle.write(source, name)
+    if names9 != allowed9:
+        raise ValueError('Incomplete Build 9 public evidence')
+    bundle.write(evidence9 / 'MANIFEST.sha256', 'MANIFEST.sha256')
+shutil.copyfile(evidence9 / 'MANIFEST.sha256', review9 / 'MANIFEST.sha256')
+landing.write_text(landing.read_text(encoding='utf8').replace(
+    '<main>', '<main><p><a href="build-9/">Open the Build 9 consultant review</a></p>', 1
+), encoding='utf8')
