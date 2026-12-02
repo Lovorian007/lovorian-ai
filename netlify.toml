@@ -1,0 +1,9 @@
+[build]
+  command = "node -e \"process.exit(1)\""
+  publish = "review-output"
+[context.deploy-preview]
+  command = "node review-tools/check-context.cjs && npm ci --prefix review-tools --no-audit --no-fund && python3 review-tools/build.py"
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow, noarchive"
