@@ -78,3 +78,30 @@ subprocess.run([sys.executable, str(TOOLS/'four.py')], check=True)
 subprocess.run([sys.executable, str(TOOLS/'four-report.py')], check=True)
 landing=OUT/'index.html'
 landing.write_text(landing.read_text(encoding='utf8').replace('<main>', '<main><p><a href="build-4/">Open the latest Build 4 consultant review</a></p>', 1), encoding='utf8')
+
+# Serve the consultant's frozen recordings and original-resolution captures.
+# Only files covered by the sanitized handoff manifest enter the preview.
+from hashlib import sha256
+evidence = TOOLS.parent / 'review-evidence' / 'build-5'
+review = OUT / 'build-5'
+review.mkdir(parents=True, exist_ok=True)
+manifest = 'MANIFEST.sha256'
+entries = []
+for line in (evidence / manifest).read_text(encoding='utf8').splitlines():
+    expected, name = line.split('  ', 1)
+    source = (evidence / name).resolve()
+    if evidence.resolve() not in source.parents or sha256(source.read_bytes()).hexdigest() != expected:
+        raise ValueError(f'Invalid Build 5 evidence: {name}')
+    entries.append(name)
+entries.append(manifest)
+with ZipFile(review / 'Build-5-Consultant-Handoff.zip', 'w', ZIP_DEFLATED) as handoff:
+    for name in entries:
+        destination = review / name
+        destination.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(evidence / name, destination)
+        handoff.write(destination, name)
+# Keep the manifest and reviewed index byte-identical to the offline copy.
+landing.write_text(landing.read_text(encoding='utf8').replace(
+    '<main>', '<main><p><a href="build-5/">Open the Build 5 consultant review</a> · '
+    '<a href="build-5/Build-5-Consultant-Handoff.zip">Download the Build 5 handoff</a></p>', 1
+).replace('latest Build 4 consultant review', 'archived Build 4 consultant review'), encoding='utf8')

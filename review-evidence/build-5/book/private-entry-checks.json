@@ -1,0 +1,32 @@
+[
+  {
+    "width": 390,
+    "name": "index",
+    "result": "passed"
+  },
+  {
+    "width": 390,
+    "name": "boat-books",
+    "result": "passed"
+  },
+  {
+    "width": 390,
+    "name": "jenica",
+    "result": "passed"
+  },
+  {
+    "width": 1440,
+    "name": "index",
+    "result": "passed"
+  },
+  {
+    "width": 1440,
+    "name": "boat-books",
+    "result": "passed"
+  },
+  {
+    "width": 1440,
+    "name": "jenica",
+    "result": "passed"
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "run": 1,
+    "state": "running",
+    "frames": 194,
+    "p95Ms": 16.9,
+    "over34": 2,
+    "worstMs": 216.6
+  },
+  {
+    "run": 1,
+    "state": "paused",
+    "frames": 209,
+    "p95Ms": 16.8,
+    "over34": 0,
+    "worstMs": 25.1
+  },
+  {
+    "run": 2,
+    "state": "running",
+    "frames": 211,
+    "p95Ms": 16.8,
+    "over34": 0,
+    "worstMs": 16.9
+  },
+  {
+    "run": 2,
+    "state": "paused",
+    "frames": 210,
+    "p95Ms": 16.8,
+    "over34": 0,
+    "worstMs": 17
+  },
+  {
+    "run": 3,
+    "state": "running",
+    "frames": 210,
+    "p95Ms": 16.8,
+    "over34": 0,
+    "worstMs": 17.2
+  },
+  {
+    "run": 3,
+    "state": "paused",
+    "frames": 210,
+    "p95Ms": 16.8,
+    "over34": 0,
+    "worstMs": 16.9
+  }
+]
