@@ -6,3 +6,4 @@
   .before-after-table { table-layout: fixed; font-size: 12px; }
   .before-after-table th, .before-after-table td { padding: 8px 3px !important; overflow-wrap: anywhere; }
 }
+.about-headshot { max-width: min(340px, 100%); height: auto; }
