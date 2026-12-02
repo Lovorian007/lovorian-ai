@@ -225,3 +225,29 @@ shutil.copyfile(build10_manifest, build10_output / 'MANIFEST.sha256')
 landing.write_text(landing.read_text(encoding='utf8').replace(
     '<main>', '<main><p><a href="build-10/">Open the Build 10 cinematic consultant review</a></p>', 1
 ), encoding='utf8')
+
+# Build 11 screened evidence only.
+build11_input = TOOLS.parent / 'review-evidence/build-11'
+build11_out = OUT / 'build-11'
+build11_out.mkdir(parents=True, exist_ok=True)
+allowed11 = {f'{kind}-{width}.{ext}' for kind in 'PDBA' for width in (390, 1440) for ext in ('jpg', 'mp4')}
+allowed11.update({'index.html', 'verification.json'})
+seen11 = set()
+with ZipFile(build11_out / 'Build-11-Public-Evidence.zip', 'w', ZIP_DEFLATED) as archive:
+    for line in (build11_input / 'MANIFEST.sha256').read_text(encoding='ascii').splitlines():
+        expected, name = line.split('  ', 1)
+        if name not in allowed11 or name in seen11:
+            raise ValueError('Unexpected Build 11 member ' + name)
+        source = build11_input / name
+        if sha256(source.read_bytes()).hexdigest() != expected:
+            raise ValueError('Changed Build 11 evidence ' + name)
+        seen11.add(name)
+        shutil.copyfile(source, build11_out / name)
+        archive.write(source, name)
+    if seen11 != allowed11:
+        raise ValueError('Incomplete Build 11 evidence')
+    archive.write(build11_input / 'MANIFEST.sha256', 'MANIFEST.sha256')
+shutil.copyfile(build11_input / 'MANIFEST.sha256', build11_out / 'MANIFEST.sha256')
+landing.write_text(landing.read_text(encoding='utf8').replace(
+    '<main>', '<main><p><a href="build-11/">Open the Build 11 consultant review</a></p>', 1
+), encoding='utf8')
