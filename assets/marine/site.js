@@ -129,3 +129,17 @@ if (inquiry) {
   }, true);
   inquiry.addEventListener('input', () => { message.textContent = ''; });
 }
+
+// The original exterior photograph uses three independently selectable location cards.
+const locationButtons = [...document.querySelectorAll('[data-spot]')];
+for (const marker of locationButtons) {
+  marker.hidden = false;
+  marker.addEventListener('click', () => {
+    const expand = marker.getAttribute('aria-expanded') !== 'true';
+    for (const other of locationButtons) {
+      const selected = expand && other === marker;
+      other.setAttribute('aria-expanded', String(selected));
+      document.getElementById(other.dataset.spot).hidden = !selected;
+    }
+  });
+}

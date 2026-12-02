@@ -35,4 +35,6 @@
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
+  <url><loc>https://lovorian.ai/book</loc></url>
+  <url><loc>https://lovorian.ai/book-reference</loc></url>
 </urlset>
