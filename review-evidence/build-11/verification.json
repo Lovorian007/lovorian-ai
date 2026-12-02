@@ -1,6 +1,7 @@
 {
-  "websiteCommit": "f6fa10e605a668704fbdf54636b05233eb40dcc0",
-  "parent": "09b96671259fe9ec2ebf829c476186ebae221a78",
+  "websiteCommit": "758ce442b861b61470994e563a2948dfe5f84702",
+  "parent": "f6fa10e605a668704fbdf54636b05233eb40dcc0",
+  "build10Baseline": "09b96671259fe9ec2ebf829c476186ebae221a78",
   "pages": 33,
   "widths": [
     320,
@@ -12,5 +13,24 @@
   ],
   "publication": "Screened evidence only. The private Blender model, drawing-derived renders and internal website archive are withheld.",
   "production": "Separate owner approval required",
-  "scope": "Local browser captures and automated interaction checks. Physical devices, assistive technology, human timings and field performance remain open."
+  "scope": "Local browser captures and automated interaction checks. Physical devices, assistive technology, human timings and field performance remain open.",
+  "checks": {
+    "private": {
+      "routeAndInteractionPasses": 258,
+      "internalReferencesResolved": 3267,
+      "scriptErrors": 0,
+      "utf8TextFiles": 67,
+      "htmlPages": 33
+    },
+    "screened": {
+      "routeAndInteractionPasses": 258,
+      "internalReferencesResolved": 3253,
+      "scriptErrors": 0,
+      "utf8TextFiles": 67,
+      "htmlPages": 33
+    }
+  },
+  "bookAssembly": "Two complete cycles captured on the homepage and the Boat Books product page at 390 and 1440 px.",
+  "journey": "Seven scenes followed to the native Book on both viewports. The independent present-day nameplate and photo relationship remain unverified.",
+  "remaining": "Real devices, assistive technology, human task timing, field performance, live delivery, drawing rights and owner launch approval."
 }
