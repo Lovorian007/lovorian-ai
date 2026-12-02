@@ -6,7 +6,7 @@ from http.server import ThreadingHTTPServer, SimpleHTTPRequestHandler
 from functools import partial
 from threading import Thread
 from html import escape
-import json, os, shutil, subprocess
+import json, os, shutil, subprocess, sys
 TOOLS = Path(__file__).resolve().parent
 OUT = TOOLS.parent / 'review-output'
 PREVIEW = 'https://deploy-preview-1--lovorian-ai.netlify.app'
@@ -72,3 +72,9 @@ pack(dest/'screenshots.zip',(dest/'screens').glob('*.png'),dest)
 pack(dest/'evaluation.zip',[dest/'index.html',dest/'notes.html',dest/'local-checks.json',dest/'staging-checks.json',*(dest/'screens').glob('*.png')],dest)
 (OUT/'robots.txt').write_text('User-agent: *\nDisallow: /\n')
 
+
+# Keep Build 2 and Build 3 galleries; generate Build 4 in a distinct revision directory.
+subprocess.run([sys.executable, str(TOOLS/'four.py')], check=True)
+subprocess.run([sys.executable, str(TOOLS/'four-report.py')], check=True)
+landing=OUT/'index.html'
+landing.write_text(landing.read_text(encoding='utf8').replace('<main>', '<main><p><a href="build-4/">Open the latest Build 4 consultant review</a></p>', 1), encoding='utf8')
