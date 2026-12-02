@@ -5,29 +5,36 @@
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
+  <url><loc>https://lovorian.ai/boat-books</loc></url>
+  <url><loc>https://lovorian.ai/jenica</loc></url>
+  <url><loc>https://lovorian.ai/pre-survey</loc></url>
+  <url><loc>https://lovorian.ai/marine-contact</loc></url>
+  <url><loc>https://lovorian.ai/consulting</loc></url>
   <url>
-    <loc>https://lovorian.ai/audit.html</loc>
+    <loc>https://lovorian.ai/audit</loc>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://lovorian.ai/services.html</loc>
+    <loc>https://lovorian.ai/services</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://lovorian.ai/about.html</loc>
+    <loc>https://lovorian.ai/about</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://lovorian.ai/contact.html</loc>
+    <loc>https://lovorian.ai/contact</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://lovorian.ai/work.html</loc>
+    <loc>https://lovorian.ai/work</loc>
     <changefreq>weekly</changefreq>
     <priority>0.5</priority>
   </url>
+  <url><loc>https://lovorian.ai/book</loc></url>
+  <url><loc>https://lovorian.ai/book-reference</loc></url>
 </urlset>
