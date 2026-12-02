@@ -1,0 +1,1316 @@
+{
+  "conditions": "Offline-compatible HTML served from loopback; keyboard, search and chapter navigation in headless Chrome",
+  "checks": [
+    {
+      "width": 320,
+      "check": "Cover includes private publication notice",
+      "passed": true
+    },
+    {
+      "width": 320,
+      "check": "Numbered rail contains thirteen unique destinations",
+      "passed": true,
+      "detail": [
+        "overview",
+        "identity",
+        "aboard",
+        "propulsion",
+        "power",
+        "systems",
+        "helm",
+        "safety",
+        "operating",
+        "care",
+        "gallery",
+        "library",
+        "about"
+      ]
+    },
+    {
+      "width": 320,
+      "check": "Chapter 1 active without overflow",
+      "passed": true,
+      "detail": {
+        "current": "#overview",
+        "overflow": 0,
+        "visible": [
+          "overview"
+        ]
+      }
+    },
+    {
+      "width": 320,
+      "check": "Chapter 2 active without overflow",
+      "passed": true,
+      "detail": {
+        "current": "#identity",
+        "overflow": 0,
+        "visible": [
+          "identity"
+        ]
+      }
+    },
+    {
+      "width": 320,
+      "check": "Chapter 3 active without overflow",
+      "passed": true,
+      "detail": {
+        "current": "#aboard",
+        "overflow": 0,
+        "visible": [
+          "aboard"
+        ]
+      }
+    },
+    {
+      "width": 320,
+      "check": "Chapter 4 active without overflow",
+      "passed": true,
+      "detail": {
+        "current": "#propulsion",
+        "overflow": 0,
+        "visible": [
+          "propulsion"
+        ]
+      }
+    },
+    {
+      "width": 320,
+      "check": "Chapter 5 active without overflow",
+      "passed": true,
+      "detail": {
+        "current": "#power",
+        "overflow": 0,
+        "visible": [
+          "power"
+        ]
+      }
+    },
+    {
+      "width": 320,
+      "check": "Chapter 6 active without overflow",
+      "passed": true,
+      "detail": {
+        "current": "#systems",
+        "overflow": 0,
+        "visible": [
+          "systems"
+        ]
+      }
+    },
+    {
+      "width": 320,
+      "check": "Chapter 7 active without overflow",
+      "passed": true,
+      "detail": {
+        "current": "#helm",
+        "overflow": 0,
+        "visible": [
+          "helm"
+        ]
+      }
+    },
+    {
+      "width": 320,
+      "check": "Chapter 8 active without overflow",
+      "passed": true,
+      "detail": {
+        "current": "#safety",
+        "overflow": 0,
+        "visible": [
+          "safety"
+        ]
+      }
+    },
+    {
+      "width": 320,
+      "check": "Chapter 9 active without overflow",
+      "passed": true,
+      "detail": {
+        "current": "#operating",
+        "overflow": 0,
+        "visible": [
+          "operating"
+        ]
+      }
+    },
+    {
+      "width": 320,
+      "check": "Chapter 10 active without overflow",
+      "passed": true,
+      "detail": {
+        "current": "#care",
+        "overflow": 0,
+        "visible": [
+          "care"
+        ]
+      }
+    },
+    {
+      "width": 320,
+      "check": "Chapter 11 active without overflow",
+      "passed": true,
+      "detail": {
+        "current": "#gallery",
+        "overflow": 0,
+        "visible": [
+          "gallery"
+        ]
+      }
+    },
+    {
+      "width": 320,
+      "check": "Gallery candidate opens with Enter and carries unverified qualification",
+      "passed": true
+    },
+    {
+      "width": 320,
+      "check": "Chapter 12 active without overflow",
+      "passed": true,
+      "detail": {
+        "current": "#library",
+        "overflow": 0,
+        "visible": [
+          "library"
+        ]
+      }
+    },
+    {
+      "width": 320,
+      "check": "Chapter 13 active without overflow",
+      "passed": true,
+      "detail": {
+        "current": "#about",
+        "overflow": 0,
+        "visible": [
+          "about"
+        ]
+      }
+    },
+    {
+      "width": 320,
+      "check": "Previous chapter restores library",
+      "passed": true
+    },
+    {
+      "width": 320,
+      "check": "Serial search returns propulsion and library",
+      "passed": true,
+      "detail": [
+        "Propulsion",
+        "Library"
+      ]
+    },
+    {
+      "width": 320,
+      "check": "Search opens equipment chapter and preserves record",
+      "passed": true
+    },
+    {
+      "width": 320,
+      "check": "Compact chapter menu opens",
+      "passed": true
+    },
+    {
+      "width": 320,
+      "check": "Choosing chapter closes mobile rail",
+      "passed": true
+    },
+    {
+      "width": 320,
+      "check": "Back restores source chapter",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "check": "Cover includes private publication notice",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "check": "Numbered rail contains thirteen unique destinations",
+      "passed": true,
+      "detail": [
+        "overview",
+        "identity",
+        "aboard",
+        "propulsion",
+        "power",
+        "systems",
+        "helm",
+        "safety",
+        "operating",
+        "care",
+        "gallery",
+        "library",
+        "about"
+      ]
+    },
+    {
+      "width": 390,
+      "check": "Chapter 1 active without overflow",
+      "passed": true,
+      "detail": {
+        "current": "#overview",
+        "overflow": 0,
+        "visible": [
+          "overview"
+        ]
+      }
+    },
+    {
+      "width": 390,
+      "check": "Chapter 2 active without overflow",
+      "passed": true,
+      "detail": {
+        "current": "#identity",
+        "overflow": 0,
+        "visible": [
+          "identity"
+        ]
+      }
+    },
+    {
+      "width": 390,
+      "check": "Chapter 3 active without overflow",
+      "passed": true,
+      "detail": {
+        "current": "#aboard",
+        "overflow": 0,
+        "visible": [
+          "aboard"
+        ]
+      }
+    },
+    {
+      "width": 390,
+      "check": "Chapter 4 active without overflow",
+      "passed": true,
+      "detail": {
+        "current": "#propulsion",
+        "overflow": 0,
+        "visible": [
+          "propulsion"
+        ]
+      }
+    },
+    {
+      "width": 390,
+      "check": "Chapter 5 active without overflow",
+      "passed": true,
+      "detail": {
+        "current": "#power",
+        "overflow": 0,
+        "visible": [
+          "power"
+        ]
+      }
+    },
+    {
+      "width": 390,
+      "check": "Chapter 6 active without overflow",
+      "passed": true,
+      "detail": {
+        "current": "#systems",
+        "overflow": 0,
+        "visible": [
+          "systems"
+        ]
+      }
+    },
+    {
+      "width": 390,
+      "check": "Chapter 7 active without overflow",
+      "passed": true,
+      "detail": {
+        "current": "#helm",
+        "overflow": 0,
+        "visible": [
+          "helm"
+        ]
+      }
+    },
+    {
+      "width": 390,
+      "check": "Chapter 8 active without overflow",
+      "passed": true,
+      "detail": {
+        "current": "#safety",
+        "overflow": 0,
+        "visible": [
+          "safety"
+        ]
+      }
+    },
+    {
+      "width": 390,
+      "check": "Chapter 9 active without overflow",
+      "passed": true,
+      "detail": {
+        "current": "#operating",
+        "overflow": 0,
+        "visible": [
+          "operating"
+        ]
+      }
+    },
+    {
+      "width": 390,
+      "check": "Chapter 10 active without overflow",
+      "passed": true,
+      "detail": {
+        "current": "#care",
+        "overflow": 0,
+        "visible": [
+          "care"
+        ]
+      }
+    },
+    {
+      "width": 390,
+      "check": "Chapter 11 active without overflow",
+      "passed": true,
+      "detail": {
+        "current": "#gallery",
+        "overflow": 0,
+        "visible": [
+          "gallery"
+        ]
+      }
+    },
+    {
+      "width": 390,
+      "check": "Gallery candidate opens with Enter and carries unverified qualification",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "check": "Chapter 12 active without overflow",
+      "passed": true,
+      "detail": {
+        "current": "#library",
+        "overflow": 0,
+        "visible": [
+          "library"
+        ]
+      }
+    },
+    {
+      "width": 390,
+      "check": "Chapter 13 active without overflow",
+      "passed": true,
+      "detail": {
+        "current": "#about",
+        "overflow": 0,
+        "visible": [
+          "about"
+        ]
+      }
+    },
+    {
+      "width": 390,
+      "check": "Previous chapter restores library",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "check": "Serial search returns propulsion and library",
+      "passed": true,
+      "detail": [
+        "Propulsion",
+        "Library"
+      ]
+    },
+    {
+      "width": 390,
+      "check": "Search opens equipment chapter and preserves record",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "check": "Compact chapter menu opens",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "check": "Choosing chapter closes mobile rail",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "check": "Back restores source chapter",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "check": "Cover includes private publication notice",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "check": "Numbered rail contains thirteen unique destinations",
+      "passed": true,
+      "detail": [
+        "overview",
+        "identity",
+        "aboard",
+        "propulsion",
+        "power",
+        "systems",
+        "helm",
+        "safety",
+        "operating",
+        "care",
+        "gallery",
+        "library",
+        "about"
+      ]
+    },
+    {
+      "width": 768,
+      "check": "Chapter 1 active without overflow",
+      "passed": true,
+      "detail": {
+        "current": "#overview",
+        "overflow": 0,
+        "visible": [
+          "overview"
+        ]
+      }
+    },
+    {
+      "width": 768,
+      "check": "Chapter 2 active without overflow",
+      "passed": true,
+      "detail": {
+        "current": "#identity",
+        "overflow": 0,
+        "visible": [
+          "identity"
+        ]
+      }
+    },
+    {
+      "width": 768,
+      "check": "Chapter 3 active without overflow",
+      "passed": true,
+      "detail": {
+        "current": "#aboard",
+        "overflow": 0,
+        "visible": [
+          "aboard"
+        ]
+      }
+    },
+    {
+      "width": 768,
+      "check": "Chapter 4 active without overflow",
+      "passed": true,
+      "detail": {
+        "current": "#propulsion",
+        "overflow": 0,
+        "visible": [
+          "propulsion"
+        ]
+      }
+    },
+    {
+      "width": 768,
+      "check": "Chapter 5 active without overflow",
+      "passed": true,
+      "detail": {
+        "current": "#power",
+        "overflow": 0,
+        "visible": [
+          "power"
+        ]
+      }
+    },
+    {
+      "width": 768,
+      "check": "Chapter 6 active without overflow",
+      "passed": true,
+      "detail": {
+        "current": "#systems",
+        "overflow": 0,
+        "visible": [
+          "systems"
+        ]
+      }
+    },
+    {
+      "width": 768,
+      "check": "Chapter 7 active without overflow",
+      "passed": true,
+      "detail": {
+        "current": "#helm",
+        "overflow": 0,
+        "visible": [
+          "helm"
+        ]
+      }
+    },
+    {
+      "width": 768,
+      "check": "Chapter 8 active without overflow",
+      "passed": true,
+      "detail": {
+        "current": "#safety",
+        "overflow": 0,
+        "visible": [
+          "safety"
+        ]
+      }
+    },
+    {
+      "width": 768,
+      "check": "Chapter 9 active without overflow",
+      "passed": true,
+      "detail": {
+        "current": "#operating",
+        "overflow": 0,
+        "visible": [
+          "operating"
+        ]
+      }
+    },
+    {
+      "width": 768,
+      "check": "Chapter 10 active without overflow",
+      "passed": true,
+      "detail": {
+        "current": "#care",
+        "overflow": 0,
+        "visible": [
+          "care"
+        ]
+      }
+    },
+    {
+      "width": 768,
+      "check": "Chapter 11 active without overflow",
+      "passed": true,
+      "detail": {
+        "current": "#gallery",
+        "overflow": 0,
+        "visible": [
+          "gallery"
+        ]
+      }
+    },
+    {
+      "width": 768,
+      "check": "Gallery candidate opens with Enter and carries unverified qualification",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "check": "Chapter 12 active without overflow",
+      "passed": true,
+      "detail": {
+        "current": "#library",
+        "overflow": 0,
+        "visible": [
+          "library"
+        ]
+      }
+    },
+    {
+      "width": 768,
+      "check": "Chapter 13 active without overflow",
+      "passed": true,
+      "detail": {
+        "current": "#about",
+        "overflow": 0,
+        "visible": [
+          "about"
+        ]
+      }
+    },
+    {
+      "width": 768,
+      "check": "Previous chapter restores library",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "check": "Serial search returns propulsion and library",
+      "passed": true,
+      "detail": [
+        "Propulsion",
+        "Library"
+      ]
+    },
+    {
+      "width": 768,
+      "check": "Search opens equipment chapter and preserves record",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "check": "Compact chapter menu opens",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "check": "Choosing chapter closes mobile rail",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "check": "Back restores source chapter",
+      "passed": true
+    },
+    {
+      "width": 820,
+      "check": "Cover includes private publication notice",
+      "passed": true
+    },
+    {
+      "width": 820,
+      "check": "Numbered rail contains thirteen unique destinations",
+      "passed": true,
+      "detail": [
+        "overview",
+        "identity",
+        "aboard",
+        "propulsion",
+        "power",
+        "systems",
+        "helm",
+        "safety",
+        "operating",
+        "care",
+        "gallery",
+        "library",
+        "about"
+      ]
+    },
+    {
+      "width": 820,
+      "check": "Chapter 1 active without overflow",
+      "passed": true,
+      "detail": {
+        "current": "#overview",
+        "overflow": 0,
+        "visible": [
+          "overview"
+        ]
+      }
+    },
+    {
+      "width": 820,
+      "check": "Chapter 2 active without overflow",
+      "passed": true,
+      "detail": {
+        "current": "#identity",
+        "overflow": 0,
+        "visible": [
+          "identity"
+        ]
+      }
+    },
+    {
+      "width": 820,
+      "check": "Chapter 3 active without overflow",
+      "passed": true,
+      "detail": {
+        "current": "#aboard",
+        "overflow": 0,
+        "visible": [
+          "aboard"
+        ]
+      }
+    },
+    {
+      "width": 820,
+      "check": "Chapter 4 active without overflow",
+      "passed": true,
+      "detail": {
+        "current": "#propulsion",
+        "overflow": 0,
+        "visible": [
+          "propulsion"
+        ]
+      }
+    },
+    {
+      "width": 820,
+      "check": "Chapter 5 active without overflow",
+      "passed": true,
+      "detail": {
+        "current": "#power",
+        "overflow": 0,
+        "visible": [
+          "power"
+        ]
+      }
+    },
+    {
+      "width": 820,
+      "check": "Chapter 6 active without overflow",
+      "passed": true,
+      "detail": {
+        "current": "#systems",
+        "overflow": 0,
+        "visible": [
+          "systems"
+        ]
+      }
+    },
+    {
+      "width": 820,
+      "check": "Chapter 7 active without overflow",
+      "passed": true,
+      "detail": {
+        "current": "#helm",
+        "overflow": 0,
+        "visible": [
+          "helm"
+        ]
+      }
+    },
+    {
+      "width": 820,
+      "check": "Chapter 8 active without overflow",
+      "passed": true,
+      "detail": {
+        "current": "#safety",
+        "overflow": 0,
+        "visible": [
+          "safety"
+        ]
+      }
+    },
+    {
+      "width": 820,
+      "check": "Chapter 9 active without overflow",
+      "passed": true,
+      "detail": {
+        "current": "#operating",
+        "overflow": 0,
+        "visible": [
+          "operating"
+        ]
+      }
+    },
+    {
+      "width": 820,
+      "check": "Chapter 10 active without overflow",
+      "passed": true,
+      "detail": {
+        "current": "#care",
+        "overflow": 0,
+        "visible": [
+          "care"
+        ]
+      }
+    },
+    {
+      "width": 820,
+      "check": "Chapter 11 active without overflow",
+      "passed": true,
+      "detail": {
+        "current": "#gallery",
+        "overflow": 0,
+        "visible": [
+          "gallery"
+        ]
+      }
+    },
+    {
+      "width": 820,
+      "check": "Gallery candidate opens with Enter and carries unverified qualification",
+      "passed": true
+    },
+    {
+      "width": 820,
+      "check": "Chapter 12 active without overflow",
+      "passed": true,
+      "detail": {
+        "current": "#library",
+        "overflow": 0,
+        "visible": [
+          "library"
+        ]
+      }
+    },
+    {
+      "width": 820,
+      "check": "Chapter 13 active without overflow",
+      "passed": true,
+      "detail": {
+        "current": "#about",
+        "overflow": 0,
+        "visible": [
+          "about"
+        ]
+      }
+    },
+    {
+      "width": 820,
+      "check": "Previous chapter restores library",
+      "passed": true
+    },
+    {
+      "width": 820,
+      "check": "Serial search returns propulsion and library",
+      "passed": true,
+      "detail": [
+        "Propulsion",
+        "Library"
+      ]
+    },
+    {
+      "width": 820,
+      "check": "Search opens equipment chapter and preserves record",
+      "passed": true
+    },
+    {
+      "width": 820,
+      "check": "Compact chapter menu opens",
+      "passed": true
+    },
+    {
+      "width": 820,
+      "check": "Choosing chapter closes mobile rail",
+      "passed": true
+    },
+    {
+      "width": 820,
+      "check": "Back restores source chapter",
+      "passed": true
+    },
+    {
+      "width": 1024,
+      "check": "Cover includes private publication notice",
+      "passed": true
+    },
+    {
+      "width": 1024,
+      "check": "Numbered rail contains thirteen unique destinations",
+      "passed": true,
+      "detail": [
+        "overview",
+        "identity",
+        "aboard",
+        "propulsion",
+        "power",
+        "systems",
+        "helm",
+        "safety",
+        "operating",
+        "care",
+        "gallery",
+        "library",
+        "about"
+      ]
+    },
+    {
+      "width": 1024,
+      "check": "Chapter 1 active without overflow",
+      "passed": true,
+      "detail": {
+        "current": "#overview",
+        "overflow": 0,
+        "visible": [
+          "overview"
+        ]
+      }
+    },
+    {
+      "width": 1024,
+      "check": "Chapter 2 active without overflow",
+      "passed": true,
+      "detail": {
+        "current": "#identity",
+        "overflow": 0,
+        "visible": [
+          "identity"
+        ]
+      }
+    },
+    {
+      "width": 1024,
+      "check": "Chapter 3 active without overflow",
+      "passed": true,
+      "detail": {
+        "current": "#aboard",
+        "overflow": 0,
+        "visible": [
+          "aboard"
+        ]
+      }
+    },
+    {
+      "width": 1024,
+      "check": "Chapter 4 active without overflow",
+      "passed": true,
+      "detail": {
+        "current": "#propulsion",
+        "overflow": 0,
+        "visible": [
+          "propulsion"
+        ]
+      }
+    },
+    {
+      "width": 1024,
+      "check": "Chapter 5 active without overflow",
+      "passed": true,
+      "detail": {
+        "current": "#power",
+        "overflow": 0,
+        "visible": [
+          "power"
+        ]
+      }
+    },
+    {
+      "width": 1024,
+      "check": "Chapter 6 active without overflow",
+      "passed": true,
+      "detail": {
+        "current": "#systems",
+        "overflow": 0,
+        "visible": [
+          "systems"
+        ]
+      }
+    },
+    {
+      "width": 1024,
+      "check": "Chapter 7 active without overflow",
+      "passed": true,
+      "detail": {
+        "current": "#helm",
+        "overflow": 0,
+        "visible": [
+          "helm"
+        ]
+      }
+    },
+    {
+      "width": 1024,
+      "check": "Chapter 8 active without overflow",
+      "passed": true,
+      "detail": {
+        "current": "#safety",
+        "overflow": 0,
+        "visible": [
+          "safety"
+        ]
+      }
+    },
+    {
+      "width": 1024,
+      "check": "Chapter 9 active without overflow",
+      "passed": true,
+      "detail": {
+        "current": "#operating",
+        "overflow": 0,
+        "visible": [
+          "operating"
+        ]
+      }
+    },
+    {
+      "width": 1024,
+      "check": "Chapter 10 active without overflow",
+      "passed": true,
+      "detail": {
+        "current": "#care",
+        "overflow": 0,
+        "visible": [
+          "care"
+        ]
+      }
+    },
+    {
+      "width": 1024,
+      "check": "Chapter 11 active without overflow",
+      "passed": true,
+      "detail": {
+        "current": "#gallery",
+        "overflow": 0,
+        "visible": [
+          "gallery"
+        ]
+      }
+    },
+    {
+      "width": 1024,
+      "check": "Gallery candidate opens with Enter and carries unverified qualification",
+      "passed": true
+    },
+    {
+      "width": 1024,
+      "check": "Chapter 12 active without overflow",
+      "passed": true,
+      "detail": {
+        "current": "#library",
+        "overflow": 0,
+        "visible": [
+          "library"
+        ]
+      }
+    },
+    {
+      "width": 1024,
+      "check": "Chapter 13 active without overflow",
+      "passed": true,
+      "detail": {
+        "current": "#about",
+        "overflow": 0,
+        "visible": [
+          "about"
+        ]
+      }
+    },
+    {
+      "width": 1024,
+      "check": "Previous chapter restores library",
+      "passed": true
+    },
+    {
+      "width": 1024,
+      "check": "Serial search returns propulsion and library",
+      "passed": true,
+      "detail": [
+        "Propulsion",
+        "Library"
+      ]
+    },
+    {
+      "width": 1024,
+      "check": "Search opens equipment chapter and preserves record",
+      "passed": true
+    },
+    {
+      "width": 1024,
+      "check": "Desktop rail remains visible",
+      "passed": true
+    },
+    {
+      "width": 1024,
+      "check": "Back restores source chapter",
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "check": "Cover includes private publication notice",
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "check": "Numbered rail contains thirteen unique destinations",
+      "passed": true,
+      "detail": [
+        "overview",
+        "identity",
+        "aboard",
+        "propulsion",
+        "power",
+        "systems",
+        "helm",
+        "safety",
+        "operating",
+        "care",
+        "gallery",
+        "library",
+        "about"
+      ]
+    },
+    {
+      "width": 1440,
+      "check": "Chapter 1 active without overflow",
+      "passed": true,
+      "detail": {
+        "current": "#overview",
+        "overflow": 0,
+        "visible": [
+          "overview"
+        ]
+      }
+    },
+    {
+      "width": 1440,
+      "check": "Chapter 2 active without overflow",
+      "passed": true,
+      "detail": {
+        "current": "#identity",
+        "overflow": 0,
+        "visible": [
+          "identity"
+        ]
+      }
+    },
+    {
+      "width": 1440,
+      "check": "Chapter 3 active without overflow",
+      "passed": true,
+      "detail": {
+        "current": "#aboard",
+        "overflow": 0,
+        "visible": [
+          "aboard"
+        ]
+      }
+    },
+    {
+      "width": 1440,
+      "check": "Chapter 4 active without overflow",
+      "passed": true,
+      "detail": {
+        "current": "#propulsion",
+        "overflow": 0,
+        "visible": [
+          "propulsion"
+        ]
+      }
+    },
+    {
+      "width": 1440,
+      "check": "Chapter 5 active without overflow",
+      "passed": true,
+      "detail": {
+        "current": "#power",
+        "overflow": 0,
+        "visible": [
+          "power"
+        ]
+      }
+    },
+    {
+      "width": 1440,
+      "check": "Chapter 6 active without overflow",
+      "passed": true,
+      "detail": {
+        "current": "#systems",
+        "overflow": 0,
+        "visible": [
+          "systems"
+        ]
+      }
+    },
+    {
+      "width": 1440,
+      "check": "Chapter 7 active without overflow",
+      "passed": true,
+      "detail": {
+        "current": "#helm",
+        "overflow": 0,
+        "visible": [
+          "helm"
+        ]
+      }
+    },
+    {
+      "width": 1440,
+      "check": "Chapter 8 active without overflow",
+      "passed": true,
+      "detail": {
+        "current": "#safety",
+        "overflow": 0,
+        "visible": [
+          "safety"
+        ]
+      }
+    },
+    {
+      "width": 1440,
+      "check": "Chapter 9 active without overflow",
+      "passed": true,
+      "detail": {
+        "current": "#operating",
+        "overflow": 0,
+        "visible": [
+          "operating"
+        ]
+      }
+    },
+    {
+      "width": 1440,
+      "check": "Chapter 10 active without overflow",
+      "passed": true,
+      "detail": {
+        "current": "#care",
+        "overflow": 0,
+        "visible": [
+          "care"
+        ]
+      }
+    },
+    {
+      "width": 1440,
+      "check": "Chapter 11 active without overflow",
+      "passed": true,
+      "detail": {
+        "current": "#gallery",
+        "overflow": 0,
+        "visible": [
+          "gallery"
+        ]
+      }
+    },
+    {
+      "width": 1440,
+      "check": "Gallery candidate opens with Enter and carries unverified qualification",
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "check": "Chapter 12 active without overflow",
+      "passed": true,
+      "detail": {
+        "current": "#library",
+        "overflow": 0,
+        "visible": [
+          "library"
+        ]
+      }
+    },
+    {
+      "width": 1440,
+      "check": "Chapter 13 active without overflow",
+      "passed": true,
+      "detail": {
+        "current": "#about",
+        "overflow": 0,
+        "visible": [
+          "about"
+        ]
+      }
+    },
+    {
+      "width": 1440,
+      "check": "Previous chapter restores library",
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "check": "Serial search returns propulsion and library",
+      "passed": true,
+      "detail": [
+        "Propulsion",
+        "Library"
+      ]
+    },
+    {
+      "width": 1440,
+      "check": "Search opens equipment chapter and preserves record",
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "check": "Desktop rail remains visible",
+      "passed": true
+    },
+    {
+      "width": 1440,
+      "check": "Back restores source chapter",
+      "passed": true
+    }
+  ],
+  "errors": []
+}

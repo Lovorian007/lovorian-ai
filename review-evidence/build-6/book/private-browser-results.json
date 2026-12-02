@@ -1,0 +1,830 @@
+{
+  "browser": "158.0.8127.37",
+  "environment": "Headless desktop Chromium, loopback HTTP, no device emulation beyond viewport width",
+  "measurements": [
+    {
+      "width": 320,
+      "page": "cover",
+      "status": 200,
+      "overflow": 0,
+      "navigation": 0,
+      "active": 0,
+      "returns": 3
+    },
+    {
+      "width": 320,
+      "page": "overview",
+      "status": 200,
+      "overflow": 0,
+      "navigation": 13,
+      "active": 1,
+      "returns": 3
+    },
+    {
+      "width": 320,
+      "page": "identity",
+      "status": 200,
+      "overflow": 0,
+      "navigation": 13,
+      "active": 1,
+      "returns": 3
+    },
+    {
+      "width": 320,
+      "page": "aboard",
+      "status": 200,
+      "overflow": 0,
+      "navigation": 13,
+      "active": 1,
+      "returns": 3
+    },
+    {
+      "width": 320,
+      "page": "propulsion",
+      "status": 200,
+      "overflow": 0,
+      "navigation": 13,
+      "active": 1,
+      "returns": 3
+    },
+    {
+      "width": 320,
+      "page": "power",
+      "status": 200,
+      "overflow": 0,
+      "navigation": 13,
+      "active": 1,
+      "returns": 3
+    },
+    {
+      "width": 320,
+      "page": "systems",
+      "status": 200,
+      "overflow": 0,
+      "navigation": 13,
+      "active": 1,
+      "returns": 3
+    },
+    {
+      "width": 320,
+      "page": "helm",
+      "status": 200,
+      "overflow": 0,
+      "navigation": 13,
+      "active": 1,
+      "returns": 3
+    },
+    {
+      "width": 320,
+      "page": "safety",
+      "status": 200,
+      "overflow": 0,
+      "navigation": 13,
+      "active": 1,
+      "returns": 3
+    },
+    {
+      "width": 320,
+      "page": "operating",
+      "status": 200,
+      "overflow": 0,
+      "navigation": 13,
+      "active": 1,
+      "returns": 3
+    },
+    {
+      "width": 320,
+      "page": "care",
+      "status": 200,
+      "overflow": 0,
+      "navigation": 13,
+      "active": 1,
+      "returns": 3
+    },
+    {
+      "width": 320,
+      "page": "gallery",
+      "status": 200,
+      "overflow": 0,
+      "navigation": 13,
+      "active": 1,
+      "returns": 3
+    },
+    {
+      "width": 320,
+      "page": "library",
+      "status": 200,
+      "overflow": 0,
+      "navigation": 13,
+      "active": 1,
+      "returns": 3
+    },
+    {
+      "width": 320,
+      "page": "about",
+      "status": 200,
+      "overflow": 0,
+      "navigation": 13,
+      "active": 1,
+      "returns": 3
+    },
+    {
+      "width": 390,
+      "page": "cover",
+      "status": 200,
+      "overflow": 0,
+      "navigation": 0,
+      "active": 0,
+      "returns": 3
+    },
+    {
+      "width": 390,
+      "page": "overview",
+      "status": 200,
+      "overflow": 0,
+      "navigation": 13,
+      "active": 1,
+      "returns": 3
+    },
+    {
+      "width": 390,
+      "page": "identity",
+      "status": 200,
+      "overflow": 0,
+      "navigation": 13,
+      "active": 1,
+      "returns": 3
+    },
+    {
+      "width": 390,
+      "page": "aboard",
+      "status": 200,
+      "overflow": 0,
+      "navigation": 13,
+      "active": 1,
+      "returns": 3
+    },
+    {
+      "width": 390,
+      "page": "propulsion",
+      "status": 200,
+      "overflow": 0,
+      "navigation": 13,
+      "active": 1,
+      "returns": 3
+    },
+    {
+      "width": 390,
+      "page": "power",
+      "status": 200,
+      "overflow": 0,
+      "navigation": 13,
+      "active": 1,
+      "returns": 3
+    },
+    {
+      "width": 390,
+      "page": "systems",
+      "status": 200,
+      "overflow": 0,
+      "navigation": 13,
+      "active": 1,
+      "returns": 3
+    },
+    {
+      "width": 390,
+      "page": "helm",
+      "status": 200,
+      "overflow": 0,
+      "navigation": 13,
+      "active": 1,
+      "returns": 3
+    },
+    {
+      "width": 390,
+      "page": "safety",
+      "status": 200,
+      "overflow": 0,
+      "navigation": 13,
+      "active": 1,
+      "returns": 3
+    },
+    {
+      "width": 390,
+      "page": "operating",
+      "status": 200,
+      "overflow": 0,
+      "navigation": 13,
+      "active": 1,
+      "returns": 3
+    },
+    {
+      "width": 390,
+      "page": "care",
+      "status": 200,
+      "overflow": 0,
+      "navigation": 13,
+      "active": 1,
+      "returns": 3
+    },
+    {
+      "width": 390,
+      "page": "gallery",
+      "status": 200,
+      "overflow": 0,
+      "navigation": 13,
+      "active": 1,
+      "returns": 3
+    },
+    {
+      "width": 390,
+      "page": "library",
+      "status": 200,
+      "overflow": 0,
+      "navigation": 13,
+      "active": 1,
+      "returns": 3
+    },
+    {
+      "width": 390,
+      "page": "about",
+      "status": 200,
+      "overflow": 0,
+      "navigation": 13,
+      "active": 1,
+      "returns": 3
+    },
+    {
+      "width": 768,
+      "page": "cover",
+      "status": 200,
+      "overflow": 0,
+      "navigation": 0,
+      "active": 0,
+      "returns": 3
+    },
+    {
+      "width": 768,
+      "page": "overview",
+      "status": 200,
+      "overflow": 0,
+      "navigation": 13,
+      "active": 1,
+      "returns": 3
+    },
+    {
+      "width": 768,
+      "page": "identity",
+      "status": 200,
+      "overflow": 0,
+      "navigation": 13,
+      "active": 1,
+      "returns": 3
+    },
+    {
+      "width": 768,
+      "page": "aboard",
+      "status": 200,
+      "overflow": 0,
+      "navigation": 13,
+      "active": 1,
+      "returns": 3
+    },
+    {
+      "width": 768,
+      "page": "propulsion",
+      "status": 200,
+      "overflow": 0,
+      "navigation": 13,
+      "active": 1,
+      "returns": 3
+    },
+    {
+      "width": 768,
+      "page": "power",
+      "status": 200,
+      "overflow": 0,
+      "navigation": 13,
+      "active": 1,
+      "returns": 3
+    },
+    {
+      "width": 768,
+      "page": "systems",
+      "status": 200,
+      "overflow": 0,
+      "navigation": 13,
+      "active": 1,
+      "returns": 3
+    },
+    {
+      "width": 768,
+      "page": "helm",
+      "status": 200,
+      "overflow": 0,
+      "navigation": 13,
+      "active": 1,
+      "returns": 3
+    },
+    {
+      "width": 768,
+      "page": "safety",
+      "status": 200,
+      "overflow": 0,
+      "navigation": 13,
+      "active": 1,
+      "returns": 3
+    },
+    {
+      "width": 768,
+      "page": "operating",
+      "status": 200,
+      "overflow": 0,
+      "navigation": 13,
+      "active": 1,
+      "returns": 3
+    },
+    {
+      "width": 768,
+      "page": "care",
+      "status": 200,
+      "overflow": 0,
+      "navigation": 13,
+      "active": 1,
+      "returns": 3
+    },
+    {
+      "width": 768,
+      "page": "gallery",
+      "status": 200,
+      "overflow": 0,
+      "navigation": 13,
+      "active": 1,
+      "returns": 3
+    },
+    {
+      "width": 768,
+      "page": "library",
+      "status": 200,
+      "overflow": 0,
+      "navigation": 13,
+      "active": 1,
+      "returns": 3
+    },
+    {
+      "width": 768,
+      "page": "about",
+      "status": 200,
+      "overflow": 0,
+      "navigation": 13,
+      "active": 1,
+      "returns": 3
+    },
+    {
+      "width": 820,
+      "page": "cover",
+      "status": 200,
+      "overflow": 0,
+      "navigation": 0,
+      "active": 0,
+      "returns": 3
+    },
+    {
+      "width": 820,
+      "page": "overview",
+      "status": 200,
+      "overflow": 0,
+      "navigation": 13,
+      "active": 1,
+      "returns": 3
+    },
+    {
+      "width": 820,
+      "page": "identity",
+      "status": 200,
+      "overflow": 0,
+      "navigation": 13,
+      "active": 1,
+      "returns": 3
+    },
+    {
+      "width": 820,
+      "page": "aboard",
+      "status": 200,
+      "overflow": 0,
+      "navigation": 13,
+      "active": 1,
+      "returns": 3
+    },
+    {
+      "width": 820,
+      "page": "propulsion",
+      "status": 200,
+      "overflow": 0,
+      "navigation": 13,
+      "active": 1,
+      "returns": 3
+    },
+    {
+      "width": 820,
+      "page": "power",
+      "status": 200,
+      "overflow": 0,
+      "navigation": 13,
+      "active": 1,
+      "returns": 3
+    },
+    {
+      "width": 820,
+      "page": "systems",
+      "status": 200,
+      "overflow": 0,
+      "navigation": 13,
+      "active": 1,
+      "returns": 3
+    },
+    {
+      "width": 820,
+      "page": "helm",
+      "status": 200,
+      "overflow": 0,
+      "navigation": 13,
+      "active": 1,
+      "returns": 3
+    },
+    {
+      "width": 820,
+      "page": "safety",
+      "status": 200,
+      "overflow": 0,
+      "navigation": 13,
+      "active": 1,
+      "returns": 3
+    },
+    {
+      "width": 820,
+      "page": "operating",
+      "status": 200,
+      "overflow": 0,
+      "navigation": 13,
+      "active": 1,
+      "returns": 3
+    },
+    {
+      "width": 820,
+      "page": "care",
+      "status": 200,
+      "overflow": 0,
+      "navigation": 13,
+      "active": 1,
+      "returns": 3
+    },
+    {
+      "width": 820,
+      "page": "gallery",
+      "status": 200,
+      "overflow": 0,
+      "navigation": 13,
+      "active": 1,
+      "returns": 3
+    },
+    {
+      "width": 820,
+      "page": "library",
+      "status": 200,
+      "overflow": 0,
+      "navigation": 13,
+      "active": 1,
+      "returns": 3
+    },
+    {
+      "width": 820,
+      "page": "about",
+      "status": 200,
+      "overflow": 0,
+      "navigation": 13,
+      "active": 1,
+      "returns": 3
+    },
+    {
+      "width": 1024,
+      "page": "cover",
+      "status": 200,
+      "overflow": 0,
+      "navigation": 0,
+      "active": 0,
+      "returns": 3
+    },
+    {
+      "width": 1024,
+      "page": "overview",
+      "status": 200,
+      "overflow": 0,
+      "navigation": 13,
+      "active": 1,
+      "returns": 3
+    },
+    {
+      "width": 1024,
+      "page": "identity",
+      "status": 200,
+      "overflow": 0,
+      "navigation": 13,
+      "active": 1,
+      "returns": 3
+    },
+    {
+      "width": 1024,
+      "page": "aboard",
+      "status": 200,
+      "overflow": 0,
+      "navigation": 13,
+      "active": 1,
+      "returns": 3
+    },
+    {
+      "width": 1024,
+      "page": "propulsion",
+      "status": 200,
+      "overflow": 0,
+      "navigation": 13,
+      "active": 1,
+      "returns": 3
+    },
+    {
+      "width": 1024,
+      "page": "power",
+      "status": 200,
+      "overflow": 0,
+      "navigation": 13,
+      "active": 1,
+      "returns": 3
+    },
+    {
+      "width": 1024,
+      "page": "systems",
+      "status": 200,
+      "overflow": 0,
+      "navigation": 13,
+      "active": 1,
+      "returns": 3
+    },
+    {
+      "width": 1024,
+      "page": "helm",
+      "status": 200,
+      "overflow": 0,
+      "navigation": 13,
+      "active": 1,
+      "returns": 3
+    },
+    {
+      "width": 1024,
+      "page": "safety",
+      "status": 200,
+      "overflow": 0,
+      "navigation": 13,
+      "active": 1,
+      "returns": 3
+    },
+    {
+      "width": 1024,
+      "page": "operating",
+      "status": 200,
+      "overflow": 0,
+      "navigation": 13,
+      "active": 1,
+      "returns": 3
+    },
+    {
+      "width": 1024,
+      "page": "care",
+      "status": 200,
+      "overflow": 0,
+      "navigation": 13,
+      "active": 1,
+      "returns": 3
+    },
+    {
+      "width": 1024,
+      "page": "gallery",
+      "status": 200,
+      "overflow": 0,
+      "navigation": 13,
+      "active": 1,
+      "returns": 3
+    },
+    {
+      "width": 1024,
+      "page": "library",
+      "status": 200,
+      "overflow": 0,
+      "navigation": 13,
+      "active": 1,
+      "returns": 3
+    },
+    {
+      "width": 1024,
+      "page": "about",
+      "status": 200,
+      "overflow": 0,
+      "navigation": 13,
+      "active": 1,
+      "returns": 3
+    },
+    {
+      "width": 1440,
+      "page": "cover",
+      "status": 200,
+      "overflow": 0,
+      "navigation": 0,
+      "active": 0,
+      "returns": 3
+    },
+    {
+      "width": 1440,
+      "page": "overview",
+      "status": 200,
+      "overflow": 0,
+      "navigation": 13,
+      "active": 1,
+      "returns": 3
+    },
+    {
+      "width": 1440,
+      "page": "identity",
+      "status": 200,
+      "overflow": 0,
+      "navigation": 13,
+      "active": 1,
+      "returns": 3
+    },
+    {
+      "width": 1440,
+      "page": "aboard",
+      "status": 200,
+      "overflow": 0,
+      "navigation": 13,
+      "active": 1,
+      "returns": 3
+    },
+    {
+      "width": 1440,
+      "page": "propulsion",
+      "status": 200,
+      "overflow": 0,
+      "navigation": 13,
+      "active": 1,
+      "returns": 3
+    },
+    {
+      "width": 1440,
+      "page": "power",
+      "status": 200,
+      "overflow": 0,
+      "navigation": 13,
+      "active": 1,
+      "returns": 3
+    },
+    {
+      "width": 1440,
+      "page": "systems",
+      "status": 200,
+      "overflow": 0,
+      "navigation": 13,
+      "active": 1,
+      "returns": 3
+    },
+    {
+      "width": 1440,
+      "page": "helm",
+      "status": 200,
+      "overflow": 0,
+      "navigation": 13,
+      "active": 1,
+      "returns": 3
+    },
+    {
+      "width": 1440,
+      "page": "safety",
+      "status": 200,
+      "overflow": 0,
+      "navigation": 13,
+      "active": 1,
+      "returns": 3
+    },
+    {
+      "width": 1440,
+      "page": "operating",
+      "status": 200,
+      "overflow": 0,
+      "navigation": 13,
+      "active": 1,
+      "returns": 3
+    },
+    {
+      "width": 1440,
+      "page": "care",
+      "status": 200,
+      "overflow": 0,
+      "navigation": 13,
+      "active": 1,
+      "returns": 3
+    },
+    {
+      "width": 1440,
+      "page": "gallery",
+      "status": 200,
+      "overflow": 0,
+      "navigation": 13,
+      "active": 1,
+      "returns": 3
+    },
+    {
+      "width": 1440,
+      "page": "library",
+      "status": 200,
+      "overflow": 0,
+      "navigation": 13,
+      "active": 1,
+      "returns": 3
+    },
+    {
+      "width": 1440,
+      "page": "about",
+      "status": 200,
+      "overflow": 0,
+      "navigation": 13,
+      "active": 1,
+      "returns": 3
+    }
+  ],
+  "tasks": [
+    {
+      "name": "Cover → first chapter → all thirteen chapters via Next, then Previous",
+      "width": 1440,
+      "result": "pass"
+    },
+    {
+      "name": "Keyboard chapter selection and discovery",
+      "width": 1440,
+      "result": "pass"
+    },
+    {
+      "name": "Equipment record and qualifications",
+      "width": 1440,
+      "result": "pass"
+    },
+    {
+      "name": "Gallery photo open, next, previous and return focus",
+      "width": 1440,
+      "result": "pass"
+    },
+    {
+      "name": "Source library filter and inspect blurred preview",
+      "width": 1440,
+      "result": "pass"
+    },
+    {
+      "name": "Private cover and chapter return to Marine, explorer and commission",
+      "width": 1440,
+      "result": "pass"
+    },
+    {
+      "name": "Cover → first chapter → all thirteen chapters via Next, then Previous",
+      "width": 390,
+      "result": "pass"
+    },
+    {
+      "name": "Keyboard chapter selection and discovery",
+      "width": 390,
+      "result": "pass"
+    },
+    {
+      "name": "Equipment record and qualifications",
+      "width": 390,
+      "result": "pass"
+    },
+    {
+      "name": "Gallery photo open, next, previous and return focus",
+      "width": 390,
+      "result": "pass"
+    },
+    {
+      "name": "Source library filter and inspect blurred preview",
+      "width": 390,
+      "result": "pass"
+    },
+    {
+      "name": "Private cover and chapter return to Marine, explorer and commission",
+      "width": 390,
+      "result": "pass"
+    },
+    {
+      "name": "JavaScript-disabled chapter navigation and primary records",
+      "width": 390,
+      "result": "pass"
+    }
+  ],
+  "errors": []
+}

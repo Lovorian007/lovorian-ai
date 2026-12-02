@@ -1,0 +1,74 @@
+[
+  {
+    "file": "1440-assembly.mp4",
+    "bytes": 2825191,
+    "decoded": true,
+    "durationMs": 22528
+  },
+  {
+    "file": "390-assembly.mp4",
+    "bytes": 2110609,
+    "decoded": true,
+    "durationMs": 22531
+  },
+  {
+    "file": "1440-playback.mp4",
+    "bytes": 863995,
+    "decoded": true,
+    "durationMs": 6394
+  },
+  {
+    "file": "390-playback.mp4",
+    "bytes": 676990,
+    "decoded": true,
+    "durationMs": 6366
+  },
+  {
+    "file": "1440-reduced-motion.mp4",
+    "bytes": 217559,
+    "decoded": true,
+    "durationMs": 2457
+  },
+  {
+    "file": "390-reduced-motion.mp4",
+    "bytes": 134585,
+    "decoded": true,
+    "durationMs": 2063
+  },
+  {
+    "file": "1440-editorial.mp4",
+    "bytes": 2751221,
+    "decoded": true,
+    "durationMs": 12953
+  },
+  {
+    "file": "390-editorial.mp4",
+    "bytes": 1917835,
+    "decoded": true,
+    "durationMs": 12912
+  },
+  {
+    "file": "1440-equipment-evidence.mp4",
+    "bytes": 1109417,
+    "decoded": true,
+    "durationMs": 5323
+  },
+  {
+    "file": "390-equipment-evidence.mp4",
+    "bytes": 792104,
+    "decoded": true,
+    "durationMs": 5330
+  },
+  {
+    "file": "1440-ask-jenica.mp4",
+    "bytes": 949841,
+    "decoded": true,
+    "durationMs": 4387
+  },
+  {
+    "file": "390-ask-jenica.mp4",
+    "bytes": 655611,
+    "decoded": true,
+    "durationMs": 4345
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "width": 390,
+    "source": "Clean extracted website-source.zip, file URL, offline mode",
+    "coverToChapter": true,
+    "serialSearch": true,
+    "transcriptionToEvidence": true,
+    "keyboardRecordReturn": true,
+    "guidedQuestionReturn": true,
+    "paymentStayedUntilManualAction": true
+  },
+  {
+    "width": 1440,
+    "source": "Clean extracted website-source.zip, file URL, offline mode",
+    "coverToChapter": true,
+    "serialSearch": true,
+    "transcriptionToEvidence": true,
+    "keyboardRecordReturn": true,
+    "guidedQuestionReturn": true,
+    "paymentStayedUntilManualAction": true
+  }
+]

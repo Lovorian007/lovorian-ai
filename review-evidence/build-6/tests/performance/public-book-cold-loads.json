@@ -1,0 +1,163 @@
+{
+  "build": 6,
+  "browser": "158.0.8127.37",
+  "runs": [
+    {
+      "run": 1,
+      "width": 1440,
+      "page": "book",
+      "lcp": {
+        "ms": 144,
+        "element": "IMG",
+        "resource": "jenica-cover-desktop.webp"
+      },
+      "cls": 0,
+      "FCP": 144,
+      "transferredBytes": 375251
+    },
+    {
+      "run": 1,
+      "width": 1440,
+      "page": "book-reference",
+      "lcp": {
+        "ms": 172,
+        "element": "IMG",
+        "resource": "jenica-cover-small.webp"
+      },
+      "cls": 0.016152537722908093,
+      "FCP": 156,
+      "transferredBytes": 369435
+    },
+    {
+      "run": 1,
+      "width": 390,
+      "page": "book",
+      "lcp": {
+        "ms": 1492,
+        "element": "IMG",
+        "resource": "jenica-cover-mobile.webp"
+      },
+      "cls": 0,
+      "FCP": 1492,
+      "transferredBytes": 262531
+    },
+    {
+      "run": 1,
+      "width": 390,
+      "page": "book-reference",
+      "lcp": {
+        "ms": 1280,
+        "element": "P",
+        "resource": ""
+      },
+      "cls": 0,
+      "FCP": 1280,
+      "transferredBytes": 369435
+    },
+    {
+      "run": 2,
+      "width": 1440,
+      "page": "book",
+      "lcp": {
+        "ms": 108,
+        "element": "IMG",
+        "resource": "jenica-cover-desktop.webp"
+      },
+      "cls": 0,
+      "FCP": 108,
+      "transferredBytes": 374951
+    },
+    {
+      "run": 2,
+      "width": 1440,
+      "page": "book-reference",
+      "lcp": {
+        "ms": 168,
+        "element": "IMG",
+        "resource": "jenica-cover-small.webp"
+      },
+      "cls": 0.016152537722908093,
+      "FCP": 136,
+      "transferredBytes": 369435
+    },
+    {
+      "run": 2,
+      "width": 390,
+      "page": "book",
+      "lcp": {
+        "ms": 1476,
+        "element": "IMG",
+        "resource": "jenica-cover-mobile.webp"
+      },
+      "cls": 0,
+      "FCP": 1476,
+      "transferredBytes": 262531
+    },
+    {
+      "run": 2,
+      "width": 390,
+      "page": "book-reference",
+      "lcp": {
+        "ms": 1340,
+        "element": "P",
+        "resource": ""
+      },
+      "cls": 0,
+      "FCP": 1340,
+      "transferredBytes": 369435
+    },
+    {
+      "run": 3,
+      "width": 1440,
+      "page": "book",
+      "lcp": {
+        "ms": 100,
+        "element": "IMG",
+        "resource": "jenica-cover-desktop.webp"
+      },
+      "cls": 0,
+      "FCP": 100,
+      "transferredBytes": 374951
+    },
+    {
+      "run": 3,
+      "width": 1440,
+      "page": "book-reference",
+      "lcp": {
+        "ms": 144,
+        "element": "IMG",
+        "resource": "jenica-cover-small.webp"
+      },
+      "cls": 0.016152537722908093,
+      "FCP": 124,
+      "transferredBytes": 369435
+    },
+    {
+      "run": 3,
+      "width": 390,
+      "page": "book",
+      "lcp": {
+        "ms": 1368,
+        "element": "IMG",
+        "resource": "jenica-cover-mobile.webp"
+      },
+      "cls": 0,
+      "FCP": 1368,
+      "transferredBytes": 262531
+    },
+    {
+      "run": 3,
+      "width": 390,
+      "page": "book-reference",
+      "lcp": {
+        "ms": 1280,
+        "element": "P",
+        "resource": ""
+      },
+      "cls": 0,
+      "FCP": 1280,
+      "transferredBytes": 369435
+    }
+  ],
+  "frames": []
+}
