@@ -45,9 +45,9 @@ if (explorer) {
     const current = stages.find(stage => stage.id === id);
     if (!current) return;
     for (const stage of stages) stage.hidden = stage !== current;
-    for (const control of explorer.querySelectorAll('.selectors button, .zone')) {
-      const selected = control.dataset.show === id || (id === 'evidence' && control.dataset.show === 'record');
-      control.setAttribute('aria-pressed', String(selected));
+    for (const control of explorer.querySelectorAll('.selectors [data-show], .zone')) {
+      const selected = (control.classList.contains('zone') && id !== 'room') || control.dataset.show === id || (id === 'evidence' && control.dataset.show === 'record');
+      control.setAttribute('aria-current', selected ? 'location' : 'false');
     }
     explorer.querySelector('.crumb').textContent = 'Boat Book / ' + trails[id];
     explorer.dataset.stage = id;
@@ -84,24 +84,42 @@ if (explorer) {
   restore(false);
 }
 const sequence = document.querySelector('.records');
-if (sequence) {
-  const replay = document.querySelector('[data-replay]');
-  function play() {
-    sequence.classList.remove('play');
-    void sequence.offsetWidth;
-    sequence.classList.add('play');
+const motionPreference = window.matchMedia('(prefers-reduced-motion: reduce)');
+if (sequence && 'IntersectionObserver' in window) {
+  const playback = sequence.querySelector('[data-playback]');
+  let visible = false;
+  let pausedByVisitor = false;
+  function updatePlayback() {
+    const animate = !motionPreference.matches;
+    playback.hidden = !animate;
+    playback.textContent = pausedByVisitor ? 'Resume assembly' : 'Pause assembly';
+    if (visible && animate) sequence.classList.add('cycling');
+    sequence.classList.toggle('running', animate && visible && !document.hidden && !pausedByVisitor);
   }
-  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    replay.hidden = false;
-    replay.addEventListener('click', play);
-    if ('IntersectionObserver' in window) {
-      const observer = new IntersectionObserver(entries => {
-        if (entries.some(entry => entry.isIntersecting)) { play(); observer.disconnect(); }
-      });
-      observer.observe(sequence);
-    }
-  }
+  const visibility = new IntersectionObserver(([entry]) => {
+    visible = entry.isIntersecting;
+    updatePlayback();
+  });
+  visibility.observe(sequence.querySelector('.assembly-stage'));
+  playback.addEventListener('click', () => {
+    pausedByVisitor = !pausedByVisitor;
+    updatePlayback();
+  });
+  motionPreference.addEventListener('change', updatePlayback);
+  document.addEventListener('visibilitychange', updatePlayback);
 }
+
+if ('IntersectionObserver' in window) {
+  const reveals = new IntersectionObserver(entries => {
+    for (const entry of entries) {
+      if (!entry.isIntersecting) continue;
+      entry.target.classList.add('in-view');
+      reveals.unobserve(entry.target);
+    }
+  }, {threshold: 0.12});
+  document.querySelectorAll('[data-reveal], [data-divider]').forEach(item => reveals.observe(item));
+}
+
 const inquiry = document.querySelector('.form');
 if (inquiry) {
   const message = document.getElementById('form-error');

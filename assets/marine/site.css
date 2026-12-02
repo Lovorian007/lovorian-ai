@@ -60,10 +60,6 @@ html:not(.enhanced) [data-show]:is(button){display:none}.form #form-error:not(:e
 .explorer[data-stage]:not([data-stage=room]) .selectors{margin:0}
 }
 
-@keyframes gather{0%{transform:translate(var(--fx),var(--fy)) rotate(var(--fr));opacity:.9}55%{transform:none;opacity:1}100%{transform:none;opacity:0}}
-@keyframes bookin{0%,45%{opacity:0;transform:scale(.92)}60%,100%{opacity:1;transform:none}}
-@keyframes sweep{to{transform:rotate(360deg)}}
-@keyframes pulse{0%{transform:scale(.4);opacity:.6}100%{transform:scale(1);opacity:0}}
 /* v5: labelled source cards in the records animation */
 .records .doc{display:flex;flex-direction:column;justify-content:flex-start;gap:8px;padding:14px 12px;box-sizing:border-box;color:var(--navy);
   background:linear-gradient(#c9ccd2,#c9ccd2) left 12px bottom 40px/60% 3px no-repeat,linear-gradient(#c9ccd2,#c9ccd2) left 12px bottom 30px/72% 3px no-repeat,linear-gradient(#c9ccd2,#c9ccd2) left 12px bottom 20px/50% 3px no-repeat,var(--paper)}
@@ -86,9 +82,77 @@ html:not(.enhanced) [data-show]:is(button){display:none}.form #form-error:not(:e
 .book{width:40.38%;height:51.92%;margin:-25.96% 0 0 -20.19%;display:grid;place-content:center;text-align:center;background:var(--navy);border:1px solid var(--gold);overflow:hidden}
 .book img{width:100%;height:50%;object-fit:cover;position:absolute;inset:0}.book small{margin-top:70%;font-size:2cqw;color:var(--gold)}.book b{font:6cqw var(--serif)}.book i{font-size:2.2cqw}
 .gather .sw,.gather .pulse{transform-origin:260px 260px}
-@media(prefers-reduced-motion:no-preference){
-.records.play .doc{animation-name:gather;animation-duration:6s;animation-timing-function:ease-in-out;animation-fill-mode:both}
-.records.play .book{animation:bookin 6s ease-in-out both}
-.records.play .sw{animation:sweep 8s linear}.records.play .pulse{animation:pulse 3s ease-out 2}
-}
 @media(max-width:690px){.hero-plate{aspect-ratio:1.55;min-height:0}}
+:root {
+  --feedback: 160ms;
+  --panel-time: 260ms;
+  --editorial-time: 620ms;
+  --assembly-time: 10s;
+  --settle: cubic-bezier(.2,.7,.2,1);
+}
+.reading-room {
+  display: grid;
+  grid-template-columns: minmax(0,.85fr) minmax(0,1.15fr);
+  align-items: center;
+  gap: clamp(2rem,6vw,7rem);
+  background: var(--white);
+}
+.product-plate, .survey-plate { margin: 0; overflow: hidden; }
+.product-plate { padding: clamp(1rem,3vw,3rem); background: var(--deep); color: white; }
+.product-plate img { width: 100%; aspect-ratio: 1914/1762; object-fit: cover; }
+.product-plate figcaption {
+  display: flex; justify-content: space-between; align-items: baseline; gap: .6rem;
+  border-top: 1px solid var(--gold); margin-top: 1rem; padding-top: .7rem;
+}
+.product-plate figcaption span { color: var(--gold); }
+.edition { border: 0; padding: 0; max-width: 42rem; }
+.edition h2 { max-width: 15ch; }
+.availability, .reading-path { border-top: 1px solid var(--line); margin-top: 1.4rem; padding-top: .85rem; }
+.availability p, .reading-path p { color: var(--quiet); font-size: .94rem; margin: .35rem 0 0; }
+.reading-path .text-link { padding: .3rem 0; }
+.edition .button, .report-outline { margin-top: 1.5rem; }
+.survey-plate img { width: 100%; object-fit: cover; aspect-ratio: 4/3; }
+.survey-plate figcaption { padding-top: .7rem; }
+[data-divider] { position: relative; }
+[data-divider]::before { content: ""; position: absolute; inset: 0 auto auto 0; width: 100%; height: 3px; background: var(--gold); transform-origin: left; }
+.records .book { width: 48%; height: 59%; margin: -29.5% 0 0 -24%; }
+.records .doc span { font-size: clamp(9px,2.3cqw,12px); letter-spacing: .025em; }
+.records .doc.pic { background: linear-gradient(145deg,var(--navy),var(--deep)); }
+[data-playback] { font-size: .875rem; margin-top: .8rem; }
+.zone { display: grid; place-content: center; padding: .3rem .6rem; text-decoration: none; }
+.zone[aria-current=location], .choice[aria-current=location] { color: var(--deep); background: var(--gold); }
+.locator-line { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; opacity: 0; }
+.locator-line path { fill: none; stroke: var(--navy); stroke-width: 2.5px; vector-effect: non-scaling-stroke; }
+.explorer[data-stage]:not([data-stage=room]) .locator-line { opacity: 1; }
+@media (max-width: 700px) {
+  .reading-room { grid-template-columns: 1fr; }
+  .product-plate { max-width: 27rem; width: 100%; margin: auto; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .records.cycling .doc { animation: source-card var(--assembly-time) var(--settle) var(--arrival) infinite both; }
+  .records.cycling .book { animation: finished-book var(--assembly-time) var(--settle) infinite both; }
+  .records.cycling .sw { animation: scan var(--assembly-time) ease-in-out infinite both; }
+  .records.cycling:not(.running) :is(.doc,.book,.sw) { animation-play-state: paused; }
+  [data-reveal].in-view img { animation: image-settle var(--editorial-time) var(--settle) both; }
+  [data-reveal].in-view figcaption { animation: panel-enter var(--editorial-time) var(--settle); }
+  [data-divider].in-view::before { animation: divider var(--editorial-time) var(--settle); }
+  .explorer[data-stage] .step:not([hidden]), .knowledge .answer:not([hidden]) { animation: panel-enter var(--panel-time) var(--settle); }
+  .choice,.question,.zone { transition: background-color var(--feedback),border-color var(--feedback),color var(--feedback); }
+  .explorer[data-stage]:not([data-stage=room]) .locator-line path { stroke-dasharray: 1; animation: trace-area var(--panel-time) ease-out; }
+  .step .specs, .answer dl { transition: border-color var(--feedback); }
+}
+@keyframes source-card {
+  0%,18%,100% { transform: translate(var(--fx),var(--fy)) rotate(var(--fr)); opacity: 1; }
+  44% { opacity: 1; }
+  55%,87% { transform: translate(0,0) rotate(0) scale(.85); opacity: 0; }
+  90% { transform: translate(var(--fx),var(--fy)) rotate(var(--fr)); opacity: 0; }
+}
+@keyframes finished-book {
+  0%,36%,100% { opacity: 0; transform: translateY(.7rem) scale(.89); }
+  57%,88% { opacity: 1; transform: none; }
+}
+@keyframes scan { 0%,100% {opacity:0} 20%,50% {opacity:1} 0% {transform:rotate(-55deg)} 70%,100% {transform:rotate(150deg)} }
+@keyframes image-settle { from {clip-path: inset(0 0 4%);transform:scale(1.025)} to {clip-path:inset(0);transform:none} }
+@keyframes divider { from {transform:scaleX(.08)} to {transform:scaleX(1)} }
+@keyframes panel-enter { from {transform:translateY(.4rem)} to {transform:none} }
+@keyframes trace-area { from {stroke-dashoffset:1} to {stroke-dashoffset:0} }
