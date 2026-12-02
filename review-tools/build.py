@@ -198,3 +198,30 @@ shutil.copyfile(encoding_source / 'MANIFEST.sha256', encoding_output / 'MANIFEST
 landing.write_text(landing.read_text(encoding='utf8').replace(
     '<main>', '<main><p><a href="build-9-utf8/">Open the corrected Build 9 review</a></p>', 1
 ), encoding='utf8')
+
+# Build 10 screened photographic and motion evidence.
+build10_source = TOOLS.parent / 'review-evidence/build-10'
+build10_output = OUT / 'build-10'
+build10_output.mkdir(exist_ok=True, parents=True)
+build10_names = {f'{concept}-{width}.{ext}' for concept in 'ABCD' for width in (390, 1440) for ext in ('mp4', 'jpg')}
+build10_names.update({'B-390-overview.jpg', 'B-1440-overview.jpg', 'index.html', 'verification.json'})
+build10_manifest = build10_source / 'MANIFEST.sha256'
+seen = set()
+with ZipFile(build10_output / 'Build-10-Public-Evidence.zip', 'w', ZIP_DEFLATED) as archive:
+    for line in build10_manifest.read_text(encoding='ascii').splitlines():
+        expected, name = line.split('  ', 1)
+        if name not in build10_names or name in seen:
+            raise ValueError('Unexpected Build 10 evidence member ' + name)
+        source = build10_source / name
+        if sha256(source.read_bytes()).hexdigest() != expected:
+            raise ValueError('Changed Build 10 evidence member ' + name)
+        seen.add(name)
+        shutil.copyfile(source, build10_output / name)
+        archive.write(source, name)
+    if seen != build10_names:
+        raise ValueError('Incomplete Build 10 review')
+    archive.write(build10_manifest, 'MANIFEST.sha256')
+shutil.copyfile(build10_manifest, build10_output / 'MANIFEST.sha256')
+landing.write_text(landing.read_text(encoding='utf8').replace(
+    '<main>', '<main><p><a href="build-10/">Open the Build 10 cinematic consultant review</a></p>', 1
+), encoding='utf8')
