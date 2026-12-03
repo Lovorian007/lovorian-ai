@@ -305,3 +305,29 @@ shutil.copyfile(build13_input / 'MANIFEST.sha256', build13_out / 'MANIFEST.sha25
 landing.write_text(landing.read_text(encoding='utf8').replace(
     '<main>', '<main><p><a href="build-13/">Open the Build 13 consultant review</a></p>', 1
 ), encoding='utf8')
+
+# Build 14 uses photographic review evidence only.
+build14_input = TOOLS.parent / 'review-evidence/build-14'
+build14_out = OUT / 'build-14'
+build14_out.mkdir(parents=True, exist_ok=True)
+allowed14 = ['index.html', 'journey-1440.mp4', 'journey-390.mp4', 'screened-arrangement-1440.jpg', 'screened-arrangement-390.jpg', 'screened-exterior-1440.jpg', 'screened-exterior-390.jpg', 'verification.json']
+allowed14 = set(allowed14)
+seen14 = set()
+with ZipFile(build14_out / 'Build-14-Public-Evidence.zip', 'w', ZIP_DEFLATED) as archive:
+    for line in (build14_input / 'MANIFEST.sha256').read_text(encoding='ascii').splitlines():
+        expected, name = line.split('  ', 1)
+        if name not in allowed14 or name in seen14:
+            raise ValueError('Unexpected Build 14 member ' + name)
+        source = build14_input / name
+        if sha256(source.read_bytes()).hexdigest() != expected:
+            raise ValueError('Changed Build 14 evidence ' + name)
+        seen14.add(name)
+        shutil.copyfile(source, build14_out / name)
+        archive.write(source, name)
+    if seen14 != allowed14:
+        raise ValueError('Incomplete Build 14 evidence')
+    archive.write(build14_input / 'MANIFEST.sha256', 'MANIFEST.sha256')
+shutil.copyfile(build14_input / 'MANIFEST.sha256', build14_out / 'MANIFEST.sha256')
+landing.write_text(landing.read_text(encoding='utf8').replace(
+    '<main>', '<main><p><a href="build-14/">Open the Build 14 consultant review</a></p>', 1
+), encoding='utf8')

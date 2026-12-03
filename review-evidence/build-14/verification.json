@@ -1,0 +1,53 @@
+{
+  "websiteCommit": "236dfc7533593859b5f9ea71f225ee18a6e3c971",
+  "baseline": "e527d67293e15041f50405c3768c78eb8934d839",
+  "tests": [
+    {
+      "width": 390,
+      "browser": "158.0.8127.89",
+      "network": "offline/file",
+      "notes": [
+        "before two camera views, region selection through cutaway, native record",
+        "after two camera views, region selection through cutaway, native record",
+        "screened two camera views, region selection through cutaway, native record",
+        "Keyboard engine record/evidence/photo/return, reduced-motion six stations, native Book and inquiry",
+        "Boat Book hero film advancing, homepage atlas advanced automatically",
+        "Exterior and overhead camera playback, 21s Journey completed, ordinary pointer motion, pause/resume, six scenes, Book finish and replay"
+      ],
+      "scenes": [
+        "approach",
+        "deck",
+        "interior",
+        "machinery",
+        "source",
+        "book"
+      ],
+      "captureFrames": 253,
+      "errors": []
+    },
+    {
+      "width": 1440,
+      "browser": "158.0.8127.89",
+      "network": "offline/file",
+      "notes": [
+        "before two camera views, region selection through cutaway, native record",
+        "after two camera views, region selection through cutaway, native record",
+        "screened two camera views, region selection through cutaway, native record",
+        "Keyboard engine record/evidence/photo/return, reduced-motion six stations, native Book and inquiry",
+        "Boat Book hero film advancing, homepage atlas advanced automatically",
+        "Exterior and overhead camera playback, 21s Journey completed, ordinary pointer motion, pause/resume, six scenes, Book finish and replay"
+      ],
+      "scenes": [
+        "approach",
+        "deck",
+        "interior",
+        "machinery",
+        "source",
+        "book"
+      ],
+      "captureFrames": 255,
+      "errors": []
+    }
+  ],
+  "limits": "Desktop Chrome with emulated phone, offline files. Physical devices, field metrics and live commercial delivery remain open. Private builder-derived cameras are available in the owner handoff only."
+}
