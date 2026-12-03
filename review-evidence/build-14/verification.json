@@ -1,6 +1,27 @@
 {
-  "websiteCommit": "236dfc7533593859b5f9ea71f225ee18a6e3c971",
+  "websiteCommit": "a0c4f9cbe291d0f3c8306b87085f496124252f39",
   "baseline": "e527d67293e15041f50405c3768c78eb8934d839",
+  "mobilePlayback": {
+    "events": [
+      {
+        "event": "waiting",
+        "t": 10.200000002980232,
+        "position": 0
+      },
+      {
+        "event": "playing",
+        "t": 372.1000000014901,
+        "position": 0.0022
+      },
+      {
+        "event": "ended",
+        "t": 21371.10000000149,
+        "position": 21
+      }
+    ],
+    "seconds": 21,
+    "network": "Chrome DevTools, 1.6 Mbps down, 150ms latency, 4x CPU, loopback cold run, 390px"
+  },
   "tests": [
     {
       "width": 390,
@@ -22,7 +43,7 @@
         "source",
         "book"
       ],
-      "captureFrames": 253,
+      "captureFrames": 255,
       "errors": []
     },
     {
