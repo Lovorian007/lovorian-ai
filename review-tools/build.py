@@ -331,3 +331,28 @@ shutil.copyfile(build14_input / 'MANIFEST.sha256', build14_out / 'MANIFEST.sha25
 landing.write_text(landing.read_text(encoding='utf8').replace(
     '<main>', '<main><p><a href="build-14/">Open the Build 14 consultant review</a></p>', 1
 ), encoding='utf8')
+
+# Build 15 uses photographic review evidence only.
+build15_input = TOOLS.parent / 'review-evidence/build-15'
+build15_out = OUT / 'build-15'
+build15_out.mkdir(parents=True, exist_ok=True)
+allowed15 = set(['index-390.jpg', 'index-1440.jpg', 'boat-books-390.jpg', 'boat-books-1440.jpg', 'guides-390.jpg', 'guides-1440.jpg', 'evidence-method-390.jpg', 'evidence-method-1440.jpg', 'jenica-case-study-390.jpg', 'jenica-case-study-1440.jpg', 'pre-survey-390.jpg', 'pre-survey-1440.jpg', 'verification.json', 'index.html'])
+seen15 = set()
+with ZipFile(build15_out / 'Build-15-Public-Evidence.zip', 'w', ZIP_DEFLATED) as archive:
+    for line in (build15_input / 'MANIFEST.sha256').read_text(encoding='ascii').splitlines():
+        expected, name = line.split('  ', 1)
+        if name not in allowed15 or name in seen15:
+            raise ValueError('Unexpected Build 15 member ' + name)
+        source = build15_input / name
+        if sha256(source.read_bytes()).hexdigest() != expected:
+            raise ValueError('Changed Build 15 evidence ' + name)
+        seen15.add(name)
+        shutil.copyfile(source, build15_out / name)
+        archive.write(source, name)
+    if seen15 != allowed15:
+        raise ValueError('Incomplete Build 15 evidence')
+    archive.write(build15_input / 'MANIFEST.sha256', 'MANIFEST.sha256')
+shutil.copyfile(build15_input / 'MANIFEST.sha256', build15_out / 'MANIFEST.sha256')
+landing.write_text(landing.read_text(encoding='utf8').replace(
+    '<main>', '<main><p><a href="build-15/">Open the Build 15 consultant review</a></p>', 1
+), encoding='utf8')

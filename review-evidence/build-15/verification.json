@@ -1,0 +1,82 @@
+{
+  "websiteCommit": "d0dc5be457ff158be64389bceac93a9ced3891c6",
+  "branch": "codex/build-15",
+  "report": "The sample report is withheld pending permanent redaction and permission review. Consulting is noindex and direct-link only per owner instruction.",
+  "links": {
+    "edition": "screened",
+    "pages": 39,
+    "URL references checked": 3357,
+    "missing file references": [],
+    "missing static fragment IDs": []
+  },
+  "regression": [
+    {
+      "width": 320,
+      "elevenPagesFit": true,
+      "keyboardEvidenceReturn": true,
+      "nativeBookAndSerialSearch": true,
+      "journeySixScenes": true,
+      "faqKeyboard": true,
+      "uncaughtErrors": []
+    },
+    {
+      "width": 390,
+      "elevenPagesFit": true,
+      "keyboardEvidenceReturn": true,
+      "nativeBookAndSerialSearch": true,
+      "journeySixScenes": true,
+      "faqKeyboard": true,
+      "uncaughtErrors": []
+    },
+    {
+      "width": 768,
+      "elevenPagesFit": true,
+      "keyboardEvidenceReturn": true,
+      "nativeBookAndSerialSearch": true,
+      "journeySixScenes": true,
+      "faqKeyboard": true,
+      "uncaughtErrors": []
+    },
+    {
+      "width": 820,
+      "elevenPagesFit": true,
+      "keyboardEvidenceReturn": true,
+      "nativeBookAndSerialSearch": true,
+      "journeySixScenes": true,
+      "faqKeyboard": true,
+      "uncaughtErrors": []
+    },
+    {
+      "width": 1024,
+      "elevenPagesFit": true,
+      "keyboardEvidenceReturn": true,
+      "nativeBookAndSerialSearch": true,
+      "journeySixScenes": true,
+      "faqKeyboard": true,
+      "uncaughtErrors": []
+    },
+    {
+      "width": 1440,
+      "elevenPagesFit": true,
+      "keyboardEvidenceReturn": true,
+      "nativeBookAndSerialSearch": true,
+      "journeySixScenes": true,
+      "faqKeyboard": true,
+      "uncaughtErrors": []
+    }
+  ],
+  "motion": [
+    {
+      "width": 390,
+      "bookAnimationAdvances": true,
+      "atlasAdvances": true,
+      "askManualAnswer": true
+    },
+    {
+      "width": 1440,
+      "bookAnimationAdvances": true,
+      "atlasAdvances": true,
+      "askManualAnswer": true
+    }
+  ]
+}
