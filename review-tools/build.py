@@ -356,3 +356,28 @@ shutil.copyfile(build15_input / 'MANIFEST.sha256', build15_out / 'MANIFEST.sha25
 landing.write_text(landing.read_text(encoding='utf8').replace(
     '<main>', '<main><p><a href="build-15/">Open the Build 15 consultant review</a></p>', 1
 ), encoding='utf8')
+
+# Build 16 uses photographic review evidence only.
+build16_input = TOOLS.parent / 'review-evidence/build-16'
+build16_out = OUT / 'build-16'
+build16_out.mkdir(parents=True, exist_ok=True)
+allowed16 = set(['index-390.jpg', 'index-1440.jpg', 'boat-books-390.jpg', 'boat-books-1440.jpg', 'guides-390.jpg', 'guides-1440.jpg', 'evidence-method-390.jpg', 'evidence-method-1440.jpg', 'jenica-case-study-390.jpg', 'jenica-case-study-1440.jpg', 'pre-survey-390.jpg', 'pre-survey-1440.jpg', 'about-390.jpg', 'about-1440.jpg', 'verification.json', 'index.html'])
+seen16 = set()
+with ZipFile(build16_out / 'Build-16-Public-Evidence.zip', 'w', ZIP_DEFLATED) as archive:
+    for line in (build16_input / 'MANIFEST.sha256').read_text(encoding='ascii').splitlines():
+        expected, name = line.split('  ', 1)
+        if name not in allowed16 or name in seen16:
+            raise ValueError('Unexpected Build 16 member ' + name)
+        source = build16_input / name
+        if sha256(source.read_bytes()).hexdigest() != expected:
+            raise ValueError('Changed Build 16 evidence ' + name)
+        seen16.add(name)
+        shutil.copyfile(source, build16_out / name)
+        archive.write(source, name)
+    if seen16 != allowed16:
+        raise ValueError('Incomplete Build 16 evidence')
+    archive.write(build16_input / 'MANIFEST.sha256', 'MANIFEST.sha256')
+shutil.copyfile(build16_input / 'MANIFEST.sha256', build16_out / 'MANIFEST.sha256')
+landing.write_text(landing.read_text(encoding='utf8').replace(
+    '<main>', '<main><p><a href="build-16/">Open the Build 16 consultant review</a></p>', 1
+), encoding='utf8')
