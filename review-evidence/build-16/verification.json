@@ -1,5 +1,5 @@
 {
-  "websiteCommit": "d542e704186493154bca40c78d1f4ea378de9791",
+  "websiteCommit": "23d191a5601b7d2ae2e236ed25d58d94dee50d94",
   "links": {
     "edition": "screened",
     "pages": 40,
@@ -65,5 +65,5 @@
   ],
   "limitations": "Report withheld; privacy policy and production checks pending.",
   "screenedBaselineCommit": "4070e5a9ab472ee504d27bcc02e813d45b559094",
-  "founderReview": "Founder page and its new images are included in the restricted preview and private offline handoff. The screenshots and broad regression results here document the screened baseline."
+  "founderReview": "Both website editions use identical founder HTML, CSS and portraits. Checked in offline Chromium at 320, 390, 768, 1024 and 1440px: identity and schema, keyboard Book and inquiry activation, responsive layout and fleet image position. Lower links resolve. Founder content and broker identification cleared by Lucas. Production launch requires separate authorization."
 }
