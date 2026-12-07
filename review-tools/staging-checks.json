@@ -1,0 +1,279 @@
+{
+  "routes": [
+    {
+      "route": "/about",
+      "status": 200,
+      "redirect": null
+    },
+    {
+      "route": "/about.html",
+      "status": 200,
+      "redirect": null
+    },
+    {
+      "route": "/audit-payment",
+      "status": 200,
+      "redirect": null
+    },
+    {
+      "route": "/audit-payment.html",
+      "status": 200,
+      "redirect": null
+    },
+    {
+      "route": "/audit",
+      "status": 200,
+      "redirect": null
+    },
+    {
+      "route": "/audit.html",
+      "status": 200,
+      "redirect": null
+    },
+    {
+      "route": "/boat-books",
+      "status": 200,
+      "redirect": null
+    },
+    {
+      "route": "/boat-books.html",
+      "status": 200,
+      "redirect": null
+    },
+    {
+      "route": "/consulting",
+      "status": 200,
+      "redirect": null
+    },
+    {
+      "route": "/consulting.html",
+      "status": 200,
+      "redirect": null
+    },
+    {
+      "route": "/contact",
+      "status": 200,
+      "redirect": null
+    },
+    {
+      "route": "/contact.html",
+      "status": 200,
+      "redirect": null
+    },
+    {
+      "route": "/",
+      "status": 200,
+      "redirect": null
+    },
+    {
+      "route": "/index.html",
+      "status": 200,
+      "redirect": null
+    },
+    {
+      "route": "/jenica",
+      "status": 200,
+      "redirect": null
+    },
+    {
+      "route": "/jenica.html",
+      "status": 200,
+      "redirect": null
+    },
+    {
+      "route": "/marine-contact",
+      "status": 200,
+      "redirect": null
+    },
+    {
+      "route": "/marine-contact.html",
+      "status": 200,
+      "redirect": null
+    },
+    {
+      "route": "/marine-thanks",
+      "status": 200,
+      "redirect": null
+    },
+    {
+      "route": "/marine-thanks.html",
+      "status": 200,
+      "redirect": null
+    },
+    {
+      "route": "/pre-survey",
+      "status": 200,
+      "redirect": null
+    },
+    {
+      "route": "/pre-survey.html",
+      "status": 200,
+      "redirect": null
+    },
+    {
+      "route": "/services",
+      "status": 200,
+      "redirect": null
+    },
+    {
+      "route": "/services.html",
+      "status": 200,
+      "redirect": null
+    },
+    {
+      "route": "/start-audit",
+      "status": 200,
+      "redirect": null
+    },
+    {
+      "route": "/start-audit.html",
+      "status": 200,
+      "redirect": null
+    },
+    {
+      "route": "/thank-you",
+      "status": 200,
+      "redirect": null
+    },
+    {
+      "route": "/thank-you.html",
+      "status": 200,
+      "redirect": null
+    },
+    {
+      "route": "/work",
+      "status": 200,
+      "redirect": null
+    },
+    {
+      "route": "/work.html",
+      "status": 200,
+      "redirect": null
+    }
+  ],
+  "runs": [
+    {
+      "width": 390,
+      "run": 1,
+      "route": "/",
+      "lcp": 564,
+      "cls": 0,
+      "load": 622.8999998569489
+    },
+    {
+      "width": 390,
+      "run": 1,
+      "route": "/jenica",
+      "lcp": 532,
+      "cls": 0,
+      "load": 677.1000001430511,
+      "automatedJourneyMs": 201
+    },
+    {
+      "width": 390,
+      "run": 2,
+      "route": "/",
+      "lcp": 500,
+      "cls": 0,
+      "load": 864.5
+    },
+    {
+      "width": 390,
+      "run": 2,
+      "route": "/jenica",
+      "lcp": 204,
+      "cls": 0,
+      "load": 330.2999999523163,
+      "automatedJourneyMs": 134
+    },
+    {
+      "width": 390,
+      "run": 3,
+      "route": "/",
+      "lcp": 328,
+      "cls": 0,
+      "load": 450.69999980926514
+    },
+    {
+      "width": 390,
+      "run": 3,
+      "route": "/jenica",
+      "lcp": 180,
+      "cls": 0.032265356967095336,
+      "load": 270.40000009536743,
+      "automatedJourneyMs": 158
+    },
+    {
+      "width": 1440,
+      "run": 1,
+      "route": "/",
+      "lcp": 516,
+      "cls": 0,
+      "load": 566.2999999523163
+    },
+    {
+      "width": 1440,
+      "run": 1,
+      "route": "/jenica",
+      "lcp": 224,
+      "cls": 0,
+      "load": 306.59999990463257,
+      "automatedJourneyMs": 203
+    },
+    {
+      "width": 1440,
+      "run": 2,
+      "route": "/",
+      "lcp": 632,
+      "cls": 0,
+      "load": 712.4000000953674
+    },
+    {
+      "width": 1440,
+      "run": 2,
+      "route": "/jenica",
+      "lcp": 244,
+      "cls": 0,
+      "load": 344.7999999523163,
+      "automatedJourneyMs": 157
+    },
+    {
+      "width": 1440,
+      "run": 3,
+      "route": "/",
+      "lcp": 632,
+      "cls": 0,
+      "load": 666.6999998092651
+    },
+    {
+      "width": 1440,
+      "run": 3,
+      "route": "/jenica",
+      "lcp": 240,
+      "cls": 0,
+      "load": 450.59999990463257,
+      "automatedJourneyMs": 124
+    }
+  ],
+  "forms": [
+    {
+      "route": "/marine-contact",
+      "status": 200,
+      "hiddenFormName": "name=\"form-name\" value=\"marine-contact\">",
+      "action": "<form action='/marine-thanks' class='form' method='POST' name='marine-contact'>"
+    },
+    {
+      "route": "/contact",
+      "status": 200,
+      "hiddenFormName": "name=\"form-name\" value=\"contact\">",
+      "action": "<form action='/thank-you' method='POST' name='contact'>"
+    },
+    {
+      "route": "/start-audit",
+      "status": 200,
+      "hiddenFormName": "name=\"form-name\" value=\"start-audit\">",
+      "action": "<form action='/audit-payment' class='intake-form' method='POST' name='start-audit'>"
+    }
+  ],
+  "browser": "158.0.8127.37"
+}

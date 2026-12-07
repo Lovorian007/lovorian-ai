@@ -1,0 +1,553 @@
+{
+  "conditions": "Headless Chrome on Windows. Clean offline file pages at DPR 1. Tab from document start, Enter on text equipment links, no element.focus() in this traversal. Reduced motion. Native validation only; abort all external requests and all form POSTs.",
+  "runs": [
+    {
+      "width": 390,
+      "events": [
+        {
+          "tabs": 12,
+          "control": "Engine room",
+          "outline": "solid",
+          "width": "3px",
+          "colour": "rgb(201, 162, 75)",
+          "focusVisible": true
+        },
+        {
+          "id": "engine",
+          "focus": "engine",
+          "hash": "#engine"
+        },
+        {
+          "tabs": 1,
+          "control": "Port engine",
+          "outline": "solid",
+          "width": "3px",
+          "colour": "rgb(201, 162, 75)",
+          "focusVisible": true
+        },
+        {
+          "id": "record",
+          "focus": "record",
+          "hash": "#record"
+        },
+        {
+          "tabs": 1,
+          "control": "Open supporting evidence",
+          "outline": "solid",
+          "width": "3px",
+          "colour": "rgb(201, 162, 75)",
+          "focusVisible": true
+        },
+        {
+          "id": "evidence",
+          "focus": "evidence",
+          "hash": "#evidence"
+        },
+        {
+          "tabs": 1,
+          "control": "Return to the equipment record",
+          "outline": "solid",
+          "width": "3px",
+          "colour": "rgb(201, 162, 75)",
+          "focusVisible": true
+        },
+        {
+          "id": "record",
+          "focus": "record",
+          "hash": "#record"
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "events": [
+        {
+          "tabs": 16,
+          "control": "Engine room",
+          "outline": "solid",
+          "width": "3px",
+          "colour": "rgb(201, 162, 75)",
+          "focusVisible": true
+        },
+        {
+          "id": "engine",
+          "focus": "engine",
+          "hash": "#engine"
+        },
+        {
+          "tabs": 1,
+          "control": "Port engine",
+          "outline": "solid",
+          "width": "3px",
+          "colour": "rgb(201, 162, 75)",
+          "focusVisible": true
+        },
+        {
+          "id": "record",
+          "focus": "record",
+          "hash": "#record"
+        },
+        {
+          "tabs": 1,
+          "control": "Open supporting evidence",
+          "outline": "solid",
+          "width": "3px",
+          "colour": "rgb(201, 162, 75)",
+          "focusVisible": true
+        },
+        {
+          "id": "evidence",
+          "focus": "evidence",
+          "hash": "#evidence"
+        },
+        {
+          "tabs": 1,
+          "control": "Return to the equipment record",
+          "outline": "solid",
+          "width": "3px",
+          "colour": "rgb(201, 162, 75)",
+          "focusVisible": true
+        },
+        {
+          "id": "record",
+          "focus": "record",
+          "hash": "#record"
+        }
+      ]
+    }
+  ],
+  "targetSpacing": [
+    {
+      "page": "consulting.html",
+      "items": [
+        {
+          "label": "Marine Intelligence",
+          "width": 126,
+          "height": 16,
+          "intersections": []
+        },
+        {
+          "label": "Consulting",
+          "width": 71,
+          "height": 16,
+          "intersections": []
+        },
+        {
+          "label": "About",
+          "width": 40,
+          "height": 16,
+          "intersections": []
+        },
+        {
+          "label": "Audit",
+          "width": 36,
+          "height": 16,
+          "intersections": []
+        },
+        {
+          "label": "Services",
+          "width": 57,
+          "height": 16,
+          "intersections": []
+        },
+        {
+          "label": "Work",
+          "width": 34,
+          "height": 16,
+          "intersections": []
+        },
+        {
+          "label": "Contact",
+          "width": 52,
+          "height": 16,
+          "intersections": []
+        }
+      ]
+    },
+    {
+      "page": "audit.html",
+      "items": [
+        {
+          "label": "Marine Intelligence",
+          "width": 126,
+          "height": 16,
+          "intersections": []
+        },
+        {
+          "label": "Consulting",
+          "width": 71,
+          "height": 16,
+          "intersections": []
+        },
+        {
+          "label": "About",
+          "width": 40,
+          "height": 16,
+          "intersections": []
+        },
+        {
+          "label": "Audit",
+          "width": 36,
+          "height": 16,
+          "intersections": []
+        },
+        {
+          "label": "Services",
+          "width": 57,
+          "height": 16,
+          "intersections": []
+        },
+        {
+          "label": "Work",
+          "width": 34,
+          "height": 16,
+          "intersections": []
+        },
+        {
+          "label": "Contact",
+          "width": 52,
+          "height": 16,
+          "intersections": []
+        },
+        {
+          "label": "Get in touch",
+          "width": 81,
+          "height": 17,
+          "intersections": []
+        },
+        {
+          "label": "Get in touch",
+          "width": 81,
+          "height": 17,
+          "intersections": []
+        }
+      ]
+    },
+    {
+      "page": "services.html",
+      "items": [
+        {
+          "label": "Marine Intelligence",
+          "width": 118,
+          "height": 16,
+          "intersections": []
+        },
+        {
+          "label": "Consulting",
+          "width": 66,
+          "height": 16,
+          "intersections": []
+        },
+        {
+          "label": "About",
+          "width": 37,
+          "height": 16,
+          "intersections": []
+        },
+        {
+          "label": "Audit",
+          "width": 32,
+          "height": 16,
+          "intersections": []
+        },
+        {
+          "label": "Services",
+          "width": 54,
+          "height": 16,
+          "intersections": []
+        },
+        {
+          "label": "Work",
+          "width": 32,
+          "height": 16,
+          "intersections": []
+        },
+        {
+          "label": "Contact",
+          "width": 48,
+          "height": 16,
+          "intersections": []
+        },
+        {
+          "label": "See the full Audit detail →",
+          "width": 166,
+          "height": 16,
+          "intersections": []
+        }
+      ]
+    },
+    {
+      "page": "about.html",
+      "items": [
+        {
+          "label": "Marine Intelligence",
+          "width": 126,
+          "height": 16,
+          "intersections": []
+        },
+        {
+          "label": "Consulting",
+          "width": 71,
+          "height": 16,
+          "intersections": []
+        },
+        {
+          "label": "About",
+          "width": 40,
+          "height": 16,
+          "intersections": []
+        },
+        {
+          "label": "Audit",
+          "width": 36,
+          "height": 16,
+          "intersections": []
+        },
+        {
+          "label": "Services",
+          "width": 57,
+          "height": 16,
+          "intersections": []
+        },
+        {
+          "label": "Work",
+          "width": 34,
+          "height": 16,
+          "intersections": []
+        },
+        {
+          "label": "Contact",
+          "width": 52,
+          "height": 16,
+          "intersections": []
+        },
+        {
+          "label": "See the Full Path →",
+          "width": 139,
+          "height": 20,
+          "intersections": []
+        }
+      ]
+    },
+    {
+      "page": "work.html",
+      "items": [
+        {
+          "label": "Marine Intelligence",
+          "width": 126,
+          "height": 16,
+          "intersections": []
+        },
+        {
+          "label": "Consulting",
+          "width": 71,
+          "height": 16,
+          "intersections": []
+        },
+        {
+          "label": "About",
+          "width": 40,
+          "height": 16,
+          "intersections": []
+        },
+        {
+          "label": "Audit",
+          "width": 36,
+          "height": 16,
+          "intersections": []
+        },
+        {
+          "label": "Services",
+          "width": 57,
+          "height": 16,
+          "intersections": []
+        },
+        {
+          "label": "Work",
+          "width": 34,
+          "height": 16,
+          "intersections": []
+        },
+        {
+          "label": "Contact",
+          "width": 52,
+          "height": 16,
+          "intersections": []
+        }
+      ]
+    },
+    {
+      "page": "contact.html",
+      "items": [
+        {
+          "label": "Marine Intelligence",
+          "width": 126,
+          "height": 16,
+          "intersections": []
+        },
+        {
+          "label": "Consulting",
+          "width": 71,
+          "height": 16,
+          "intersections": []
+        },
+        {
+          "label": "About",
+          "width": 40,
+          "height": 16,
+          "intersections": []
+        },
+        {
+          "label": "Audit",
+          "width": 36,
+          "height": 16,
+          "intersections": []
+        },
+        {
+          "label": "Services",
+          "width": 57,
+          "height": 16,
+          "intersections": []
+        },
+        {
+          "label": "Work",
+          "width": 34,
+          "height": 16,
+          "intersections": []
+        },
+        {
+          "label": "Contact",
+          "width": 52,
+          "height": 16,
+          "intersections": []
+        }
+      ]
+    },
+    {
+      "page": "start-audit.html",
+      "items": [
+        {
+          "label": "Marine Intelligence",
+          "width": 118,
+          "height": 16,
+          "intersections": []
+        },
+        {
+          "label": "Consulting",
+          "width": 66,
+          "height": 16,
+          "intersections": []
+        },
+        {
+          "label": "About",
+          "width": 37,
+          "height": 16,
+          "intersections": []
+        },
+        {
+          "label": "Audit",
+          "width": 32,
+          "height": 16,
+          "intersections": []
+        },
+        {
+          "label": "Services",
+          "width": 54,
+          "height": 16,
+          "intersections": []
+        },
+        {
+          "label": "Work",
+          "width": 32,
+          "height": 16,
+          "intersections": []
+        },
+        {
+          "label": "Contact",
+          "width": 48,
+          "height": 16,
+          "intersections": []
+        }
+      ]
+    },
+    {
+      "page": "marine-contact.html",
+      "items": [
+        {
+          "label": "hello@lovorian.ai",
+          "width": 125,
+          "height": 19,
+          "intersections": []
+        },
+        {
+          "label": "310-344-5668",
+          "width": 109,
+          "height": 19,
+          "intersections": []
+        },
+        {
+          "label": "the complete Book’s viewing status",
+          "width": 260,
+          "height": 19,
+          "intersections": []
+        },
+        {
+          "label": "explore Interactive JENICA",
+          "width": 197,
+          "height": 19,
+          "intersections": []
+        }
+      ]
+    }
+  ],
+  "forms": [
+    {
+      "width": 390,
+      "form": "contact",
+      "emptyRejected": true,
+      "requiredCount": 3,
+      "focusLabel": "Name",
+      "liveMessage": ""
+    },
+    {
+      "width": 390,
+      "form": "start-audit",
+      "emptyRejected": true,
+      "requiredCount": 4,
+      "focusLabel": "Business name",
+      "liveMessage": ""
+    },
+    {
+      "width": 390,
+      "form": "marine-contact",
+      "emptyRejected": true,
+      "requiredCount": 3,
+      "focusLabel": "Your name",
+      "liveMessage": "Your name — Please fill out this field."
+    },
+    {
+      "width": 1440,
+      "form": "contact",
+      "emptyRejected": true,
+      "requiredCount": 3,
+      "focusLabel": "Name",
+      "liveMessage": ""
+    },
+    {
+      "width": 1440,
+      "form": "start-audit",
+      "emptyRejected": true,
+      "requiredCount": 4,
+      "focusLabel": "Business name",
+      "liveMessage": ""
+    },
+    {
+      "width": 1440,
+      "form": "marine-contact",
+      "emptyRejected": true,
+      "requiredCount": 3,
+      "focusLabel": "Your name",
+      "liveMessage": "Your name — Please fill out this field."
+    }
+  ]
+}

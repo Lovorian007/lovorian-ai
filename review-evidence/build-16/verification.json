@@ -1,0 +1,69 @@
+{
+  "websiteCommit": "d542e704186493154bca40c78d1f4ea378de9791",
+  "links": {
+    "edition": "screened",
+    "pages": 40,
+    "URL references checked": 3425,
+    "missing file references": [],
+    "missing static fragment IDs": []
+  },
+  "regression": [
+    {
+      "width": 320,
+      "elevenPagesFit": true,
+      "keyboardEvidenceReturn": true,
+      "nativeBookAndSerialSearch": true,
+      "journeySixScenes": true,
+      "faqKeyboard": true,
+      "uncaughtErrors": []
+    },
+    {
+      "width": 390,
+      "elevenPagesFit": true,
+      "keyboardEvidenceReturn": true,
+      "nativeBookAndSerialSearch": true,
+      "journeySixScenes": true,
+      "faqKeyboard": true,
+      "uncaughtErrors": []
+    },
+    {
+      "width": 768,
+      "elevenPagesFit": true,
+      "keyboardEvidenceReturn": true,
+      "nativeBookAndSerialSearch": true,
+      "journeySixScenes": true,
+      "faqKeyboard": true,
+      "uncaughtErrors": []
+    },
+    {
+      "width": 820,
+      "elevenPagesFit": true,
+      "keyboardEvidenceReturn": true,
+      "nativeBookAndSerialSearch": true,
+      "journeySixScenes": true,
+      "faqKeyboard": true,
+      "uncaughtErrors": []
+    },
+    {
+      "width": 1024,
+      "elevenPagesFit": true,
+      "keyboardEvidenceReturn": true,
+      "nativeBookAndSerialSearch": true,
+      "journeySixScenes": true,
+      "faqKeyboard": true,
+      "uncaughtErrors": []
+    },
+    {
+      "width": 1440,
+      "elevenPagesFit": true,
+      "keyboardEvidenceReturn": true,
+      "nativeBookAndSerialSearch": true,
+      "journeySixScenes": true,
+      "faqKeyboard": true,
+      "uncaughtErrors": []
+    }
+  ],
+  "limitations": "Report withheld; privacy policy and production checks pending.",
+  "screenedBaselineCommit": "4070e5a9ab472ee504d27bcc02e813d45b559094",
+  "founderReview": "Founder page and its new images are included in the restricted preview and private offline handoff. The screenshots and broad regression results here document the screened baseline."
+}

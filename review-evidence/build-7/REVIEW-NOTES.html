@@ -1,0 +1,173 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow,noarchive"><title>Verification and publication notes</title><style>*{box-sizing:border-box}body{margin:0;background:#0b1f3a;color:#fff;font:16px/1.55 system-ui,sans-serif}main{max-width:76rem;margin:auto;padding:clamp(1rem,5vw,4rem)}h1,h2{font-family:Georgia,serif;font-weight:400;line-height:1.15}h1{font-size:clamp(2.3rem,6vw,5rem);margin:.2em 0}h2{font-size:2rem}a{color:#efce81;text-underline-offset:.2em}a:focus-visible,summary:focus-visible{outline:3px solid white;outline-offset:3px}section,details{border-top:1px solid #677788;padding:.8rem 0}summary{cursor:pointer}ul{padding-left:1.35rem}code{overflow-wrap:anywhere}pre{font:inherit;white-space:pre-wrap;overflow-wrap:anywhere}p{max-width:78ch}.actions{display:flex;gap:1rem 2rem;flex-wrap:wrap}.filelist{columns:2 23rem}.filelist li{break-inside:avoid}</style><main><p>Lovorian Website 2027</p><h1>Verification and publication notes</h1><a href="index.html">Return to review</a><section><h2>BOOK VERIFICATION</h2><pre># Native JENICA Book verification
+
+**Frozen website** `e465a79252aa91a24ef2cc2bae206cc09f827fc4`  
+**Entry in the offline website** `jenica-book/JENICA.html`  
+**Implementation basis** Original November 2026 v7 `jenica-book` documents and reader, with Build 6 browser improvements. Each chapter remains an individual native document. One approved image and its supporting record appear separately because their relationship is unresolved.
+
+| Area | Test and result |
+| --- | --- |
+| Cover and contents | Original cover link opened At a Glance. Next reached all 13 chapters in order. Previous worked in the reverse direction. Original chapter numbers, active position and cover link were retained. |
+| Layout | Chrome 158.0.8127.37 on Windows. The cover and 13 chapters each returned HTTP 200 at 320, 390, 768, 820, 1024 and 1440 CSS pixels, 84 checks total. None produced document-level horizontal overflow. Full navigation and reader tasks ran at 1440 and 390 pixels. |
+| Equipment and evidence | At both principal widths, the locator opened the equipment chapter, the record provided its documentary source and qualification, and the evidence link reached the explorer. Browser Back returned to the chapter anchor. The exact serial search result linked directly to the port-engine card. |
+| Keyboard and local tools | Keyboard chapter selection, slash search, search result selection, mobile drawer, original US/metric control, and links to Marine, explorer and commissioning passed. Gallery inspection supported keyboard entry, previous/next, Escape and focus restoration. Filtering the library for “bulletin” returned working blurred previews. A JavaScript-disabled mobile check verified 13 chapter links and visible record content. |
+| Native transitions | Ordinary document navigation preserves browser history and direct fragment access. A 240 ms entrance on each incoming heading and reading position leaves the rail fixed. The offline mobile test measured the incoming animation, then confirmed its absence with reduced motion. No SPA or cross-document browser API is required. |
+| Offline | In a Chrome touch-emulated 390 px viewport with networking disabled, the local file cover, chapter navigation, mobile search, exact engine anchor and enlarged candidate image all worked. Repeated with reduced motion. Both runs recorded zero page errors. |
+| Release surface | Resolved 361 HTML links and media references, including fragment targets, plus 196 rebuilt search entries. Scanned release markup, attributes, scripts, data index and CSS against known private identifiers. All released image files were checked for EXIF and identifying metadata fields. No failures in the recorded checks. |
+| Review recordings | Four browser screencasts show the original cover and chapter change, serial search, gallery enlargement, evidence status and source-library filter at 1440 px desktop and 390 px touch emulation. MP4 exports were each decoded in full. Captures use real browser output with original timing and no inserted slides. |
+
+**Included evidence.** `native-browser-results.json` contains 84 route/layout results and 15 workflow outcomes with zero browser page errors. `native-offline-motion.json` records local-file behavior under both motion preferences. `release-surface-checks.json` contains the file manifest, hash values, search counts and excluded-surface checks. `native-*-recordings.json` provides capture dimensions, timestamps and frame counts by interaction. The PNGs show the cover, chapter navigation, selected machinery photograph and enlarged bulletin preview.
+
+**Limits.** These tests used desktop Chrome and touch emulation. Physical mobile Safari, screen-reader speech output and on-board use were not tested. Each of the thirteen chapters is present. Source-dependent redactions and unavailable originals are itemized in `PUBLICATION-MANIFEST.md`. The Book does not certify equipment condition or current nameplate identity.
+
+</pre></section><section><h2>PUBLICATION MANIFEST</h2><pre># JENICA Book release manifest
+
+**Reviewed revision** `e465a79252aa91a24ef2cc2bae206cc09f827fc4`  
+**Website entry** `jenica-book/JENICA.html`  
+**Edition** Original November 2026 JENICA Boat Book, edited for browser viewing under the Build 7 brief. The original archive stays private.
+
+| Source group | Included in the redacted Book | Withheld or qualified |
+| --- | --- | --- |
+| Native cover and chapter documents | Original pictured cover, numbered contents and thirteen native chapters, with relevant original records, source labels and reader controls. | Owner and managing-owner fields, registration and hull identifiers, private contact details, precise facilities and service locations, access procedures, sensitive condition and incident information, financial or legal papers, and other non-cleared fields. Original files and private data index stay outside the website. |
+| Photo albums and thumbnails | Approved exterior cover and its responsive derivatives. Approved candidate engine-room photograph in a separate, qualified gallery entry. | Original 667-file photographs directory and 667-file thumbnail directory are excluded. The candidate shows machinery. Its hull side and relationship to the port equipment record remain unverified. The image does not establish a present-day serial. |
+| Native illustrations | Approved general arrangement, served as the existing optimized WebP derivative. Three retained locator entries point to documented records. | Original four full illustration files and three thumbnail files are excluded. Remaining diagrams, pins and their private backing data are withheld. |
+| Source library | Twenty native catalogue entries. Two gallery-style inspection buttons open pre-blurred English and Spanish derivatives of US Coast Guard Bulletin 01-24 on passenger vessel charters. Original edition paths are `assets/previews/paper-0060.jpg` and `assets/previews/paper-0012.jpg`. Both were individually screened and re-encoded. They are general public bulletins. | The other 62 of the original 64 preview images are withheld. Eighteen other retained catalogue entries are text listings only. The original bulletins, vessel-specific papers, contracts, invoices, identity records, personal communications and source scans are excluded. |
+| Transcribed equipment and care records | The 2020 specification, page 1, records the port John Deere 4045TFM50, serial CD4045C038226. The Care chapter retains source-labelled entries including the 2019 batteries, February 2022 hull and deck polishing, and May 2022 hatch installation. | There is no verified present-day port nameplate image. An entry attributed to the original photo ledger establishes what that ledger records. The underlying photographs for those care events are outside this edition. |
+| Supporting runtime | Local typography, branding, reader styles, link navigation, full-text search of released entries, unit switcher, original plan, gallery and source library. | Original full search index, private inline records, archives, raw documents, unreviewed derivatives, film and build tools are excluded. |
+
+The release directory contains 33 files. Their exact relative paths and SHA-256 digests are listed in `release-surface-checks.json`. The qualifying language appears on the equipment record and in the enlarged machinery photograph. The digital Book is for in-browser viewing. No customer-facing source download is linked.
+
+**Further evidence needed.** To claim a verified port photograph, obtain a vessel-specific port-location photograph paired with a readable, attributable nameplate and establish continuity between those records. A source-specific release decision is also needed for any additional identifiable photographs or document scans.
+
+</pre></section><section><h2>REPORT VERIFICATION</h2><pre># Jeanneau It — report provenance and viewer verification
+
+The service page opens the complete six-page **Pre-Survey Vessel Condition &amp; Evidence Report** for the 2020 Jeanneau NC 1095. The report is visible inside the website at `pre-survey-report.html`. The Open original PDF action retrieves the supplied file. The service-page cover, vessel photograph and six viewer leaves were rendered from that document.
+
+## Source and scope
+
+- Owner-cleared source: `Jeanneau_It_PVCER (1).pdf`.
+- Website file: `assets/marine/jeanneau-pre-survey.pdf`, 215,980 bytes. Its SHA-256 is `85eaa4d6f2eb2a5c73461bf9a417b23104ee1ce4efc2ec731ea1013f41572595`. The exact hash was confirmed on HTTP response bodies.
+- The original has six US Letter pages, embedded title/author/subject metadata and selectable text. Document inspection found no attachments, JavaScript, AcroForm fields, page annotations, custom metadata stream or encryption. Its cover visibly includes the vessel identifier and broker contact block. Owner clearance names this exact report.
+- The original PDF is untagged. The page viewer adds selectable text for all six pages and semantic tables for the equipment, results, service, maintenance coverage and handoff material. The paper, type and diagrams in the original-page presentation retain their colors. The supporting text was extracted from the actual document.
+
+## Browser verification
+
+Headless Chrome on Windows checked 320, 390, 768, 820, 1024 and 1440 CSS pixels at DPR 1. All 162 assertions passed. Results are in `report-verification.json`.
+
+- Every page decoded at the expected 1198 × 1550 dimensions; current/total status stayed in sync and none of the 36 page/width combinations showed horizontal page overflow.
+- Tab-accessible page controls responded to Enter and Space. Zoom increased the page&#x27;s internal scrollable width, fit-width restored it, and the original report text and evidence rows remained accessible.
+- The report contents, selected page, previous/next controls, URL fragments and browser Back/Forward were exercised at each width. No-JavaScript local files exposed all six leaves and the original PDF.
+- A held page-image response displayed the loading state. A deliberately aborted response exposed the text-reading and original-PDF alternatives.
+- The original report and rendered leaves work from relative paths in an extracted offline website. Independent assistive-technology and physical-device evaluation remains open.
+
+## Visual evidence
+
+`1440-pre-survey.png` and `390-pre-survey.png` show the complete service page with the report cover and inquiry. The report screenshots show page 3, Inspection Results, at those widths. The mobile recording uses actual browser frames and demonstrates page 3 zoom and fit-width, navigation through pages 4–6 and return to page 5. Its H.264 stream was decoded end to end.
+</pre></section><section><h2>MOTION INVENTORY</h2><pre># Build 7 motion evidence
+
+Reviewed site e465a79252aa91a24ef2cc2bae206cc09f827fc4. All clips are actual browser recordings. Silent H.264 footage uses 12 fps. Viewport 1440 × 900 was downsampled to 1008 × 630 for encoding. Mobile used 390 × 844. Frames are repeated through stationary holds. Scheduling samples are a separate measurement in tests/performance/PERFORMANCE.md.
+
+| Component | Viewport and recorded duration | Page, trigger and state | Reduced motion |
+|---|---|---|---|
+| ask-automatic | [1440px · 28.7s](1440-ask-automatic.mp4) / [390px · 28.6s](390-ask-automatic.mp4) | Homepage, Ask console entering view. Three source-backed exchanges rotate automatically. Text reveal and source attachment use a deferred timer and visibility observer. | Complete text is immediately available. Cycling is off. |
+| ask-conversation | [1440px · 6.7s](1440-ask-conversation.mp4) / [390px · 6.8s](390-ask-conversation.mp4) | Homepage, manual question and source activation. Keyboard select, instant completion, then a photographic qualification and evidence link. | Selection changes immediately. |
+| ask-playback | [1440px · 4.7s](1440-ask-playback.mp4) / [390px · 4.8s](390-ask-playback.mp4) | Homepage, playback control and scroll away. Pause/resume, scroll to the assembly and return to the console. | Playback controls are hidden. |
+| ask-reduced | [1440px · 2.7s](1440-ask-reduced.mp4) / [390px · 2.7s](390-ask-reduced.mp4) | Homepage, OS reduced motion. Select all three questions, read the immediate answer and use the source link. | Static exchanges; no automatic rotation. |
+| assembly | [1440px · 22.6s](1440-assembly.mp4) / [390px · 22.5s](390-assembly.mp4) | Homepage, five-source assembly in view. Two ten-second browser animation iterations. Original cover stays visible before the loop resets. CSS plus IntersectionObserver. | Static source cards and cover. |
+| playback | [1440px · 6.2s](1440-playback.mp4) / [390px · 6.2s](390-playback.mp4) | Homepage, pause/resume/scroll away. Pause the original assembly, resume, scroll away, then return. Browser time traces accompany the clip. | Static assembly. |
+| equipment-evidence | [1440px · 5.4s](1440-equipment-evidence.mp4) / [390px · 5.4s](390-equipment-evidence.mp4) | Interactive JENICA, equipment selection. Walk from engine room to port record to documentary and photographic evidence and back. Native links and short CSS state transitions. | Changes are immediate; source warnings remain visible. |
+| photographic-exploration | [1440px · 2.8s](1440-photographic-exploration.mp4) / [390px · 2.8s](390-photographic-exploration.mp4) | Homepage, exterior location markers. Select all three original markers. SVG leader draws and connects the image to its chapter panel. Exterior machinery mark is starboard. | Static location marker and selected panel. |
+| photographic-inspection | [1440px · 2.4s](1440-photographic-inspection.mp4) / [390px · 2.4s](390-photographic-inspection.mp4) | Interactive JENICA, candidate photo. Open the native photograph dialog, inspect its uncertainty qualification and close with Escape. | Immediate reveal, same image and return control. |
+| sourced-history | [1440px · 3.4s](1440-sourced-history.mp4) / [390px · 3.4s](390-sourced-history.mp4) | Interactive JENICA, scrolling dated entries. Native scroll along individually sourced ledger rows. CSS view timeline is progressively enhanced where supported. | All dates and source links remain in normal document flow. |
+
+All listed treatments are present in the reviewed build. Each viewport’s animation trace records both assembly iteration events and distinct Ask question, consulting, answer and complete states. Candidate photograph identity remains unverified; documentary source transcription and the actual independent Jeanneau report serve distinct purposes. For native Book navigation and report paging, use the motion evidence from those product sections.
+
+The single-run scheduling samples in the performance report cover active assembly, Ask exchange, exterior leaders, equipment/evidence changes, photograph inspection and timeline scrolling. Battery consumption, GPU energy use and field latency were not measured.
+</pre></section><section><h2>BROWSER VERIFICATION</h2><pre># Browser and product regression verification
+
+Reviewed website \`e465a79252aa91a24ef2cc2bae206cc09f827fc4\`. Windows, headless Google Chrome 158.0.8127.37, device pixel ratio 1. The frozen website files were served from a private loopback HTTP server. Contacts, intake and payment tests blocked external navigation and form POSTs.
+
+## Responsive and keyboard coverage
+
+- 96 nonredirecting website page/width combinations, at 320, 390, 768, 820, 1024 and 1440 CSS pixels. 0 had horizontal overflow. The native Book hierarchy has its own separate chapter tests.
+- 608 checks of the business pages, the guided console and JENICA. 0 failed. 0 unexpected browser/test errors.
+- 163 internal link/destination combinations; 0 unresolved. The native Book cover and both legacy entry routes were also exercised in the browser.
+- 30 direct entry, legacy chapter bookmark, dated source link, technical leader and photo-dialog checks at 390px and 1440px. 0 failed.
+- 166 sampled opaque solid foreground/background text combinations. 0 measured below the applicable WCAG text contrast threshold. Gradients, photos, translucency, logo rendering and AT announcements need independent human review.
+- Keyboard traversal at 390px and 1440px used Tab and Enter from the start of the document to reach room, port equipment, evidence and return. Test events record focus and measured outline. The question-to-record/evidence links were exercised with all three questions. Back and Forward, direct hashes and reload were checked.
+- Desktop and mobile tests with JavaScript disabled inspected essential Marine navigation, technical record text, evidence limitations, and the curated answers. The sample form validation runs were restricted to the native browser: 6 of 6 empty forms were rejected.
+
+## Commercial checks and limits
+
+The inspected Consulting navigation, Audit, Services, $500 Bluevine destination and manual action remain available. The payment page stayed in place beyond the earlier five-second redirect window. No payments, live inquiries or notification-delivery tests were performed. One inline-link spacing candidate from the Marine inquiry text still merits physical-device review.
+
+## Visual evidence
+
+Desktop and mobile screenshots cover all 16 nonredirecting top-level website pages. Historical captures, current product interactions, and the three-way review plates are in visual/. Native Book and actual Jeanneau report testing appear in their own sections. Independent human task timing, screen-reader and screen-magnifier sessions, real-device input, field INP and staging delivery remain open.
+
+Machine-readable details are in browser-results.json, direct-products.json, keyboard-and-targets.json, source-verification.json and performance/.
+</pre></section><section><h2>PERFORMANCE</h2><pre># Loading and motion measurements
+
+Reviewed revision e465a79252aa91a24ef2cc2bae206cc09f827fc4. Windows, headless Google Chrome 158.0.8127.37, device pixel ratio 1. The frozen website files were served from a private loopback HTTP server. Contacts, intake and payment tests blocked external navigation and form POSTs.
+
+Each page/width uses the median of three cold contexts with cache disabled. Mobile used 390 × 844 CSS pixels, DPR 1, touch emulation, 4× CPU throttling, 100 ms network latency, 1.6 Mbps download and 0.75 Mbps upload. Desktop used 1440 × 900 and unshaped loopback. Runs ended one second after load and local font readiness. The server did not compress responses. The script used PerformanceObserver LCP and CLS session windows.
+
+| Build | Viewport | Route | LCP (s) | CLS | Transfer (KiB) |
+|---|---:|---|---:|---:|---:|
+| 6 | 390 | index | 1.74 | 0.000 | 398 |
+| 6 | 390 | jenica | 1.55 | 0.000 | 297 |
+| 6 | 1440 | index | 0.24 | 0.000 | 559 |
+| 6 | 1440 | jenica | 0.13 | 0.000 | 396 |
+| 7 | 390 | index | 1.55 | 0.000 | 406 |
+| 7 | 390 | jenica | 1.55 | 0.000 | 300 |
+| 7 | 1440 | index | 0.24 | 0.000 | 568 |
+| 7 | 1440 | jenica | 0.16 | 0.000 | 399 |
+| 7 | 390 | jenica-book/JENICA | 0.97 | 0.000 | 270 |
+| 7 | 390 | jenica-book/book/gallery | 2.40 | 0.000 | 700 |
+| 7 | 390 | jenica-book/book/propulsion | 1.45 | 0.000 | 215 |
+| 7 | 390 | pre-survey-report | 1.28 | 0.000 | 253 |
+| 7 | 1440 | jenica-book/JENICA | 0.15 | 0.002 | 431 |
+| 7 | 1440 | jenica-book/book/gallery | 0.20 | 0.001 | 700 |
+| 7 | 1440 | jenica-book/book/propulsion | 0.16 | 0.000 | 215 |
+| 7 | 1440 | pre-survey-report | 0.12 | 0.000 | 253 |
+
+Desktop homepage CLS across the three cold runs was 0.109, 0.000, 0.000. One run exceeded 0.10. Investigate the intermittent first-view layout shift on a physical device before release.
+
+## Animation sampling
+
+Short requestAnimationFrame samples capture browser scheduling, not every compositor frame. Each row is one sample on the shared workstation.
+
+| Width | Interaction | Median frame interval (ms) | p95 (ms) | Worst (ms) | Intervals &gt;34 ms |
+|---:|---|---:|---:|---:|---:|
+| 1440 | visible automatic assembly | 16.7 | 16.9 | 25.1 | 0/191 |
+| 1440 | manually paused | 16.7 | 17 | 25.1 | 0/190 |
+| 1440 | assembly offscreen | 16.7 | 16.8 | 25.1 | 0/192 |
+| 390 | visible automatic assembly | 16.7 | 16.9 | 33.3 | 0/189 |
+| 390 | manually paused | 16.7 | 16.8 | 25.1 | 0/190 |
+| 390 | assembly offscreen | 16.7 | 16.8 | 33.5 | 0/191 |
+| 390 | Ask JENICA exchange | 16.7 | 33.1 | 100.1 | 5/197 |
+| 390 | Exterior leader activation | 16.7 | 17.1 | 100.1 | 2/141 |
+| 390 | Equipment and source selection | 16.7 | 33.5 | 267.1 | 5/132 |
+| 390 | Photographic evidence dialog | 16.7 | 17 | 133.7 | 1/99 |
+| 390 | Native scrolling through dated entries | 16.6 | 16.9 | 33.5 | 0/146 |
+| 1440 | Ask JENICA exchange | 16.7 | 17 | 17.7 | 0/213 |
+| 1440 | Exterior leader activation | 16.7 | 17 | 149.8 | 2/123 |
+| 1440 | Equipment and source selection | 16.7 | 17 | 65.8 | 1/145 |
+| 1440 | Photographic evidence dialog | 16.7 | 16.9 | 17.1 | 0/93 |
+| 1440 | Native scrolling through dated entries | 16.7 | 17 | 17.1 | 0/139 |
+
+## Input and task limits
+
+The scripted equipment journey includes play-control interaction and browser scrolling. It does not include a human finding, reading or understanding the evidence. Device-specific performance and field INP remain unverified.
+
+| Width | Median scripted equipment time (s) | Largest synthetic input event (ms) |
+|---:|---:|---:|
+| 390 | 1.08 | 152 |
+| 1440 | 0.79 | 128 |
+</pre></section><section><h2>LAUNCH BLOCKERS</h2><pre># Build 7 launch blockers and open evidence
+
+1. **Book delivery.** The complete native redacted release has been prepared for consultant review. The public website PR remains at Build 6. Automatic approval review rejected uploading native Book files to the publicly browsable and cloneable GitHub branch. A separately authorized publication path is needed for a hosted Build 7 website.
+2. **Additional source material.** Use the Book publication manifest for the consolidated clearance list. Nonreleased gallery images, thumbnails, papers, previews, private identifiers and ownership records stay outside the release. The historical specification is documentary evidence. Nameplate and candidate photograph identity remain unverified.
+3. **Independent usability and performance.** Test the 30-second task with people, check screen-reader/physical-device behavior and collect field INP. Synthetic timings and recorded keyboard interactions have narrower scope.
+4. **Commercial verification.** Authorize staging submissions and notification checks for all forms, and provider-side payment verification. The existing manual $500 payment link was inspected without making a payment.
+5. **Release.** The Web Consultant evaluates the actual site. Lucas separately approves launch.
+</pre></section></main></html>

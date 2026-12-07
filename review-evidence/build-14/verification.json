@@ -1,0 +1,74 @@
+{
+  "websiteCommit": "a0c4f9cbe291d0f3c8306b87085f496124252f39",
+  "baseline": "e527d67293e15041f50405c3768c78eb8934d839",
+  "mobilePlayback": {
+    "events": [
+      {
+        "event": "waiting",
+        "t": 10.200000002980232,
+        "position": 0
+      },
+      {
+        "event": "playing",
+        "t": 372.1000000014901,
+        "position": 0.0022
+      },
+      {
+        "event": "ended",
+        "t": 21371.10000000149,
+        "position": 21
+      }
+    ],
+    "seconds": 21,
+    "network": "Chrome DevTools, 1.6 Mbps down, 150ms latency, 4x CPU, loopback cold run, 390px"
+  },
+  "tests": [
+    {
+      "width": 390,
+      "browser": "158.0.8127.89",
+      "network": "offline/file",
+      "notes": [
+        "before two camera views, region selection through cutaway, native record",
+        "after two camera views, region selection through cutaway, native record",
+        "screened two camera views, region selection through cutaway, native record",
+        "Keyboard engine record/evidence/photo/return, reduced-motion six stations, native Book and inquiry",
+        "Boat Book hero film advancing, homepage atlas advanced automatically",
+        "Exterior and overhead camera playback, 21s Journey completed, ordinary pointer motion, pause/resume, six scenes, Book finish and replay"
+      ],
+      "scenes": [
+        "approach",
+        "deck",
+        "interior",
+        "machinery",
+        "source",
+        "book"
+      ],
+      "captureFrames": 255,
+      "errors": []
+    },
+    {
+      "width": 1440,
+      "browser": "158.0.8127.89",
+      "network": "offline/file",
+      "notes": [
+        "before two camera views, region selection through cutaway, native record",
+        "after two camera views, region selection through cutaway, native record",
+        "screened two camera views, region selection through cutaway, native record",
+        "Keyboard engine record/evidence/photo/return, reduced-motion six stations, native Book and inquiry",
+        "Boat Book hero film advancing, homepage atlas advanced automatically",
+        "Exterior and overhead camera playback, 21s Journey completed, ordinary pointer motion, pause/resume, six scenes, Book finish and replay"
+      ],
+      "scenes": [
+        "approach",
+        "deck",
+        "interior",
+        "machinery",
+        "source",
+        "book"
+      ],
+      "captureFrames": 255,
+      "errors": []
+    }
+  ],
+  "limits": "Desktop Chrome with emulated phone, offline files. Physical devices, field metrics and live commercial delivery remain open. Private builder-derived cameras are available in the owner handoff only."
+}

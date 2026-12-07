@@ -1,0 +1,24 @@
+{
+  "websiteCommit": "e527d67293e15041f50405c3768c78eb8934d839",
+  "baseline": "0ada3f5a9f257a03a36f26fc93fc567d361d5373",
+  "branch": "codex/build-13",
+  "viewportWidths": [
+    320,
+    390,
+    768,
+    820,
+    1024,
+    1440
+  ],
+  "browserChecks": {
+    "private": {
+      "routeChecks": 264,
+      "internalReferences": 3263
+    },
+    "screened": {
+      "routeChecks": 264,
+      "internalReferences": 3264
+    }
+  },
+  "limits": "Desktop Chromium and emulated viewport measurements. Physical-device accessibility, field INP, and human timing remain open. Blender imagery, its source scene and the full consultant ZIP are private."
+}

@@ -1,0 +1,106 @@
+{
+  "width": 1440,
+  "films": [
+    {
+      "name": "assembly",
+      "durationMs": 22534,
+      "frames": 270
+    },
+    {
+      "name": "playback",
+      "durationMs": 6511,
+      "frames": 49
+    },
+    {
+      "name": "reduced-motion",
+      "durationMs": 2278,
+      "frames": 15
+    },
+    {
+      "name": "editorial",
+      "durationMs": 10449,
+      "frames": 52
+    },
+    {
+      "name": "equipment-evidence",
+      "durationMs": 5310,
+      "frames": 20
+    },
+    {
+      "name": "ask-jenica",
+      "durationMs": 4388,
+      "frames": 16
+    }
+  ],
+  "cycles": [
+    {
+      "event": "animationstart",
+      "name": "finished-book",
+      "elapsed": 0,
+      "at": 558
+    },
+    {
+      "event": "animationiteration",
+      "name": "finished-book",
+      "elapsed": 10,
+      "at": 10356
+    },
+    {
+      "event": "animationiteration",
+      "name": "finished-book",
+      "elapsed": 20,
+      "at": 20355
+    }
+  ],
+  "playback": {
+    "frozen": [
+      {
+        "playState": "paused",
+        "currentTime": 1367,
+        "duration": 10000,
+        "iteration": 0
+      }
+    ],
+    "afterStill": [
+      {
+        "playState": "paused",
+        "currentTime": 1367,
+        "duration": 10000,
+        "iteration": 0
+      }
+    ],
+    "running": [
+      {
+        "playState": "running",
+        "currentTime": 2334,
+        "duration": 10000,
+        "iteration": 0
+      }
+    ],
+    "away": [
+      {
+        "playState": "paused",
+        "currentTime": 3784,
+        "duration": 10000,
+        "iteration": 0
+      }
+    ],
+    "awayLater": [
+      {
+        "playState": "paused",
+        "currentTime": 3784,
+        "duration": 10000,
+        "iteration": 0
+      }
+    ],
+    "resumed": [
+      {
+        "playState": "running",
+        "currentTime": 4434,
+        "duration": 10000,
+        "iteration": 0
+      }
+    ]
+  },
+  "reduced": []
+}
